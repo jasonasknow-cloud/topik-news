@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-01",
+        "published_at": "2026-12-01 18:51",
+        "title": "경찰, '공천헌금 탄원 묵인 의혹' 대통령실 비서관 등 불송치 결정",
+        "body": "경찰이 대통령실 관계자 등이 과거 국회의원의 공천헌금 수수 의혹을 묵인했다는 고발 사건에 대해 불송치 결정을 내렸다. 서울경찰청 공공범죄수사대는 업무방해 방조 혐의를 받던 김현지 대통령비서실 제1부속실장을 혐의없음으로 불송치 처분했다. 앞서 한 시민단체는 김 실장이 과거 당 대표실 보좌관으로 일할 당시 공천헌금 의혹이 담긴 탄원서를 받고도 이를 묵살했다며 고발장을 제출했다. 당시 당 최고위원이었던 정청래 민주당 전 대표도 같은 혐의로 함께 고발된 바 있다. 시민단체는 이들이 탄원서를 공천관리위원회에 전달하지 않아 당의 정당한 공천 업무를 방해했다고 주장했다. 그러나 경찰 수사 결과 김 실장은 해당 탄원서를 묵인하지 않고 당 사무국에 정상적으로 전달한 것으로 확인됐다. 아울러 경찰은 김 실장과 정 전 대표가 공천 업무를 담당하지 않았고 수사 권한도 없었다고 설명했다. 이에 따라 피고발인들에게 공천 방해 행위를 막아야 할 법적 의무가 있었다고 보기 어렵다고 판단했다. 한편 경찰은 공천헌금 의혹에 대해 사실무근이라며 허위 사실을 공표한 혐의를 받던 김병기 의원에 대해서도 불송치 결정을 내렸다.",
+        "translation": "경찰이 대통령실 관계자 등이 과거 국회의원의 공천헌금 수수 의혹을 묵인했다는 고발 사건에 대해 불송치 결정을 내렸다.\nThe police decided not to refer a complaint alleging that presidential officials overlooked suspicions of a former lawmaker receiving nomination kickbacks.\n\n서울경찰청 공공범죄수사대는 업무방해 방조 혐의를 받던 김현지 대통령비서실 제1부속실장을 혐의없음으로 불송치 처분했다.\nThe Public Crime Investigation Unit of the Seoul Metropolitan Police Agency dropped the charges against Kim Hyun-ji, Chief of the First Annex Office of the Presidential Secretariat, who was accused of aiding and abetting obstruction of business, deciding not to transfer the case due to lack of evidence.\n\n앞서 한 시민단체는 김 실장이 과거 당 대표실 보좌관으로 일할 당시 공천헌금 의혹이 담긴 탄원서를 받고도 이를 묵살했다며 고발장을 제출했다.\nEarlier, a civic group filed a criminal complaint claiming that Kim received a petition containing allegations of nomination kickbacks while serving as an aide in the party leader's office but ignored it.\n\n당시 당 최고위원이었던 정청래 민주당 전 대표도 같은 혐의로 함께 고발된 바 있다.\nFormer Democratic Party leader Jung Chung-rae, who was a supreme council member at the time, was also accused under the same charges.\n\n시민단체는 이들이 탄원서를 공천관리위원회에 전달하지 않아 당의 정당한 공천 업무를 방해했다고 주장했다.\nThe civic group claimed that they obstructed the party's legitimate nomination operations by failing to forward the petition to the nomination committee.\n\n그러나 경찰 수사 결과 김 실장은 해당 탄원서를 묵인하지 않고 당 사무국에 정상적으로 전달한 것으로 확인됐다.\nHowever, police investigation confirmed that Kim did not turn a blind eye to the petition but properly delivered it to the party secretariat.\n\n아울러 경찰은 김 실장과 정 전 대표가 공천 업무를 담당하지 않았고 수사 권한도 없었다고 설명했다.\nIn addition, the police explained that neither Kim nor former leader Jung was in charge of nomination affairs and neither had investigative authority.\n\n이에 따라 피고발인들에게 공천 방해 행위를 막아야 할 법적 의무가 있었다고 보기 어렵다고 판단했다.\nAccordingly, they determined that it was difficult to consider that the accused had a legal obligation to prevent acts of nomination obstruction.\n\n한편 경찰은 공천헌금 의혹에 대해 사실무근이라며 허위 사실을 공표한 혐의를 받던 김병기 의원에 대해서도 불송치 결정을 내렸다.\nMeanwhile, the police also decided not to send forward the case against lawmaker Kim Byung-kee, who was accused of publishing false information by claiming that the nomination kickback allegations were completely unfounded.",
+        "vocab": [
+            {
+                "word": "묵인하다",
+                "meaning": "to overlook, to turn a blind eye, to tolerate secretly",
+                "example_ko": "그는 친구의 잘못을 [묵인하지] 않고 바르게 고쳐 주었다.",
+                "example_en": "He did not turn a blind eye to his friend's mistake and corrected it properly."
+            },
+            {
+                "word": "불송치",
+                "meaning": "non-indictment, decision not to refer a case to the prosecution",
+                "example_ko": "경찰은 증거가 부족해 해당 사건에 대해 [불송치] 결정을 내렸다.",
+                "example_en": "The police decided on non-indictment for the case due to lack of evidence."
+            },
+            {
+                "word": "방조하다",
+                "meaning": "to aid and abet, to assist or encourage a crime",
+                "example_ko": "범죄 행위를 [방조한] 사람도 법적인 처벌을 받을 수 있다.",
+                "example_en": "A person who aids and abets a criminal act can also receive legal punishment."
+            },
+            {
+                "word": "혐의",
+                "meaning": "suspicion, charge, allegation",
+                "example_ko": "그는 회사 돈을 훔친 [혐의를] 강력하게 부인했다.",
+                "example_en": "He strongly denied the charge of stealing company money."
+            },
+            {
+                "word": "보좌관",
+                "meaning": "aide, assistant, adviser",
+                "example_ko": "국회의원을 돕는 [보좌관으로] 일하며 많은 경험을 쌓았다.",
+                "example_en": "I gained a lot of experience while working as an aide assisting a lawmaker."
+            },
+            {
+                "word": "탄원서",
+                "meaning": "petition, written appeal",
+                "example_ko": "주민들은 마을에 공원이 생기기를 바라며 구청에 [탄원서를] 제출했다.",
+                "example_en": "Residents submitted a petition to the district office hoping for a park to be built in the village."
+            },
+            {
+                "word": "공표하다",
+                "meaning": "to proclaim, to announce publicly",
+                "example_ko": "정부는 다음 달부터 시행할 새로운 정책을 공식적으로 [공표했다].",
+                "example_en": "The government officially proclaimed the new policy to be implemented starting next month."
+            },
+            {
+                "word": "사실무근",
+                "meaning": "completely groundless, having no basis in fact",
+                "example_ko": "인터넷에 떠도는 소문은 전혀 근거가 없는 [사실무근이다].",
+                "example_en": "The rumors circulating on the internet are completely unfounded."
+            },
+            {
+                "word": "담당하다",
+                "meaning": "to take charge of, to be responsible for",
+                "example_ko": "나는 이번 축제에서 무대 공연을 [담당하게] 되었다.",
+                "example_en": "I came to take charge of the stage performances at this festival."
+            },
+            {
+                "word": "정당하다",
+                "meaning": "fair, legitimate, rightful",
+                "example_ko": "일한 만큼 대가를 요구하는 것은 근로자의 [정당한] 권리이다.",
+                "example_en": "Demanding compensation proportional to the work done is a worker's legitimate right."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-01",
+        "published_at": "2026-12-01 18:51",
+        "title": "전 매니저의 법인 자금 횡령 및 공갈 혐의 재판…피해자 비공개 증인 신문",
+        "body": "연예 기획사 대표의 법인 자금을 빼돌리고 거액을 요구하며 협박한 혐의를 받는 전 매니저들의 재판이 열렸다. 서울서부지방법원은 폭력행위 등 처벌에 관한 법률 위반 혐의로 기소된 전 매니저들에 대한 공판을 진행했다. 이번 재판에서는 피해자인 방송인 박나래 씨가 비공개 증인 신문을 요청해 피고인석 가림막이 설치된 상태로 조사가 이뤄졌다. 전 매니저 신 모 씨는 회사 매출의 10%에 달하는 2억 5천만 원을 인센티브 명목으로 요구한 혐의를 받고 있다. 신 씨는 돈을 주지 않으면 사생활 관련 의혹을 언론에 폭로하겠다고 협박한 혐의도 함께 받는다. 박 씨 측이 금전 요구를 거부하자 신 씨는 언론사에 제보한 뒤 재차 돈을 요구했으나 결국 받지 못했다. 또한 신 씨는 박 씨의 법인 계좌에서 자신의 법인 계좌로 돈을 무단 이체하거나 계약금을 가로채 약 4,400만 원의 회사 자금을 횡령했다. 그러나 신 씨 측은 퇴직금을 비롯한 정당한 권리를 행사한 것일 뿐이며 돈을 부당하게 얻으려는 고의는 없었다고 주장했다. 박 씨는 허위 사실을 주장하며 거액을 요구하고 횡령을 저지른 매니저들을 지난해 경찰에 고소했다.",
+        "translation": "연예 기획사 대표의 법인 자금을 빼돌리고 거액을 요구하며 협박한 혐의를 받는 전 매니저들의 재판이 열렸다.\nA trial was held for former managers accused of embezzling corporate funds of an entertainment agency representative and making threats demanding a large sum of money.\n\n서울서부지방법원은 폭력행위 등 처벌에 관한 법률 위반 혐의로 기소된 전 매니저들에 대한 공판을 진행했다.\nThe Seoul Western District Court held a trial for the former managers indicted on charges including violation of the Act on the Punishment of Violent Acts.\n\n이번 재판에서는 피해자인 방송인 박나래 씨가 비공개 증인 신문을 요청해 피고인석 가림막이 설치된 상태로 조사가 이뤄졌다.\nIn this trial, the victim, broadcaster Park Na-rae, requested a closed-door witness examination, and the questioning was conducted with screens installed to block the defendant's box.\n\n전 매니저 신 모 씨는 회사 매출의 10%에 달하는 2억 5천만 원을 인센티브 명목으로 요구한 혐의를 받고 있다.\nThe former manager, Mr. Shin, is accused of demanding 250 million won, equivalent to 10% of company sales, in the name of an incentive.\n\n신 씨는 돈을 주지 않으면 사생활 관련 의혹을 언론에 폭로하겠다고 협박한 혐의도 함께 받는다.\nShin also faces charges of threatening to expose allegations related to private life to the media if the money was not paid.\n\n박 씨 측이 금전 요구를 거부하자 신 씨는 언론사에 제보한 뒤 재차 돈을 요구했으나 결국 받지 못했다.\nWhen Park's side refused the monetary demand, Shin tipped off media outlets and demanded money once more, but ultimately failed to receive it.\n\n또한 신 씨는 박 씨의 법인 계좌에서 자신의 법인 계좌로 돈을 무단 이체하거나 계약금을 가로채 약 4,400만 원의 회사 자금을 횡령했다.\nIn addition, Shin embezzled approximately 44 million won in corporate funds by transferring money without permission from Park's corporate account to his own company account or intercepting down payments.\n\n그러나 신 씨 측은 퇴직금을 비롯한 정당한 권리를 행사한 것일 뿐이며 돈을 부당하게 얻으려는 고의는 없었다고 주장했다.\nHowever, Shin's side claimed that it was merely an exercise of legitimate rights including severance pay, and that there was no intention to unjustly acquire money.\n\n박 씨는 허위 사실을 주장하며 거액을 요구하고 횡령을 저지른 매니저들을 지난해 경찰에 고소했다.\nPark filed a complaint with the police last year against the managers who claimed false information, demanded large amounts of money, and committed embezzlement.",
+        "vocab": [
+            {
+                "word": "법인",
+                "meaning": "corporation, corporate body, legal entity",
+                "example_ko": "그는 사업을 시작하기 위해 새로운 [법인을] 설립했다.",
+                "example_en": "He established a new corporation to start a business."
+            },
+            {
+                "word": "빼돌리다",
+                "meaning": "to embezzle, to divert, to pocket surreptitiously",
+                "example_ko": "직원이 회사의 중요한 기술 정보를 외부로 [빼돌렸다].",
+                "example_en": "An employee pocketed the company's important technical information to an outside source."
+            },
+            {
+                "word": "거액",
+                "meaning": "large sum of money, huge amount of funds",
+                "example_ko": "그는 복권에 당첨되어 하룻밤 사이에 [거액의] 돈을 얻었다.",
+                "example_en": "He won the lottery and gained a large sum of money overnight."
+            },
+            {
+                "word": "인센티브",
+                "meaning": "incentive, performance bonus",
+                "example_ko": "회사는 이번 분기에 실적이 좋은 직원들에게 특별 [인센티브를] 지급했다.",
+                "example_en": "The company paid a special incentive to employees with good performance this quarter."
+            },
+            {
+                "word": "횡령하다",
+                "meaning": "to embezzle, to misappropriate funds",
+                "example_ko": "경리 직원이 장부를 조작해 회사 공금을 [횡령했다].",
+                "example_en": "An accounting clerk manipulated the books and embezzled company funds."
+            },
+            {
+                "word": "무단",
+                "meaning": "without permission, unauthorized",
+                "example_ko": "허락 없이 사무실을 [무단으로] 비우면 징계를 받을 수 있다.",
+                "example_en": "If you leave the office without permission, you may receive disciplinary action."
+            },
+            {
+                "word": "퇴직금",
+                "meaning": "severance pay, retirement grant",
+                "example_ko": "그는 십 년 동안 일한 직장에서 나온 [퇴직금으로] 작은 식당을 차렸다.",
+                "example_en": "He opened a small restaurant with the severance pay from the workplace where he worked for ten years."
+            },
+            {
+                "word": "이체하다",
+                "meaning": "to transfer money (between accounts)",
+                "example_ko": "스마트폰 앱을 이용해 친구 계좌로 식사비를 [이체했다].",
+                "example_en": "I transferred the meal cost to my friend's account using a smartphone app."
+            },
+            {
+                "word": "부당하다",
+                "meaning": "unfair, unjust, wrongful",
+                "example_ko": "노동자는 회사 측의 [부당한] 해고 통보에 맞서 싸우기로 했다.",
+                "example_en": "The worker decided to fight against the company's unfair dismissal notice."
+            },
+            {
+                "word": "고소하다",
+                "meaning": "to file a complaint, to sue, to press charges",
+                "example_ko": "사기를 당한 피해자들은 가해자를 사기죄로 경찰에 [고소했다].",
+                "example_en": "The victims who were defrauded filed a complaint with the police against the perpetrator for fraud."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-01",
+        "published_at": "2026-12-01 18:51",
+        "title": "분당 초등학교 도덕 수업에 북한 지도자 생일 학습지 배부돼 논란",
+        "body": "경기도 성남의 한 초등학교 도덕 수업에서 북한 지도자들의 생일을 묻는 학습지가 배부되어 논란이 일고 있다. 국회에 제출된 교육청 자료에 따르면 지난 9월 해당 초등학교 4학년 수업에서 북한 명절과 단어를 다룬 학습지가 쓰였다. 학습지에는 김일성 주석의 생일인 태양절과 김정일 국방위원장의 생일인 광명성절의 날짜와 뜻을 적는 문항이 포함됐다. 또한 생소한 북한 단어의 뜻을 풀이하도록 요구하는 질문들도 학습지에 담겨 있었다. 조사 결과 이 학습지는 교육 당국의 공인 자료가 아니라 교사가 온라인 공유 공간에서 내려받은 자료로 밝혀졌다. 해당 학습지가 2개 학급 50여 명의 학생에게 전달된 사실이 알려지자 학부모들의 항의 민원이 잇따랐다. 안철수 국회의원은 우상화에 대한 비판적 설명 없이 북한 지도자의 생일을 가르치는 것은 심각한 문제라고 지적했다. 성남교육지원청은 즉각 담당 장학사를 학교에 파견하여 교육 자료 선정에 대한 현장 지도를 실시했다. 교육 당국은 교사가 특정 사상을 주입하려던 것이 아니라 남북의 문화 차이를 설명하려는 의도였다고 해명했다.",
+        "translation": "경기도 성남의 한 초등학교 도덕 수업에서 북한 지도자들의 생일을 묻는 학습지가 배부되어 논란이 일고 있다.\nA controversy is brewing after a worksheet asking for the birthdays of North Korean leaders was distributed in a fourth-grade ethics class at an elementary school in Seongnam, Gyeonggi Province.\n\n국회에 제출된 교육청 자료에 따르면 지난 9월 해당 초등학교 4학년 수업에서 북한 명절과 단어를 다룬 학습지가 쓰였다.\nAccording to education office data submitted to the National Assembly, a worksheet dealing with North Korean holidays and vocabulary was used in a fourth-grade class at the elementary school last September.\n\n학습지에는 김일성 주석의 생일인 태양절과 김정일 국방위원장의 생일인 광명성절의 날짜와 뜻을 적는 문항이 포함됐다.\nThe worksheet included questions requiring students to write the dates and meanings of Day of the Sun, the birthday of President Kim Il-sung, and Day of the Shining Star, the birthday of National Defense Commission Chairman Kim Jong-il.\n\n또한 생소한 북한 단어의 뜻을 풀이하도록 요구하는 질문들도 학습지에 담겨 있었다.\nQuestions asking students to define unfamiliar North Korean words were also included in the worksheet.\n\n조사 결과 이 학습지는 교육 당국의 공인 자료가 아니라 교사가 온라인 공유 공간에서 내려받은 자료로 밝혀졌다.\nAn investigation revealed that this worksheet was not official material from educational authorities, but material downloaded by the homeroom teacher from an online sharing platform.\n\n해당 학습지가 2개 학급 50여 명의 학생에게 전달된 사실이 알려지자 학부모들의 항의 민원이 잇따랐다.\nWhen it became known that the worksheet had been distributed to about 50 students across two classes, complaints from parents followed one after another.\n\n안철수 국회의원은 우상화에 대한 비판적 설명 없이 북한 지도자의 생일을 가르치는 것은 심각한 문제라고 지적했다.\nLawmaker Ahn Cheol-soo pointed out that teaching the birthdays of North Korean leaders without critical explanations of idolization is a serious problem.\n\n성남교육지원청은 즉각 담당 장학사를 학교에 파견하여 교육 자료 선정에 대한 현장 지도를 실시했다.\nThe Seongnam Education Support Office immediately dispatched a supervisor to the school to provide on-site guidance regarding the selection of educational materials.\n\n교육 당국은 교사가 특정 사상을 주입하려던 것이 아니라 남북의 문화 차이를 설명하려는 의도였다고 해명했다.\nEducational authorities explained that the teacher did not intend to instill a particular ideology, but rather meant to explain cultural differences between the two Koreas.",
+        "vocab": [
+            {
+                "word": "배부되다",
+                "meaning": "to be distributed, to be handed out",
+                "example_ko": "회의가 시작되기 전에 모든 참석자에게 안내 자료가 [배부되었다].",
+                "example_en": "Informational materials were distributed to all attendees before the meeting began."
+            },
+            {
+                "word": "문항",
+                "meaning": "question, item (on an exam or questionnaire)",
+                "example_ko": "시험지 마지막에 있는 서술형 [문항을] 푸는 데 시간이 오래 걸렸다.",
+                "example_en": "It took a long time to solve the essay-type question at the end of the test paper."
+            },
+            {
+                "word": "생소하다",
+                "meaning": "unfamiliar, strange, unaccustomed",
+                "example_ko": "외국에서 처음 들어보는 [생소한] 악기 소리가 매우 신기했다.",
+                "example_en": "The sound of an unfamiliar musical instrument heard for the first time in a foreign country was very intriguing."
+            },
+            {
+                "word": "공인",
+                "meaning": "official recognition, authorization",
+                "example_ko": "국가에서 [공인한] 자격증을 취득하면 취업에 도움이 된다.",
+                "example_en": "Acquiring a certificate officially recognized by the state helps with employment."
+            },
+            {
+                "word": "공유하다",
+                "meaning": "to share (materials, information)",
+                "example_ko": "우리는 조별 과제를 준비하며 인터넷 공간에서 다양한 자료를 [공유했다].",
+                "example_en": "We shared diverse materials in an online space while preparing for the group assignment."
+            },
+            {
+                "word": "민원",
+                "meaning": "civil complaint, public petition",
+                "example_ko": "아파트 주민들은 늦은 밤 소음 문제로 관리사무소에 [민원을] 제기했다.",
+                "example_en": "Apartment residents lodged a civil complaint with the management office regarding late-night noise issues."
+            },
+            {
+                "word": "우상화하다",
+                "meaning": "to idolize, to deify",
+                "example_ko": "역사 속 특정 인물을 지나치게 [우상화하는] 것은 바람직하지 않다.",
+                "example_en": "Excessively idolizing a specific historical figure is not desirable."
+            },
+            {
+                "word": "파견하다",
+                "meaning": "to dispatch, to send (personnel)",
+                "example_ko": "본사는 해외 지사의 업무를 지원하기 위해 전문 인력을 [파견했다].",
+                "example_en": "The head office dispatched specialized personnel to support operations at overseas branches."
+            },
+            {
+                "word": "주입하다",
+                "meaning": "to instill, to inject, to indoctrinate",
+                "example_ko": "학생들에게 지식을 일방적으로 [주입하는] 교육 방식은 피해야 한다.",
+                "example_en": "An educational method that unilaterally indoctrinates students with knowledge should be avoided."
+            },
+            {
+                "word": "해명하다",
+                "meaning": "to explain, to clarify, to vindicate",
+                "example_ko": "장관은 기자회견을 열고 언론에 보도된 의혹에 대해 자세히 [해명했다].",
+                "example_en": "The minister held a press conference and clarified the allegations reported in the media in detail."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-01",
+        "published_at": "2026-12-01 18:51",
+        "title": "김정은 북한 국무위원장 베이징 도착…첫 국빈 방중 일정 돌입",
+        "body": "김정은 북한 국무위원장이 중국 베이징에 도착해 집권 이후 첫 국빈 방문 일정을 시작했다. 북한 최고 지도자가 국빈 자격으로 중국을 방문한 것은 지난 1982년 김일성 주석 이후 44년 만이다. 김 위원장은 전용 열차를 타고 베이징에 도착한 뒤 인민대회당에서 열린 공식 환영식에 참석했다. 이번 방문에는 부인 리설주 여사와 외무상 등 북한의 핵심 당정 인사들이 대거 동행했다. 김 위원장은 시진핑 중국 국가주석과 만나 북중 정상회담을 열고 양국 관계 발전을 논의했다. 두 정상이 마주 앉은 것은 지난 6월 시 주석의 방북 이후 약 6개월 만의 일이다. 이번 정상회담에서는 양국 간의 경제 협력 확대 방안이 핵심 의제로 다뤄질 것으로 보인다. 또한 주요 20개국 정상회의를 앞두고 대미 외교 전략과 한반도 정세에 관한 의견 교환도 이뤄졌다. 김 위원장은 베이징 일정에 이어 상하이나 칭다오 등 중국의 주요 산업 현장을 시찰할 가능성도 제기된다.",
+        "translation": "김정은 북한 국무위원장이 중국 베이징에 도착해 집권 이후 첫 국빈 방문 일정을 시작했다.\nNorth Korean State Affairs Commission Chairman Kim Jong-un arrived in Beijing, China, and began his first state visit schedule since taking power.\n\n북한 최고 지도자가 국빈 자격으로 중국을 방문한 것은 지난 1982년 김일성 주석 이후 44년 만이다.\nIt is the first time in 44 years since President Kim Il-sung in 1982 that a North Korean supreme leader has visited China in the capacity of a state guest.\n\n김 위원장은 전용 열차를 타고 베이징에 도착한 뒤 인민대회당에서 열린 공식 환영식에 참석했다.\nAfter arriving in Beijing on an exclusive train, Chairman Kim attended an official welcoming ceremony held at the Great Hall of the People.\n\n이번 방문에는 부인 리설주 여사와 외무상 등 북한의 핵심 당정 인사들이 대거 동행했다.\nChairman Kim was accompanied on this visit by his wife, Ri Sol-ju, and key party and government figures in large numbers, including the foreign minister.\n\n김 위원장은 시진핑 중국 국가주석과 만나 북중 정상회담을 열고 양국 관계 발전을 논의했다.\nChairman Kim met with Chinese President Xi Jinping to hold a North Korea-China summit and discuss the development of bilateral relations.\n\n두 정상이 마주 앉은 것은 지난 6월 시 주석의 방북 이후 약 6개월 만의 일이다.\nIt is the first time in about six months since President Xi's visit to Pyongyang last June that the two leaders have sat face-to-face.\n\n이번 정상회담에서는 양국 간의 경제 협력 확대 방안이 핵심 의제로 다뤄질 것으로 보인다.\nPlans to expand economic cooperation between the two nations are expected to be addressed as a key agenda item in this summit.\n\n또한 주요 20개국 정상회의를 앞두고 대미 외교 전략과 한반도 정세에 관한 의견 교환도 이뤄졌다.\nIn addition, ahead of the G20 summit, opinions were exchanged regarding diplomatic strategies toward the United States and the situation on the Korean Peninsula.\n\n김 위원장은 베이징 일정에 이어 상하이나 칭다오 등 중국의 주요 산업 현장을 시찰할 가능성도 제기된다.\nFollowing his schedule in Beijing, the possibility has also been raised that Chairman Kim may inspect major industrial sites in China, such as Shanghai or Qingdao.",
+        "vocab": [
+            {
+                "word": "국빈",
+                "meaning": "state guest",
+                "example_ko": "외국 정상이 우리나라를 [국빈으로] 방문해 공항에서 환영 행사가 열렸다.",
+                "example_en": "A foreign summit visited our country as a state guest, and a welcoming event was held at the airport."
+            },
+            {
+                "word": "전용",
+                "meaning": "exclusive use, dedicated, private",
+                "example_ko": "이 도로는 대중교통 이용을 늘리기 위한 버스 [전용] 차로이다.",
+                "example_en": "This road is a bus-only lane intended to increase public transit use."
+            },
+            {
+                "word": "환영식",
+                "meaning": "welcoming ceremony, reception",
+                "example_ko": "학교는 외국에서 온 교환학생들을 위해 따뜻한 [환영식을] 열었다.",
+                "example_en": "The school held a warm welcoming ceremony for exchange students from abroad."
+            },
+            {
+                "word": "핵심",
+                "meaning": "core, key, center",
+                "example_ko": "이번 회의의 [핵심] 내용은 새로운 기술 개발을 지원하는 것이다.",
+                "example_en": "The core content of this meeting is to support the development of new technology."
+            },
+            {
+                "word": "대거",
+                "meaning": "in large numbers, on a large scale, en masse",
+                "example_ko": "날씨가 따뜻해지자 주말을 맞아 많은 나들이객이 공원으로 [대거] 몰렸다.",
+                "example_en": "As the weather grew warm, many excursionists crowded en masse into the park over the weekend."
+            },
+            {
+                "word": "마주하다",
+                "meaning": "to face each other, to sit opposite",
+                "example_ko": "오랜 친구와 식탁에 [마주하고] 앉아 즐거운 대화를 나누었다.",
+                "example_en": "I sat face to face at the dining table with a longtime friend and had a delightful conversation."
+            },
+            {
+                "word": "의제",
+                "meaning": "agenda, topic of discussion",
+                "example_ko": "오늘 회의에서는 환경 보호와 관련된 새로운 안건이 주요 [의제로] 다뤄졌다.",
+                "example_en": "In today's meeting, a new proposal related to environmental protection was treated as a major agenda item."
+            },
+            {
+                "word": "정세",
+                "meaning": "state of affairs, political situation",
+                "example_ko": "국제 [정세가] 급격하게 변하면서 무역 환경도 큰 영향을 받고 있다.",
+                "example_en": "As the international situation changes rapidly, the trade environment is also heavily affected."
+            },
+            {
+                "word": "시찰하다",
+                "meaning": "to inspect, to tour, to observe on-site",
+                "example_ko": "시장은 장마철 피해를 막기 위해 주요 공사 현장을 직접 [시찰했다].",
+                "example_en": "The mayor personally inspected major construction sites to prevent damage during the rainy season."
+            },
+            {
+                "word": "제기되다",
+                "meaning": "to be raised, to be brought up",
+                "example_ko": "제품의 안전성에 대한 문제가 지속해서 [제기되어] 조사가 시작되었다.",
+                "example_en": "Investigations began as problems regarding the product's safety were continuously brought up."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-01",
         "published_at": "2026-12-01 07:23",
         "title": "조작기소 특검 기자회견과 내란특수본 출범…주요 사건 수사 본격화",
         "body": "청와대가 임명한 이임성 조작기소 특별검사가 첫 기자회견을 열고 공식 입장을 밝혔다. 조작기소 특검은 앞으로 최장 200일 동안 이전 정권 시절 국가기관의 조작 수사와 기소 의혹을 본격적으로 수사할 예정이다. 이번 특검의 수사 대상 사건은 총 12건으로, 이 가운데 절반은 현직 대통령이 피고인인 재판과 관련되어 있어 관심이 쏠리고 있다. 검사 출신인 이 특검은 과거 이 대통령이 경기도지사로 재직할 당시에 경기도 고문변호사를 맡은 이력이 있다. 한편 비상계엄 잔여 사건을 수사하기 위한 내란 특별수사본부도 오늘 현판식을 열고 정식으로 출범했다. 내란특수본은 중대범죄수사청과 경찰의 첫 합동수사본부로 파견 인력 70여 명 규모로 꾸려졌다. 특수본은 기존 특검들이 경찰에 넘긴 잔여 사건과 함께 비상계엄 관련 사건 전반에 대한 수사를 진행한다. 또한 법원에서는 불법 정치자금 수수 혐의를 받는 종교계 인사에 대한 구속영장 실질심사가 진행되었다. 주요 수사 기구들이 잇따라 본격적인 활동에 돌입하면서 정국에 미칠 파장에 이목이 쏠린다.",

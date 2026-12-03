@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-04",
+        "published_at": "2026-12-04 05:59",
+        "title": "한준호 행안부 장관 후보자 \"비상계엄 당시 권한 남용 바로잡겠다\"",
+        "body": "한준호 행정안전부 장관 후보자가 비상계엄 사태와 관련해 당시의 잘못을 바로잡겠다는 입장을 밝혔다. 한 후보자는 인사청문회 준비단 사무실로 출근하는 길에 기자들과 만나 자신의 견해를 설명했다. 그는 2년 전 행정안전부의 권한이 헌법질서와 국민의 기본권을 위협하는 데 잘못 사용되었다고 지적했다. 그러면서 앞으로 다시는 이러한 불행한 일이 반복되지 않도록 철저히 살피겠다고 강조했다. 이번 청문회를 앞두고 한 후보자를 둘러싼 여러 가지 의혹도 함께 제기되었다. 특히 주소지 이전과 위장전입 의혹에 대한 취재진의 질문이 이어졌다. 이에 대해 한 후보자는 위장전입을 한 적이 없으며 주소지와 관련해 어떠한 불법적인 부분도 없다고 해명했다. 아울러 제기된 모든 의혹에 대해서는 다가오는 인사청문회에서 소상히 설명하겠다고 덧붙였다. 또한 행정안전부 장관으로서 행정 전문성이 부족하다는 일각의 지적에 대해서도 입장을 표명했다. 한 후보자는 비판을 겸허히 받아들이고 청문회 과정을 성실하게 준비하겠다고 답변했다.",
+        "translation": "한준호 행정안전부 장관 후보자가 비상계엄 사태와 관련해 당시의 잘못을 바로잡겠다는 입장을 밝혔다.\nHan Jun-ho, the nominee for Minister of the Interior and Safety, stated his position that he would correct past wrongs related to the emergency martial law situation.\n\n한 후보자는 인사청문회 준비단 사무실로 출근하는 길에 기자들과 만나 자신의 견해를 설명했다.\nNominee Han met with reporters on his way to work at the confirmation hearing preparation team's office and explained his views.\n\n그는 2년 전 행정안전부의 권한이 헌법질서와 국민의 기본권을 위협하는 데 잘못 사용되었다고 지적했다.\nHe pointed out that two years ago, the authority of the Ministry of the Interior and Safety was misused to threaten constitutional order and the basic rights of the people.\n\n그러면서 앞으로 다시는 이러한 불행한 일이 반복되지 않도록 철저히 살피겠다고 강조했다.\nHe then emphasized that he would thoroughly examine the matter so that such an unfortunate incident would never be repeated.\n\n이번 청문회를 앞두고 한 후보자를 둘러싼 여러 가지 의혹도 함께 제기되었다.\nAhead of this confirmation hearing, several suspicions surrounding nominee Han have also been raised.\n\n특히 주소지 이전과 위장전입 의혹에 대한 취재진의 질문이 이어졌다.\nIn particular, reporters asked a series of questions regarding suspicions of address transfers and fraudulent address registration.\n\n이에 대해 한 후보자는 위장전입을 한 적이 없으며 주소지와 관련해 어떠한 불법적인 부분도 없다고 해명했다.\nIn response, nominee Han clarified that he had never engaged in fraudulent address registration and that there were no illegal aspects regarding his address.\n\n아울러 제기된 모든 의혹에 대해서는 다가오는 인사청문회에서 소상히 설명하겠다고 덧붙였다.\nHe added that he would explain all raised suspicions in detail at the upcoming confirmation hearing.\n\n또한 행정안전부 장관으로서 행정 전문성이 부족하다는 일각의 지적에 대해서도 입장을 표명했다.\nHe also expressed his stance on criticisms from some quarters that he lacks administrative expertise as Minister of the Interior and Safety.\n\n한 후보자는 비판을 겸허히 받아들이고 청문회 과정을 성실하게 준비하겠다고 답변했다.\nNominee Han replied that he humbly accepts the criticism and will faithfully prepare for the confirmation hearing process.",
+        "vocab": [
+            {
+                "word": "후보자",
+                "meaning": "candidate, nominee",
+                "example_ko": "[후보자]는 시민들과 만나 이야기를 나누었다.",
+                "example_en": "The candidate met with citizens and had conversations."
+            },
+            {
+                "word": "권한",
+                "meaning": "authority, power",
+                "example_ko": "팀장은 업무를 처리할 수 있는 [권한]을 가지고 있다.",
+                "example_en": "The team leader has the authority to handle the work."
+            },
+            {
+                "word": "위협하다",
+                "meaning": "to threaten",
+                "example_ko": "강한 태풍이 해안가 마을의 안전을 [위협하고] 있다.",
+                "example_en": "A strong typhoon is threatening the safety of the coastal village."
+            },
+            {
+                "word": "바로잡다",
+                "meaning": "to rectify, to correct",
+                "example_ko": "잘못된 자세를 일찍 [바로잡는] 것이 건강에 좋다.",
+                "example_en": "Correcting bad posture early is good for your health."
+            },
+            {
+                "word": "반복되다",
+                "meaning": "to be repeated",
+                "example_ko": "같은 실수가 [반복되지] 않도록 주의해야 한다.",
+                "example_en": "We must be careful so that the same mistake is not repeated."
+            },
+            {
+                "word": "제기되다",
+                "meaning": "to be raised, to be brought up",
+                "example_ko": "회의에서 새로운 문제점이 [제기되었다].",
+                "example_en": "A new issue was raised during the meeting."
+            },
+            {
+                "word": "위장전입",
+                "meaning": "fraudulent address registration",
+                "example_ko": "자녀의 학교 배정을 위해 [위장전입을] 하는 것은 불법이다.",
+                "example_en": "Registering a false address for a child's school assignment is illegal."
+            },
+            {
+                "word": "해명하다",
+                "meaning": "to explain, to clarify",
+                "example_ko": "그 배우는 거짓 소문에 대해 직접 [해명했다].",
+                "example_en": "The actor personally clarified the false rumors."
+            },
+            {
+                "word": "소상히",
+                "meaning": "in detail, thoroughly",
+                "example_ko": "그는 그날 있었던 일을 가족들에게 [소상히] 털어놓았다.",
+                "example_en": "He told his family what happened that day in detail."
+            },
+            {
+                "word": "겸허히",
+                "meaning": "humbly",
+                "example_ko": "우리는 고객들의 다양한 의견을 [겸허히] 받아들여야 한다.",
+                "example_en": "We must humbly accept the various opinions of customers."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-04",
+        "published_at": "2026-12-04 05:59",
+        "title": "국토부, 현대차·기아 등 18개 차종 9만 4천여 대 리콜 조치",
+        "body": "국토교통부는 현대자동차와 기아 등이 판매한 18개 차종에서 결함이 발견되어 시정조치를 진행한다고 밝혔다. 이번 자발적 시정조치 대상 차량은 모두 9만 4천여 대 규모에 이른다. 구체적으로 현대자동차의 전기 트럭인 포터2 일렉트릭 3만여 대에서 결함이 확인되었다. 이 차량은 전동식 조향장치의 수분 유입을 방지하는 구조가 미흡했던 것으로 드러났다. 이에 따라 차량이 도로를 달리는 주행 중에 조향장치가 비정상적으로 작동할 가능성이 제기되었다. 또한 기아의 전기 화물차인 봉고3 EV 차량에서도 이와 비슷한 결함 문제가 지적되었다. 기아 차량 역시 안전한 운행을 위해 함께 시정조치를 받게 된다. 이외에도 케이지모빌리티, 에프엘 오토코리아, 폭스바겐그룹코리아에서 판매한 차량도 시정조치 대상에 포함되었다. 차량 소유자는 자동차리콜센터를 통해 자신의 차량이 시정조치 대상인지 여부를 확인할 수 있다. 결함 차량에 대한 정보와 구체적인 조치 사항은 자동차리콜센터에서 상세하게 안내된다.",
+        "translation": "국토교통부는 현대자동차와 기아 등이 판매한 18개 차종에서 결함이 발견되어 시정조치를 진행한다고 밝혔다.\nThe Ministry of Land, Infrastructure and Transport announced that it is carrying out corrective actions after defects were discovered in 18 car models sold by Hyundai Motor, Kia, and others.\n\n이번 자발적 시정조치 대상 차량은 모두 9만 4천여 대 규모에 이른다.\nThe vehicles subject to this voluntary recall total approximately 94,000 units.\n\n구체적으로 현대자동차의 전기 트럭인 포터2 일렉트릭 3만여 대에서 결함이 확인되었다.\nSpecifically, defects were confirmed in about 30,000 units of the Porter 2 Electric, an electric truck made by Hyundai Motor.\n\n이 차량은 전동식 조향장치의 수분 유입을 방지하는 구조가 미흡했던 것으로 드러났다.\nIt was revealed that this vehicle had an inadequate structure for preventing moisture from entering the electronic steering system.\n\n이에 따라 차량이 도로를 달리는 주행 중에 조향장치가 비정상적으로 작동할 가능성이 제기되었다.\nConsequently, concerns were raised that the steering system could operate abnormally while the vehicle is driving on the road.\n\n또한 기아의 전기 화물차인 봉고3 EV 차량에서도 이와 비슷한 결함 문제가 지적되었다.\nIn addition, a similar defect issue was pointed out in Kia's electric cargo truck, the Bongo 3 EV.\n\n기아 차량 역시 안전한 운행을 위해 함께 시정조치를 받게 된다.\nThe Kia vehicles will also undergo corrective action together for safe driving.\n\n이외에도 케이지모빌리티, 에프엘 오토코리아, 폭스바겐그룹코리아에서 판매한 차량도 시정조치 대상에 포함되었다.\nAside from these, vehicles sold by KG Mobility, FL Auto Korea, and Volkswagen Group Korea were also included in the recall list.\n\n차량 소유자는 자동차리콜센터를 통해 자신의 차량이 시정조치 대상인지 여부를 확인할 수 있다.\nVehicle owners can check whether their vehicle is subject to corrective action through the Automobile Recall Center.\n\n결함 차량에 대한 정보와 구체적인 조치 사항은 자동차리콜센터에서 상세하게 안내된다.\nInformation on the defective vehicles and specific corrective measures are provided in detail at the Automobile Recall Center.",
+        "vocab": [
+            {
+                "word": "결함",
+                "meaning": "defect, flaw",
+                "example_ko": "기계 부품에 [결함이] 발견되어 생산이 중단되었다.",
+                "example_en": "A defect was discovered in the machine part, so production was stopped."
+            },
+            {
+                "word": "시정조치",
+                "meaning": "corrective action, corrective measure",
+                "example_ko": "안전 문제를 해결하기 위해 회사는 즉각적인 [시정조치를] 내렸다.",
+                "example_en": "The company took immediate corrective action to resolve the safety issue."
+            },
+            {
+                "word": "자발적",
+                "meaning": "voluntary",
+                "example_ko": "많은 주민이 [자발적으로] 동네 청소에 참여했다.",
+                "example_en": "Many residents voluntarily participated in cleaning the neighborhood."
+            },
+            {
+                "word": "조향장치",
+                "meaning": "steering system",
+                "example_ko": "운전 중에 [조향장치가] 고장 나면 큰 사고로 이어질 수 있다.",
+                "example_en": "If the steering system breaks down while driving, it can lead to a major accident."
+            },
+            {
+                "word": "수분",
+                "meaning": "moisture",
+                "example_ko": "겨울철에는 피부에 [수분을] 충분히 공급해 주어야 한다.",
+                "example_en": "In winter, you need to provide sufficient moisture to your skin."
+            },
+            {
+                "word": "유입",
+                "meaning": "inflow, influx",
+                "example_ko": "강한 비로 인해 지하 주차장으로 빗물의 [유입이] 시작되었다.",
+                "example_en": "Due to the heavy rain, the inflow of rainwater into the underground parking lot began."
+            },
+            {
+                "word": "미흡하다",
+                "meaning": "to be insufficient, inadequate",
+                "example_ko": "이번 보고서는 자료 조사가 다소 [미흡하다].",
+                "example_en": "This report is somewhat inadequate in its data research."
+            },
+            {
+                "word": "비정상적",
+                "meaning": "abnormal",
+                "example_ko": "컴퓨터 화면이 [비정상적으로] 깜빡거리기 시작했다.",
+                "example_en": "The computer screen began blinking abnormally."
+            },
+            {
+                "word": "해당하다",
+                "meaning": "to correspond to, to apply to",
+                "example_ko": "이 혜택은 신규 회원에게만 [해당한다].",
+                "example_en": "This benefit applies only to new members."
+            },
+            {
+                "word": "소유자",
+                "meaning": "owner",
+                "example_ko": "경찰은 주차장에 버려진 차량의 [소유자를] 찾고 있다.",
+                "example_en": "The police are looking for the owner of the vehicle abandoned in the parking lot."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-04",
+        "published_at": "2026-12-04 05:59",
+        "title": "'한밤 직원 소집 갑질' 이해욱 DL그룹 회장 수사 속도",
+        "body": "한밤중에 직원 수백 명을 회사로 출근시켜 갑질 논란을 일으킨 대기업 회장에 대해 경찰이 본격적인 수사에 나섰다. 서울 강서경찰서는 이해욱 디엘(DL)그룹 회장의 직장 내 갑질 의혹과 관련해 고발인 조사를 진행한다고 밝혔다. 경찰은 이 회장을 법 위반 혐의로 고발한 시민단체 서민민생대책위원회 관계자를 불러 사실관계를 확인할 예정이다. 이 회장에게 적용된 혐의는 근로기준법 위반과 형법상 강요 및 모욕 등이다. 사건은 지난달 27일 밤 10시 무렵 디엘이앤씨(DL이앤씨) 플랜트 부문에서 발생했다. 이 회장은 늦은 밤에 해당 부서 직원 약 400명에게 즉시 회사로 출근하라는 지시를 내린 것으로 알려졌다. 갑작스러운 야간 호출 소식이 알려지면서 직장인과 시민사회 사이에서 큰 논란이 불거졌다. 시민단체는 이러한 야간 소집 지시가 명백한 직권남용이자 근로자에 대한 갑질이라며 경찰에 고발장을 제출했다. 고발인 조사를 시작으로 경찰은 당시 출근 지시가 내려진 구체적인 경위와 위법성 여부를 파악할 방침이다. 경찰이 수사에 속도를 내면서 향후 이 회장에 대한 직접 조사 여부에도 관심이 쏠리고 있다.",
+        "translation": "한밤중에 직원 수백 명을 회사로 출근시켜 갑질 논란을 일으킨 대기업 회장에 대해 경찰이 본격적인 수사에 나섰다.\nPolice have launched a full-scale investigation into a conglomerate chairman who caused controversy over abuse of power by ordering hundreds of employees to report to work in the middle of the night.\n\n서울 강서경찰서는 이해욱 디엘(DL)그룹 회장의 직장 내 갑질 의혹과 관련해 고발인 조사를 진행한다고 밝혔다.\nThe Seoul Gangseo Police Station announced that it is conducting an investigation of the complainant regarding allegations of workplace abuse of power by DL Group Chairman Lee Hae-wook.\n\n경찰은 이 회장을 법 위반 혐의로 고발한 시민단체 서민민생대책위원회 관계자를 불러 사실관계를 확인할 예정이다.\nThe police plan to summon an official from the People's Livelihood Countermeasures Committee, a civic group that reported Chairman Lee on charges of breaking the law, to verify the facts.\n\n이 회장에게 적용된 혐의는 근로기준법 위반과 형법상 강요 및 모욕 등이다.\nThe charges applied to Chairman Lee include violations of the Labor Standards Act as well as coercion and insult under criminal law.\n\n사건은 지난달 27일 밤 10시 무렵 디엘이앤씨(DL이앤씨) 플랜트 부문에서 발생했다.\nThe incident occurred around 10 p.m. on the 27th of last month in the plant division of DL E&C.\n\n이 회장은 늦은 밤에 해당 부서 직원 약 400명에게 즉시 회사로 출근하라는 지시를 내린 것으로 알려졌다.\nChairman Lee reportedly ordered approximately 400 employees of that department to report to work immediately late at night.\n\n갑작스러운 야간 호출 소식이 알려지면서 직장인과 시민사회 사이에서 큰 논란이 불거졌다.\nAs news of the sudden late-night summons became known, great controversy flared up among workers and civil society.\n\n시민단체는 이러한 야간 소집 지시가 명백한 직권남용이자 근로자에 대한 갑질이라며 경찰에 고발장을 제출했다.\nThe civic group submitted a complaint to the police, arguing that this night summons order was a clear abuse of authority and an abuse of power against workers.\n\n고발인 조사를 시작으로 경찰은 당시 출근 지시가 내려진 구체적인 경위와 위법성 여부를 파악할 방침이다.\nStarting with the investigation of the complainant, the police intend to determine the specific circumstances under which the order to report to work was issued and whether it was illegal.\n\n경찰이 수사에 속도를 내면서 향후 이 회장에 대한 직접 조사 여부에도 관심이 쏠리고 있다.\nAs police accelerate the investigation, attention is also focusing on whether Chairman Lee himself will be directly questioned in the future.",
+        "vocab": [
+            {
+                "word": "소집",
+                "meaning": "calling together, summoning",
+                "example_ko": "교장 선생님은 방과 후에 전교생을 강당으로 [소집했다].",
+                "example_en": "The principal summoned all students to the auditorium after school."
+            },
+            {
+                "word": "갑질",
+                "meaning": "abuse of power, bossing around",
+                "example_ko": "직장 상사의 부당한 [갑질을] 신고하는 사람들이 늘고 있다.",
+                "example_en": "More people are reporting unfair abuses of power by their superiors at work."
+            },
+            {
+                "word": "본격적",
+                "meaning": "full-scale, genuine",
+                "example_ko": "봄이 되면서 공원의 꽃들이 [본격적으로] 피기 시작했다.",
+                "example_en": "With the arrival of spring, flowers in the park began to bloom in earnest."
+            },
+            {
+                "word": "의혹",
+                "meaning": "suspicion, doubt",
+                "example_ko": "그 사건에 대한 [의혹이] 아직 완전히 풀리지 않았다.",
+                "example_en": "The suspicions surrounding the incident have not yet been completely resolved."
+            },
+            {
+                "word": "고발인",
+                "meaning": "complainant, accuser",
+                "example_ko": "경찰은 사건의 진실을 밝히기 위해 [고발인을] 먼저 불렀다.",
+                "example_en": "The police first called in the complainant to uncover the truth of the case."
+            },
+            {
+                "word": "혐의",
+                "meaning": "charge, suspicion of crime",
+                "example_ko": "그는 회사 돈을 훔친 [혐의로] 조사를 받고 있다.",
+                "example_en": "He is under investigation on charges of stealing company money."
+            },
+            {
+                "word": "위반",
+                "meaning": "violation, infringement",
+                "example_ko": "교통 규칙을 [위반하면] 무거운 벌금을 내야 한다.",
+                "example_en": "If you violate traffic rules, you must pay a heavy fine."
+            },
+            {
+                "word": "모욕",
+                "meaning": "insult, contempt",
+                "example_ko": "다른 사람의 외모를 놀리는 것은 큰 [모욕이] 될 수 있다.",
+                "example_en": "Teasing someone about their appearance can be a big insult."
+            },
+            {
+                "word": "경위",
+                "meaning": "details, circumstances",
+                "example_ko": "선생님은 싸움이 일어난 [경위를] 학생들에게 물어보았다.",
+                "example_en": "The teacher asked the students about the circumstances of how the fight started."
+            },
+            {
+                "word": "파악하다",
+                "meaning": "to grasp, to figure out",
+                "example_ko": "우리는 시험 문제를 풀기 전에 질문의 뜻을 잘 [파악해야] 한다.",
+                "example_en": "We must grasp the meaning of the questions well before solving test problems."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-04",
+        "published_at": "2026-12-04 05:59",
+        "title": "'투자의 전설' 워런 버핏 별세…210조 원 유산 기부 착수",
+        "body": "세계적인 투자자이자 버크셔해서웨이의 명예회장인 워런 버핏이 96세를 일기로 세상을 떠났다. 현지시간 1일 그의 별세 소식이 전해지면서 전 세계 금융 시장과 사회 각계에서 애도의 물결이 이어졌다. 생전에 큰 부를 쌓은 버핏의 별세와 함께 그가 남긴 막대한 유산의 활용 방안에 관심이 집중되고 있다. 버핏은 첫 번째 아내와의 사이에서 수전, 하워드, 피터 등 세 자녀를 두었다. 그가 남긴 재산은 약 210조 원에 달하는 것으로 추산되고 있다. 버핏은 이 엄청난 자산 가운데 무려 99.5%를 사회에 환원하겠다는 약속을 남겼다. 이에 따라 막대한 유산은 세 자녀가 공동으로 운영하는 공익 신탁을 통해 자선 단체에 기부될 예정이다. 앞서 버핏은 자신의 재산 대부분을 자선 활동에 사용하겠다는 뜻을 여러 차례 공개적으로 밝혀 왔다. 블룸버그 통신은 이러한 대규모 재산 재분배가 성공한다면 인류 역사상 전례가 없는 일이 될 것이라고 평가했다. 다만 이 방대한 기부 계획을 제대로 완수하지 못할 경우 버핏의 약속은 미완성으로 남을 수 있다는 분석도 함께 제기되었다.",
+        "translation": "세계적인 투자자이자 버크셔해서웨이의 명예회장인 워런 버핏이 96세를 일기로 세상을 떠났다.\nWarren Buffett, the world-renowned investor and honorary chairman of Berkshire Hathaway, has passed away at the age of 96.\n\n현지시간 1일 그의 별세 소식이 전해지면서 전 세계 금융 시장과 사회 각계에서 애도의 물결이 이어졌다.\nAs news of his passing spread on the 1st local time, a wave of condolences followed from global financial markets and all walks of life.\n\n생전에 큰 부를 쌓은 버핏의 별세와 함께 그가 남긴 막대한 유산의 활용 방안에 관심이 집중되고 있다.\nAlong with the passing of Buffett, who accumulated immense wealth during his lifetime, attention is focusing on how his enormous estate will be utilized.\n\n버핏은 첫 번째 아내와의 사이에서 수전, 하워드, 피터 등 세 자녀를 두었다.\nBuffett had three children—Susan, Howard, and Peter—with his first wife.\n\n그가 남긴 재산은 약 210조 원에 달하는 것으로 추산되고 있다.\nThe assets he left behind are estimated to reach approximately 210 trillion won.\n\n버핏은 이 엄청난 자산 가운데 무려 99.5%를 사회에 환원하겠다는 약속을 남겼다.\nBuffett left a pledge to return an astonishing 99.5% of these enormous assets back to society.\n\n이에 따라 막대한 유산은 세 자녀가 공동으로 운영하는 공익 신탁을 통해 자선 단체에 기부될 예정이다.\nAccordingly, the vast inheritance is scheduled to be donated to charities through charitable trusts jointly run by the three children.\n\n앞서 버핏은 자신의 재산 대부분을 자선 활동에 사용하겠다는 뜻을 여러 차례 공개적으로 밝혀 왔다.\nPreviously, Buffett had publicly expressed his intention multiple times to use most of his wealth for charitable activities.\n\n블룸버그 통신은 이러한 대규모 재산 재분배가 성공한다면 인류 역사상 전례가 없는 일이 될 것이라고 평가했다.\nBloomberg News assessed that if this large-scale redistribution of wealth succeeds, it will be unprecedented in human history.\n\n다만 이 방대한 기부 계획을 제대로 완수하지 못할 경우 버핏의 약속은 미완성으로 남을 수 있다는 분석도 함께 제기되었다.\nHowever, analyses were also raised that if this extensive donation plan is not properly fulfilled, Buffett's pledge could remain uncompleted.",
+        "vocab": [
+            {
+                "word": "별세",
+                "meaning": "passing away, decease",
+                "example_ko": "유명한 소설가의 [별세] 소식에 많은 독자가 슬퍼했다.",
+                "example_en": "Many readers grieved at the news of the famous novelist's passing."
+            },
+            {
+                "word": "막대하다",
+                "meaning": "immense, enormous",
+                "example_ko": "홍수로 인해 마을 전체가 [막대한] 피해를 입었다.",
+                "example_en": "The whole village suffered immense damage due to the flood."
+            },
+            {
+                "word": "유산",
+                "meaning": "inheritance, legacy",
+                "example_ko": "부모님은 자녀들에게 소중한 가르침을 [유산으로] 남겨 주셨다.",
+                "example_en": "The parents left precious teachings to their children as a legacy."
+            },
+            {
+                "word": "추산되다",
+                "meaning": "to be estimated",
+                "example_ko": "이번 축제에 참여한 방문객은 만 명 이상으로 [추산된다].",
+                "example_en": "The number of visitors who attended this festival is estimated to be over ten thousand."
+            },
+            {
+                "word": "자산",
+                "meaning": "assets, wealth",
+                "example_ko": "건강은 사람이 가진 가장 소중한 [자산이다].",
+                "example_en": "Health is the most valuable asset a person has."
+            },
+            {
+                "word": "공익",
+                "meaning": "public interest",
+                "example_ko": "정부는 개인의 이익보다 [공익을] 우선으로 생각해야 한다.",
+                "example_en": "The government should prioritize the public interest over individual interests."
+            },
+            {
+                "word": "신탁",
+                "meaning": "trust",
+                "example_ko": "그는 노후를 위해 재산을 전문 기관에 [신탁하기로] 결정했다.",
+                "example_en": "He decided to place his assets in trust with a specialized institution for his retirement."
+            },
+            {
+                "word": "자선",
+                "meaning": "charity, philanthropy",
+                "example_ko": "겨울마다 불우한 이웃을 돕는 [자선] 행사가 열린다.",
+                "example_en": "Every winter, charity events are held to help neighbors in need."
+            },
+            {
+                "word": "재분배",
+                "meaning": "redistribution",
+                "example_ko": "세금 정책은 국가의 부를 골고루 [재분배하는] 역할을 한다.",
+                "example_en": "Tax policy serves the role of redistributing a nation's wealth evenly."
+            },
+            {
+                "word": "전례",
+                "meaning": "precedent",
+                "example_ko": "이번 사건은 과거에 비슷한 [전례를] 찾아보기 어렵다.",
+                "example_en": "It is difficult to find a similar precedent in the past for this case."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-03",
         "published_at": "2026-12-03 20:21",
         "title": "'국민주권의 날' 첫 공식 기념식 개최…여야, 행사 두고 엇갈린 반응",

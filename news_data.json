@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 02:53",
+        "title": "국정원 \"김주애에게 오빠가 있어도 후계자 될 상황 아니다\"",
+        "body": "국가정보원은 북한 김정은 국무위원장에게 아들이 있다고 하더라도 후계자가 될 상황은 아니라고 밝혔다. 국정원은 국회 정보위원장에게 제출한 인사청문회 관련 요구 자료 답변에서 이러한 분석 결과를 보고했다. 이번 보고는 국정원장 후보자에 대한 국회 검증 과정에서 의원들의 질의에 답변하는 형식으로 이루어졌다. 국정원은 김정은 위원장이 딸인 김주애보다 나이가 어린, 성별 미상의 자녀를 두고 있는 것으로 평가하고 있다고 설명했다. 이어 김주애보다 나이가 많은 오빠가 실제로 존재하는지에 대해서는 현재 확인 작업을 진행하고 있다고 전했다. 하지만 오빠가 실재한다고 가정하더라도 현재 권력 승계 구도에서 김정은의 후계자가 될 수 있는 상황은 아니라고 판단했다. 대북 정보 당국은 북한 내부의 후계 구도 동향을 다각도로 살피며 관련 첩보를 지속해서 검증하고 있다. 이번 답변은 북한의 최고 지도자 가족 관계와 후계자 지명 가능성을 둘러싼 정치권의 관심 속에서 공식적으로 제시되었다.",
+        "translation": "국가정보원은 북한 김정은 국무위원장에게 아들이 있다고 하더라도 후계자가 될 상황은 아니라고 밝혔다.\nThe National Intelligence Service stated that even if North Korean leader Kim Jong-un has a son, the situation does not allow him to become the successor.\n\n국정원은 국회 정보위원장에게 제출한 인사청문회 관련 요구 자료 답변에서 이러한 분석 결과를 보고했다.\nThe NIS reported these analysis results in response to requested materials related to a personnel confirmation hearing submitted to the chairman of the National Assembly's Intelligence Committee.\n\n이번 보고는 국정원장 후보자에 대한 국회 검증 과정에서 의원들의 질의에 답변하는 형식으로 이루어졌다.\nThis report was made in the format of answering questions from lawmakers during the National Assembly's vetting process for the candidate for director of the NIS.\n\n국정원은 김정은 위원장이 딸인 김주애보다 나이가 어린, 성별 미상의 자녀를 두고 있는 것으로 평가하고 있다고 설명했다.\nThe NIS explained that it assesses Chairman Kim has a child younger than his daughter, Kim Ju-ae, whose gender remains unknown.\n\n이어 김주애보다 나이가 많은 오빠가 실제로 존재하는지에 대해서는 현재 확인 작업을 진행하고 있다고 전했다.\nIt further reported that it is currently carrying out verification work regarding whether an older brother older than Kim Ju-ae actually exists.\n\n하지만 오빠가 실재한다고 가정하더라도 현재 권력 승계 구도에서 김정은의 후계자가 될 수 있는 상황은 아니라고 판단했다.\nHowever, it judged that even assuming an older brother does exist, the current power succession framework does not present a situation where he could become Kim Jong-un's successor.\n\n대북 정보 당국은 북한 내부의 후계 구도 동향을 다각도로 살피며 관련 첩보를 지속해서 검증하고 있다.\nIntelligence authorities on North Korea are continuously verifying related intelligence while examining trends in North Korea's internal succession structure from various angles.\n\n이번 답변은 북한의 최고 지도자 가족 관계와 후계자 지명 가능성을 둘러싼 정치권의 관심 속에서 공식적으로 제시되었다.\nThis response was officially presented amid political interest surrounding the top North Korean leader's family relations and the possibility of successor designation.",
+        "vocab": [
+            {
+                "word": "후계자",
+                "meaning": "successor, heir",
+                "example_ko": "그는 오랜 기간 훈련을 거쳐 회사의 다음 [후계자]로 인정받았다.",
+                "example_en": "Through long training, he was recognized as the next successor of the company."
+            },
+            {
+                "word": "인사청문회",
+                "meaning": "confirmation hearing",
+                "example_ko": "국회는 장관 후보자에 대한 [인사청문회]를 다음 주에 열기로 했다.",
+                "example_en": "The National Assembly decided to hold the confirmation hearing for the ministerial candidate next week."
+            },
+            {
+                "word": "제출하다",
+                "meaning": "to submit, to hand in",
+                "example_ko": "회의 전에 필요한 보고서를 부장님께 [제출했습니다].",
+                "example_en": "I submitted the required report to the manager before the meeting."
+            },
+            {
+                "word": "미상",
+                "meaning": "unknown, unidentified",
+                "example_ko": "사고 현장에서 원인 [미상]의 화재가 발생해 경찰이 수사 중이다.",
+                "example_en": "A fire of unknown cause broke out at the accident site, and police are investigating."
+            },
+            {
+                "word": "실재하다",
+                "meaning": "to actually exist",
+                "example_ko": "그 전설 속 동물은 실제로 세상에 [실재하지] 않는다.",
+                "example_en": "That legendary animal does not actually exist in the world."
+            },
+            {
+                "word": "승계",
+                "meaning": "succession, inheritance",
+                "example_ko": "기업의 경영권 [승계] 과정은 법적 절차를 엄격히 따라야 한다.",
+                "example_en": "The management succession process of a corporation must strictly follow legal procedures."
+            },
+            {
+                "word": "구도",
+                "meaning": "structure, composition, setup",
+                "example_ko": "이번 선거는 두 정당 간의 치열한 경쟁 [구도]를 보이고 있다.",
+                "example_en": "This election shows an intense competitive structure between the two political parties."
+            },
+            {
+                "word": "동향",
+                "meaning": "trend, movement, tendency",
+                "example_ko": "정부는 최근 부동산 시장의 가격 [동향]을 면밀하게 살펴보고 있다.",
+                "example_en": "The government is closely examining price trends in the recent real estate market."
+            },
+            {
+                "word": "다각도",
+                "meaning": "many angles, various perspectives",
+                "example_ko": "우리는 문제를 해결하기 위해 [다각도로] 의견을 나누었다.",
+                "example_en": "We shared opinions from various angles to resolve the problem."
+            },
+            {
+                "word": "지명",
+                "meaning": "nomination, designation",
+                "example_ko": "대표는 새 프로젝트의 책임자로 실력 있는 팀장을 [지명했다].",
+                "example_en": "The CEO nominated the capable team manager as the person in charge of the new project."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 02:53",
+        "title": "SK하이닉스, 미국 낸드플래시 공장 건설 철회설에 \"확정된 바 없다\"",
+        "body": "SK하이닉스는 미국 자회사인 솔리다임의 뉴욕주 반도체 공장 건설 철회설에 대해 구체적으로 확정된 바가 없다고 공식 입장을 밝혔다. 최근 일부 외신은 솔리다임이 뉴욕주 북부에 추진하던 450억 달러 규모의 낸드플래시 메모리 반도체 공장 계획을 접었다고 보도했다. 외신 보도에 따르면 미국의 대중국 반도체 장비 수출 통제가 지연되면서 중국 공장에 필요한 추가 장비 반입 허가가 나지 않았다. 아울러 최근 전 세계 낸드플래시 시장의 성장세가 둔화한 점도 투자 계획 철회의 주요 배경으로 지목되었다. 이에 대해 SK하이닉스는 솔리다임이 사업 경쟁력을 강화하고 생산 능력을 확대하기 위해 다양한 방안을 검토하는 중이라고 설명했다. 그러나 회사 측은 현시점에서 미국 공장 건설 계획과 관련해 결정되거나 확정된 구체적인 계획은 없다고 선을 그었다. 글로벌 반도체 시장의 불확실성이 커지면서 주요 반도체 기업들의 대규모 설비 투자 속도 조절 가능성도 함께 거론되고 있다. SK하이닉스는 시장 상황과 규제 환경을 면밀히 주시하며 장기적인 사업 전략을 신중하게 추진할 것으로 예상된다.",
+        "translation": "SK하이닉스는 미국 자회사인 솔리다임의 뉴욕주 반도체 공장 건설 철회설에 대해 구체적으로 확정된 바가 없다고 공식 입장을 밝혔다.\nSK hynix stated its official position that nothing concrete has been finalized regarding rumors of withdrawing its US subsidiary Solidigm's semiconductor plant construction in New York State.\n\n최근 일부 외신은 솔리다임이 뉴욕주 북부에 추진하던 450억 달러 규모의 낸드플래시 메모리 반도체 공장 계획을 접었다고 보도했다.\nRecently, some foreign media reported that Solidigm folded its plan for a 45 billion dollar NAND flash memory semiconductor plant that it had been pursuing in upstate New York.\n\n외신 보도에 따르면 미국의 대중국 반도체 장비 수출 통제가 지연되면서 중국 공장에 필요한 추가 장비 반입 허가가 나지 않았다.\nAccording to foreign press reports, as the US semiconductor equipment export controls against China were delayed, permission to bring in additional equipment needed for its Chinese factory was not granted.\n\n아울러 최근 전 세계 낸드플래시 시장의 성장세가 둔화한 점도 투자 계획 철회의 주요 배경으로 지목되었다.\nIn addition, the recent slowdown in the growth of the global NAND flash market was also pointed out as a primary background factor for the withdrawal of the investment plan.\n\n이에 대해 SK하이닉스는 솔리다임이 사업 경쟁력을 강화하고 생산 능력을 확대하기 위해 다양한 방안을 검토하는 중이라고 설명했다.\nIn response, SK hynix explained that Solidigm is reviewing various options to strengthen business competitiveness and expand production capacity.\n\n그러나 회사 측은 현시점에서 미국 공장 건설 계획과 관련해 결정되거나 확정된 구체적인 계획은 없다고 선을 그었다.\nHowever, the company drew the line, saying there are no specific plans decided or finalized regarding the US plant construction project at this point in time.\n\n글로벌 반도체 시장의 불확실성이 커지면서 주요 반도체 기업들의 대규모 설비 투자 속도 조절 가능성도 함께 거론되고 있다.\nAs uncertainty in the global semiconductor market increases, the possibility of major semiconductor firms adjusting the pace of large-scale facility investments is also being mentioned.\n\nSK하이닉스는 시장 상황과 규제 환경을 면밀히 주시하며 장기적인 사업 전략을 신중하게 추진할 것으로 예상된다.\nSK hynix is expected to prudently pursue its long-term business strategy while closely monitoring market conditions and regulatory environments.",
+        "vocab": [
+            {
+                "word": "자회사",
+                "meaning": "subsidiary company",
+                "example_ko": "본사는 해외 시장 개척을 위해 현지에 새로운 [자회사를] 세웠다.",
+                "example_en": "The head office established a new subsidiary locally to pioneer overseas markets."
+            },
+            {
+                "word": "철회",
+                "meaning": "withdrawal, revocation",
+                "example_ko": "노조의 반발이 심해지자 회사는 기존 정책의 [철회를] 결정했다.",
+                "example_en": "As the labor union's opposition grew fierce, the company decided on the withdrawal of the existing policy."
+            },
+            {
+                "word": "접다",
+                "meaning": "to fold, to give up (a plan/dream)",
+                "example_ko": "그는 자금 부족으로 인해 오랜 기간 준비한 사업 계획을 [접었다].",
+                "example_en": "He gave up the business plan he had prepared for a long time due to a lack of funds."
+            },
+            {
+                "word": "반입",
+                "meaning": "bringing in, carrying in",
+                "example_ko": "도서관 안으로 음식물을 [반입하는] 행동은 금지되어 있다.",
+                "example_en": "Carrying food into the library is prohibited."
+            },
+            {
+                "word": "둔화하다",
+                "meaning": "to slow down",
+                "example_ko": "물가 상승률이 점차 [둔화하면서] 가계의 부담이 다소 줄었다.",
+                "example_en": "As inflation gradually slowed down, the burden on households decreased somewhat."
+            },
+            {
+                "word": "검토하다",
+                "meaning": "to review, to examine",
+                "example_ko": "새로운 제안서를 면밀하게 [검토한] 후에 계약 여부를 결정하겠습니다.",
+                "example_en": "We will decide whether to sign the contract after closely reviewing the new proposal."
+            },
+            {
+                "word": "선을 긋다",
+                "meaning": "to draw a line, to set a clear boundary",
+                "example_ko": "그는 이번 사건과 자신은 아무런 관련이 없다며 분명하게 [선을 그었다].",
+                "example_en": "He clearly drew the line, stating that he had no involvement in this incident."
+            },
+            {
+                "word": "불확실성",
+                "meaning": "uncertainty",
+                "example_ko": "경제적 [불확실성이] 커지자 소비자들은 지출을 크게 줄이기 시작했다.",
+                "example_en": "As economic uncertainty grew, consumers began to significantly cut back on spending."
+            },
+            {
+                "word": "설비",
+                "meaning": "facility, equipment",
+                "example_ko": "공장은 생산 효율을 높이기 위해 최신 자동화 [설비를] 도입했다.",
+                "example_en": "The factory introduced the latest automated equipment to raise production efficiency."
+            },
+            {
+                "word": "주시하다",
+                "meaning": "to observe closely, to watch carefully",
+                "example_ko": "투자자들은 환율 변동 추이를 숨죽이고 [주시하고] 있다.",
+                "example_en": "Investors are closely watching the trend of exchange rate fluctuations with bated breath."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 02:53",
+        "title": "화순전남대병원 랜섬웨어 추정 전산 장애 발생…진료는 정상 진행",
+        "body": "암 전문 병원인 화순전남대학교병원에서 랜섬웨어 공격으로 추정되는 전산 장애가 발생해 당국이 조사에 나섰다. 병원 측에 따르면 지난 2일 오후 환자 정보를 조회할 수 없는 내부 전산 시스템의 마비 현상이 나타났다. 병원 관계자들은 원인을 진단하는 과정에서 외부 해커의 공격 정황을 확인하고 국가정보원과 보건복지부 등 관계 당국에 즉각 신고했다. 신고를 접수한 관계 기관들은 환자 개인정보의 유출 여부와 시스템 침입의 정확한 경위를 파악하고 있다. 다행히 현재까지 이번 전산 장애로 인한 구체적인 피해 사례는 확인되지 않은 상태이다. 또한 검사와 진료, 처방, 수술 등 환자를 치료하기 위한 핵심 의료 업무는 차질 없이 정상적으로 이루어지고 있다. 병원 측은 추가 피해 확산을 방지하기 위해 네트워크 분리와 의심 인터넷 주소 차단, 백신 점검 등 긴급 조치를 취했다. 최근 주요 대학병원 등 전국 각지의 의료기관을 노린 랜섬웨어 공격이 잇따르고 있어 철저한 보안 관리가 요구된다.",
+        "translation": "암 전문 병원인 화순전남대학교병원에서 랜섬웨어 공격으로 추정되는 전산 장애가 발생해 당국이 조사에 나섰다.\nA computer system disruption presumed to be a ransomware attack occurred at Hwasun Chonnam National University Hospital, a cancer specialty hospital, prompting authorities to launch an investigation.\n\n병원 측에 따르면 지난 2일 오후 환자 정보를 조회할 수 없는 내부 전산 시스템의 마비 현상이 나타났다.\nAccording to the hospital, paralysis of the internal computerized system preventing the lookup of patient information occurred on the afternoon of the 2nd.\n\n병원 관계자들은 원인을 진단하는 과정에서 외부 해커의 공격 정황을 확인하고 국가정보원과 보건복지부 등 관계 당국에 즉각 신고했다.\nHospital officials confirmed circumstances of an external hacker attack in the process of diagnosing the cause and immediately reported it to relevant authorities, including the National Intelligence Service and the Ministry of Health and Welfare.\n\n신고를 접수한 관계 기관들은 환자 개인정보의 유출 여부와 시스템 침입의 정확한 경위를 파악하고 있다.\nHaving received the report, relevant agencies are looking into whether patient personal information was leaked and the exact circumstances of the system breach.\n\n다행히 현재까지 이번 전산 장애로 인한 구체적인 피해 사례는 확인되지 않은 상태이다.\nFortunately, up to now, no specific damage cases caused by this computerized system disruption have been confirmed.\n\n또한 검사와 진료, 처방, 수술 등 환자를 치료하기 위한 핵심 의료 업무는 차질 없이 정상적으로 이루어지고 있다.\nIn addition, core medical operations for treating patients, such as tests, diagnosis, prescriptions, and surgeries, are being conducted normally without disruption.\n\n병원 측은 추가 피해 확산을 방지하기 위해 네트워크 분리와 의심 인터넷 주소 차단, 백신 점검 등 긴급 조치를 취했다.\nTo prevent the further spread of damage, the hospital took emergency measures such as network separation, blocking suspicious IP addresses, and antivirus inspections.\n\n최근 주요 대학병원 등 전국 각지의 의료기관을 노린 랜섬웨어 공격이 잇따르고 있어 철저한 보안 관리가 요구된다.\nWith ransomware attacks targeting medical institutions across the country, such as major university hospitals, continuing in succession recently, thorough security management is required.",
+        "vocab": [
+            {
+                "word": "전산",
+                "meaning": "computation, computerized data processing",
+                "example_ko": "은행 [전산] 시스템 점검으로 인해 주말 동안 온라인 송금이 중단된다.",
+                "example_en": "Online wire transfers are suspended over the weekend due to a bank computerized system check."
+            },
+            {
+                "word": "조회하다",
+                "meaning": "to look up, to inquire, to check",
+                "example_ko": "인터넷 사이트에서 본인의 배송 현황을 간편하게 [조회할] 수 있다.",
+                "example_en": "You can easily check your shipping status on the internet site."
+            },
+            {
+                "word": "마비",
+                "meaning": "paralysis, stoppage",
+                "example_ko": "폭설로 인해 시내 도로의 교통이 완전히 [마비]되었다.",
+                "example_en": "Traffic on downtown roads was completely paralyzed due to the heavy snowfall."
+            },
+            {
+                "word": "정황",
+                "meaning": "circumstances, signs",
+                "example_ko": "경찰은 용의자가 현장에 머물렀던 여러 [정황을] 포착했다.",
+                "example_en": "The police caught several circumstances indicating that the suspect stayed at the scene."
+            },
+            {
+                "word": "유출",
+                "meaning": "leak, spill, outflow",
+                "example_ko": "회사는 고객 정보 [유출] 사고에 대해 머리 숙여 사과했다.",
+                "example_en": "The company bowed its head and apologized for the customer information leak incident."
+            },
+            {
+                "word": "경위",
+                "meaning": "particulars, course of events, details",
+                "example_ko": "사고가 일어난 구체적인 [경위를] 조사관에게 차근차근 설명했다.",
+                "example_en": "I explained the specific particulars of how the accident happened step-by-step to the investigator."
+            },
+            {
+                "word": "차질",
+                "meaning": "setback, glitch, hitch",
+                "example_ko": "부품 공급에 문제가 생겨 공장 가동에 [차질이] 빚어졌다.",
+                "example_en": "A problem occurred in parts supply, causing a setback to factory operations."
+            },
+            {
+                "word": "확산",
+                "meaning": "spread, proliferation",
+                "example_ko": "보건 당국은 감염병의 빠른 [확산을] 막기 위해 방역을 강화했다.",
+                "example_en": "Health authorities strengthened quarantine measures to block the rapid spread of the infectious disease."
+            },
+            {
+                "word": "잇따르다",
+                "meaning": "to occur one after another, to follow continuously",
+                "example_ko": "장마철이 시작되면서 전국적으로 침수 피해가 [잇따르고] 있다.",
+                "example_en": "As the rainy season begins, flooding damages are continuing one after another nationwide."
+            },
+            {
+                "word": "보안",
+                "meaning": "security",
+                "example_ko": "기업 비밀을 지키기 위해 컴퓨터 [보안] 프로그램을 즉시 설치했다.",
+                "example_en": "I immediately installed a computer security program to protect trade secrets."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 02:53",
+        "title": "트럼프 \"G20 정상회의에 15개국 추가 참석\"…푸틴은 불참",
+        "body": "도널드 트럼프 미국 대통령은 오는 14일 열리는 주요 20개국 정상회의에 15개 나라가 추가로 참가한다고 밝혔다. 트럼프 대통령은 백악관에서 취재진을 만나 기존 회원국 20개국에 더해 매우 중요하고 규모가 큰 국가들이 참석할 예정이라고 말했다. 이어 추가로 참석하는 국가들은 스스로 참가를 요청해왔으며, 발언권 없이 회의에 참여하게 될 것이라고 설명했다. 한편 블라디미르 푸틴 러시아 대통령의 정상회의 참석 여부에 대해서는 러시아의 최고위급 인사가 대신 참석할 것이라고 답했다. 트럼프 대통령은 앞서 열린 다자회의 계기에 푸틴 대통령을 공식 초청했으나, 러시아 측은 사실상 불참 의사를 전한 것으로 해석된다. 이에 따라 미국에서 기대를 모았던 미중러 3자 정상회담이 성사될 가능성은 매우 희박해진 상황이다. 과거에도 러시아 외무장관의 다자회의 참석을 두고 미국과 유럽 국가들 사이에 외교적 갈등이 빚어진 바 있다. 트럼프 대통령은 이번 정상회의에 참석하는 다른 나라 정상들을 위해 플로리다주에 있는 자신의 자택에서 만찬을 열 계획이다.",
+        "translation": "도널드 트럼프 미국 대통령은 오는 14일 열리는 주요 20개국 정상회의에 15개 나라가 추가로 참가한다고 밝혔다.\nUS President Donald Trump announced that 15 countries will additionally participate in the G20 summit scheduled for the 14th.\n\n트럼프 대통령은 백악관에서 취재진을 만나 기존 회원국 20개국에 더해 매우 중요하고 규모가 큰 국가들이 참석할 예정이라고 말했다.\nPresident Trump met with reporters at the White House and stated that in addition to the existing 20 member nations, very important and large countries are scheduled to attend.\n\n이어 추가로 참석하는 국가들은 스스로 참가를 요청해왔으며, 발언권 없이 회의에 참여하게 될 것이라고 설명했다.\nHe further explained that the additionally attending countries requested to participate on their own, and that they will take part in the meeting without speaking rights.\n\n한편 블라디미르 푸틴 러시아 대통령의 정상회의 참석 여부에 대해서는 러시아의 최고위급 인사가 대신 참석할 것이라고 답했다.\nMeanwhile, regarding whether Russian President Vladimir Putin will attend the summit, he answered that a top-ranking Russian official will attend instead.\n\n트럼프 대통령은 앞서 열린 다자회의 계기에 푸틴 대통령을 공식 초청했으나, 러시아 측은 사실상 불참 의사를 전한 것으로 해석된다.\nPresident Trump had officially invited President Putin on the occasion of an earlier multilateral conference, but it is interpreted that the Russian side virtually communicated its intention not to attend.\n\n이에 따라 미국에서 기대를 모았던 미중러 3자 정상회담이 성사될 가능성은 매우 희박해진 상황이다.\nAccordingly, the possibility that the US-China-Russia trilateral summit, which had raised expectations in the US, will take place has become very slim.\n\n과거에도 러시아 외무장관의 다자회의 참석을 두고 미국과 유럽 국가들 사이에 외교적 갈등이 빚어진 바 있다.\nIn the past as well, diplomatic conflict arose between the US and European nations over the Russian foreign minister's attendance at multilateral conferences.\n\n트럼프 대통령은 이번 정상회의에 참석하는 다른 나라 정상들을 위해 플로리다주에 있는 자신의 자택에서 만찬을 열 계획이다.\nPresident Trump plans to host a dinner at his private estate in Florida for leaders of other nations attending this summit.",
+        "vocab": [
+            {
+                "word": "대표단",
+                "meaning": "delegation, representative group",
+                "example_ko": "국제 회의에 참석하기 위해 각국 정부의 [대표단이] 속속 도착했다.",
+                "example_en": "Delegations from governments of each country arrived one after another to attend the international conference."
+            },
+            {
+                "word": "발언권",
+                "meaning": "right to speak, voice",
+                "example_ko": "모든 회원에게 자유롭게 의견을 말할 수 있는 [발언권이] 주어진다.",
+                "example_en": "All members are given the right to speak so they can freely express their opinions."
+            },
+            {
+                "word": "이례적",
+                "meaning": "exceptional, unusual, unprecedented",
+                "example_ko": "신입 사원이 프로젝트 책임자로 뽑힌 것은 대단히 [이례적인] 일이다.",
+                "example_en": "That a new employee was selected as a project manager is a highly exceptional matter."
+            },
+            {
+                "word": "최고위급",
+                "meaning": "highest-ranking, top-level",
+                "example_ko": "두 나라는 갈등을 해소하기 위해 [최고위급] 회담을 열기로 합의했다.",
+                "example_en": "The two countries agreed to hold top-level talks to resolve the conflict."
+            },
+            {
+                "word": "불참",
+                "meaning": "absence, non-attendance",
+                "example_ko": "개인적인 사정으로 인해 내일 동창회 모임에 [불참하게] 되었다.",
+                "example_en": "Due to personal reasons, I ended up not attending tomorrow's alumni gathering."
+            },
+            {
+                "word": "통보하다",
+                "meaning": "to notify, to inform",
+                "example_ko": "항공사는 승객들에게 비행기 출발 시간이 변경되었음을 [통보했다].",
+                "example_en": "The airline notified passengers that the flight departure time had changed."
+            },
+            {
+                "word": "성사되다",
+                "meaning": "to be accomplished, to come through, to materialize",
+                "example_ko": "오랜 협상 끝에 마침내 두 기업의 인수 계약이 [성사되었다].",
+                "example_en": "After long negotiations, the acquisition contract between the two companies was finally concluded."
+            },
+            {
+                "word": "희박하다",
+                "meaning": "rare, slim, faint",
+                "example_ko": "날씨가 매우 흐려서 오늘 밤에 별을 볼 수 있는 가능성은 [희박하다].",
+                "example_en": "Because the weather is very overcast, the possibility of seeing stars tonight is slim."
+            },
+            {
+                "word": "갈등",
+                "meaning": "conflict, dispute",
+                "example_ko": "서로 다른 가치관으로 인해 구성원들 사이에 심한 [갈등이] 생겼다.",
+                "example_en": "Due to differing values, serious conflict arose among the members."
+            },
+            {
+                "word": "만찬",
+                "meaning": "banquet, formal dinner",
+                "example_ko": "외국 손님들을 따뜻하게 맞이하기 위해 호텔에서 성대한 [만찬을] 열었다.",
+                "example_en": "A grand banquet was held at the hotel to warmly welcome the foreign guests."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-04",
         "published_at": "2026-12-04 19:36",
         "title": "전국 법원장 회의, 대법원장 탄핵 시도에 강력 반발",

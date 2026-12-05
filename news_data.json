@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-05",
+        "published_at": "2026-12-05 11:51",
+        "title": "국민의힘, 민주당의 대법원장 탄핵 추진에 강력 반발",
+        "body": "국민의힘은 더불어민주당이 조희대 대법원장에 대한 탄핵을 무리하게 추진하고 있다며 강하게 비판했다. 국민의힘 대변인은 논평을 통해 민주당이 탄핵소추안 발의 전부터 헌법기관을 협박하고 있다고 주장했다. 특히 대법원장 탄핵이 기각되면 헌법재판소가 문을 닫아야 한다는 식의 주장은 도를 넘은 발언이라고 지적했다. 또한 사법부와 법조계 전반에서 잇따라 경고의 목소리가 나오고 있음에도 민주당이 이를 무시하고 있다고 꼬집었다. 여당 의원들은 만약 헌법재판소에서 탄핵안이 기각된다면 민주당이 모든 정치적 책임을 져야 한다고 목소리를 높였다. 헌법기관을 위협하고 삼권분립의 원칙을 무너뜨리려는 시도를 국민이 결코 용납하지 않을 것이라는 경고도 덧붙였다. 여당 지도부는 민주당이 정략적인 목적을 위해 사법부를 흔드는 행위를 즉각 중단해야 한다고 촉구했다. 이번 사안을 둘러싸고 사법부의 독립성을 지켜야 한다는 여당과 법원의 책임을 묻겠다는 야당 사이의 대립이 갈수록 깊어지고 있다.",
+        "translation": "국민의힘은 더불어민주당이 조희대 대법원장에 대한 탄핵을 무리하게 추진하고 있다며 강하게 비판했다.\nThe People Power Party strongly criticized the Democratic Party of Korea, saying it is unreasonably pushing for the impeachment of Chief Justice Cho Hee-dae.\n\n국민의힘 대변인은 논평을 통해 민주당이 탄핵소추안 발의 전부터 헌법기관을 협박하고 있다고 주장했다.\nIn a commentary, the People Power Party spokesperson claimed that the Democratic Party has been threatening a constitutional institution even before proposing the impeachment motion.\n\n특히 대법원장 탄핵이 기각되면 헌법재판소가 문을 닫아야 한다는 식의 주장은 도를 넘은 발언이라고 지적했다.\nIn particular, the spokesperson pointed out that asserting the Constitutional Court should close down if the chief justice's impeachment is dismissed was an excessive remark that crossed the line.\n\n또한 사법부와 법조계 전반에서 잇따라 경고의 목소리가 나오고 있음에도 민주당이 이를 무시하고 있다고 꼬집었다.\nFurthermore, they pointed out that the Democratic Party is ignoring consecutive voices of warning emerging from across the judiciary and legal community.\n\n여당 의원들은 만약 헌법재판소에서 탄핵안이 기각된다면 민주당이 모든 정치적 책임을 져야 한다고 목소리를 높였다.\nRuling party lawmakers raised their voices, stating that if the impeachment motion is dismissed by the Constitutional Court, the Democratic Party must take full political responsibility.\n\n헌법기관을 위협하고 삼권분립의 원칙을 무너뜨리려는 시도를 국민이 결코 용납하지 않을 것이라는 경고도 덧붙였다.\nThey also added a warning that the public will never tolerate attempts to threaten constitutional institutions and dismantle the principle of the separation of powers.\n\n여당 지도부는 민주당이 정략적인 목적을 위해 사법부를 흔드는 행위를 즉각 중단해야 한다고 촉구했다.\nThe ruling party leadership urged the Democratic Party to immediately cease actions that shake the judiciary for political purposes.\n\n이번 사안을 둘러싸고 사법부의 독립성을 지켜야 한다는 여당과 법원의 책임을 묻겠다는 야당 사이의 대립이 갈수록 깊어지고 있다.\nSurrounding this issue, the confrontation between the ruling party demanding the protection of judicial independence and the opposition party determined to hold the courts accountable is deepening further.",
+        "vocab": [
+            {
+                "word": "추진하다",
+                "meaning": "to push forward, to promote",
+                "example_ko": "정부는 새로운 복지 정책을 빠르게 [추진하고] 있다.",
+                "example_en": "The government is quickly pushing forward with new welfare policies."
+            },
+            {
+                "word": "기각되다",
+                "meaning": "to be dismissed, to be rejected (by a court)",
+                "example_ko": "법원에서 피고인의 요청이 결국 [기각되었다].",
+                "example_en": "The defendant's request was ultimately dismissed by the court."
+            },
+            {
+                "word": "헌법기관",
+                "meaning": "constitutional institution",
+                "example_ko": "선거관리위원회는 선거의 공정성을 지키는 중요한 [헌법기관]이다.",
+                "example_en": "The National Election Commission is an important constitutional institution that maintains the fairness of elections."
+            },
+            {
+                "word": "사법부",
+                "meaning": "the judiciary, the judicial branch",
+                "example_ko": "[사법부]는 법률에 따라 공정한 판결을 내려야 한다.",
+                "example_en": "The judiciary must deliver fair rulings in accordance with the law."
+            },
+            {
+                "word": "논평",
+                "meaning": "commentary, editorial statement",
+                "example_ko": "대변인은 오늘 아침 기자들에게 공식 [논평]을 발표했다.",
+                "example_en": "The spokesperson released an official commentary to reporters this morning."
+            },
+            {
+                "word": "삼권분립",
+                "meaning": "separation of powers",
+                "example_ko": "민주주의 국가에서는 [삼권분립]의 원칙이 엄격히 지켜져야 한다.",
+                "example_en": "In a democratic nation, the principle of separation of powers must be strictly preserved."
+            },
+            {
+                "word": "발의하다",
+                "meaning": "to propose (a bill or motion)",
+                "example_ko": "국회의원 열 명이 새로운 법안을 함께 [발의했다].",
+                "example_en": "Ten lawmakers jointly proposed a new bill."
+            },
+            {
+                "word": "용납하다",
+                "meaning": "to tolerate, to permit",
+                "example_ko": "선생님은 시험 중 부정행위를 결코 [용납하지] 않는다.",
+                "example_en": "The teacher never tolerates cheating during exams."
+            },
+            {
+                "word": "독립성",
+                "meaning": "independence",
+                "example_ko": "언론의 [독립성]을 보장하는 것은 민주 사회에서 필수적이다.",
+                "example_en": "Guaranteeing the independence of the media is essential in a democratic society."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, to demand strongly",
+                "example_ko": "시민단체는 사고의 원인을 명확히 밝히라고 [촉구했다].",
+                "example_en": "Civil groups urged the clarification of the clear cause of the accident."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 11:51",
+        "title": "트럼프, TSMC 공장 기공식 참석…반도체 패권 강조",
+        "body": "도널드 트럼프 미국 대통령이 대만 TSMC의 미국 애리조나 공장 기공식에 직접 참석했다. 트럼프 대통령은 반도체 기술을 지배하는 국가가 미래를 지배한다고 역설했다. 반도체는 자동차와 항공은 물론 국방과 금융 등 현대 사회 모든 산업의 필수적인 핵심 요소라고 평가했다. 또한 이번 공장 설립을 세계의 권력과 자원이 미국으로 돌아오는 거대한 변화의 상징이라고 자평했다. 특히 자신이 추진한 강력한 관세 정책이 글로벌 기업들의 미국 내 생산을 이끌었다고 주장했다. 이날 행사에서 TSMC 측은 미국 내에 천억 달러 규모의 추가 투자를 진행하겠다는 계획을 공개했다. 이번 투자를 계기로 미국 중심의 반도체 공급망 재편이 한층 가속화될 것으로 보인다. 세계 최대 파운드리 기업의 대규모 투자는 미국 내 첨단 제조업 부활에 큰 힘을 실어줄 전망이다.",
+        "translation": "도널드 트럼프 미국 대통령이 대만 TSMC의 미국 애리조나 공장 기공식에 직접 참석했다.\nU.S. President Donald Trump attended the groundbreaking ceremony of Taiwan's TSMC factory in Arizona in person.\n\n트럼프 대통령은 반도체 기술을 지배하는 국가가 미래를 지배한다고 역설했다.\nPresident Trump emphasized that the nation that dominates semiconductor technology will dominate the future.\n\n반도체는 자동차와 항공은 물론 국방과 금융 등 현대 사회 모든 산업의 필수적인 핵심 요소라고 평가했다.\nHe assessed that semiconductors are an essential core element in all industries of modern society, including automobiles, aviation, national defense, and finance.\n\n또한 이번 공장 설립을 세계의 권력과 자원이 미국으로 돌아오는 거대한 변화의 상징이라고 자평했다.\nHe also described the establishment of this plant as a symbol of a massive shift in which global power and resources return to the United States.\n\n특히 자신이 추진한 강력한 관세 정책이 글로벌 기업들의 미국 내 생산을 이끌었다고 주장했다.\nIn particular, he argued that the strong tariff policies he promoted led global companies to produce within the United States.\n\n이날 행사에서 TSMC 측은 미국 내에 천억 달러 규모의 추가 투자를 진행하겠다는 계획을 공개했다.\nAt the event on this day, TSMC unveiled a plan to carry out an additional investment of 100 billion dollars in the United States.\n\n이번 투자를 계기로 미국 중심의 반도체 공급망 재편이 한층 가속화될 것으로 보인다.\nWith this investment as an opportunity, the reorganization of the semiconductor supply chain centered on the United States is expected to accelerate further.\n\n세계 최대 파운드리 기업의 대규모 투자는 미국 내 첨단 제조업 부활에 큰 힘을 실어줄 전망이다.\nThe massive investment by the world's largest foundry company is expected to provide great momentum to the revival of advanced manufacturing in the United States.",
+        "vocab": [
+            {
+                "word": "기공식",
+                "meaning": "groundbreaking ceremony",
+                "example_ko": "내일 신축 병원 건물 착공을 위한 [기공식]이 열린다.",
+                "example_en": "A groundbreaking ceremony will be held tomorrow for the construction of the new hospital building."
+            },
+            {
+                "word": "지배하다",
+                "meaning": "to dominate, to control",
+                "example_ko": "그 기업은 세계 스마트폰 시장을 사실상 [지배하고] 있다.",
+                "example_en": "That company virtually dominates the global smartphone market."
+            },
+            {
+                "word": "핵심",
+                "meaning": "core, key point",
+                "example_ko": "데이터 분석은 현대 비즈니스 전략의 [핵심]으로 꼽힌다.",
+                "example_en": "Data analysis is considered the core of modern business strategy."
+            },
+            {
+                "word": "관세",
+                "meaning": "tariff, customs duty",
+                "example_ko": "외국산 수입 농산물에 높은 [관세]가 부과되었다.",
+                "example_en": "High tariffs were imposed on imported foreign agricultural products."
+            },
+            {
+                "word": "공급망",
+                "meaning": "supply chain",
+                "example_ko": "자연재해로 인해 전 세계 부품 [공급망]에 문제가 발생했다.",
+                "example_en": "Due to a natural disaster, problems occurred in the global parts supply chain."
+            },
+            {
+                "word": "가속화되다",
+                "meaning": "to accelerate, to speed up",
+                "example_ko": "기술 발전 덕분에 산업 자동화가 더욱 [가속화되었다].",
+                "example_en": "Thanks to technological advances, industrial automation has accelerated even further."
+            },
+            {
+                "word": "자평하다",
+                "meaning": "to evaluate oneself, to assess one's own work",
+                "example_ko": "감독은 이번 경기 결과를 긍정적인 발전이라고 [자평했다].",
+                "example_en": "The coach evaluated the result of this match as positive progress."
+            },
+            {
+                "word": "첨단",
+                "meaning": "high-tech, cutting-edge",
+                "example_ko": "이 연구소는 [첨단] 의료 장비를 개발하는 곳이다.",
+                "example_en": "This research center is a place that develops cutting-edge medical equipment."
+            },
+            {
+                "word": "부활",
+                "meaning": "revival, resurrection",
+                "example_ko": "전통 시장의 [부활]을 위해 다양한 문화 행사가 열렸다.",
+                "example_en": "Various cultural events were held for the revival of traditional markets."
+            },
+            {
+                "word": "역설하다",
+                "meaning": "to emphasize, to stress",
+                "example_ko": "교수님은 기초 교육의 중요성을 학생들에게 거듭 [역설했다].",
+                "example_en": "The professor repeatedly emphasized the importance of basic education to the students."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 11:51",
+        "title": "교보문고 웹·앱 일시 접속 장애…3시간 만에 복구",
+        "body": "국내 최대 서점인 교보문고의 온라인 웹사이트와 모바일 앱에서 접속 장애가 일어났다. 이번 장애는 이른 아침인 오전 7시 이전부터 시작되어 이용자들이 큰 불편을 겪었다. 홈페이지 첫 화면은 열렸지만 세부 메뉴를 누르면 오류 메시지가 나타나며 화면 연결이 차단되었다. 책을 주문하거나 도서를 검색하려던 많은 고객이 이용 제한으로 인해 당황해야 했다. 교보문고 측은 내부 서버 한 대에 일시적인 이상이 생겨 문제가 발생했다고 설명했다. 회사 측은 신속하게 안내문을 공지하고 긴급 복구 작업에 들어갔다. 복구 작업은 약 세 시간 동안 진행되었으며 오전 10시 20분경 모든 시스템이 정상화되었다. 교보문고는 서비스 장애로 인해 불편을 겪은 고객들에게 사과하며 재발 방지를 약속했다.",
+        "translation": "국내 최대 서점인 교보문고의 온라인 웹사이트와 모바일 앱에서 접속 장애가 일어났다.\nA connection disruption occurred on the online website and mobile app of Kyobo Book Centre, Korea's largest bookstore.\n\n이번 장애는 이른 아침인 오전 7시 이전부터 시작되어 이용자들이 큰 불편을 겪었다.\nThis outage began before 7 a.m. in the early morning, causing major inconvenience to users.\n\n홈페이지 첫 화면은 열렸지만 세부 메뉴를 누르면 오류 메시지가 나타나며 화면 연결이 차단되었다.\nAlthough the homepage main screen opened, error messages appeared and screen connections were blocked when clicking detailed menus.\n\n책을 주문하거나 도서를 검색하려던 많은 고객이 이용 제한으로 인해 당황해야 했다.\nMany customers trying to order books or search for publications were flustered due to the usage restrictions.\n\n교보문고 측은 내부 서버 한 대에 일시적인 이상이 생겨 문제가 발생했다고 설명했다.\nKyobo Book Centre explained that the problem occurred due to a temporary error in one of its internal servers.\n\n회사 측은 신속하게 안내문을 공지하고 긴급 복구 작업에 들어갔다.\nThe company promptly posted a notice and embarked on emergency recovery work.\n\n복구 작업은 약 세 시간 동안 진행되었으며 오전 10시 20분경 모든 시스템이 정상화되었다.\nThe recovery work proceeded for about three hours, and around 10:20 a.m., all systems were normalized.\n\n교보문고는 서비스 장애로 인해 불편을 겪은 고객들에게 사과하며 재발 방지를 약속했다.\nKyobo Book Centre apologized to customers who experienced inconvenience due to the service disruption and promised to prevent recurrence.",
+        "vocab": [
+            {
+                "word": "접속",
+                "meaning": "connection, access",
+                "example_ko": "사용자가 갑자기 몰려 서버 [접속]이 지연되고 있다.",
+                "example_en": "Server access is being delayed because users suddenly flocked in."
+            },
+            {
+                "word": "장애",
+                "meaning": "disruption, malfunction, obstacle",
+                "example_ko": "전산 시스템에 발생한 [장애]로 은행 업무가 일시 중단되었다.",
+                "example_en": "Banking services were temporarily suspended due to a disruption in the computer system."
+            },
+            {
+                "word": "복구",
+                "meaning": "restoration, recovery",
+                "example_ko": "기술팀이 밤샘 작업을 벌여 통신망 [복구]를 마쳤다.",
+                "example_en": "The technical team worked through the night to complete the restoration of the telecommunications network."
+            },
+            {
+                "word": "정상화되다",
+                "meaning": "to be normalized, to return to normal",
+                "example_ko": "폭설로 끊겼던 도로의 차량 통행이 오후에 [정상화되었다].",
+                "example_en": "Vehicle traffic on the road cut off by heavy snow was normalized in the afternoon."
+            },
+            {
+                "word": "공지하다",
+                "meaning": "to announce publicly, to notify",
+                "example_ko": "회사는 다음 주 휴무 일정을 게시판에 미리 [공지했다].",
+                "example_en": "The company notified next week's holiday schedule on the bulletin board in advance."
+            },
+            {
+                "word": "제한되다",
+                "meaning": "to be restricted, to be limited",
+                "example_ko": "공사 기간 동안 이 구역의 출입이 엄격히 [제한된다].",
+                "example_en": "Entry to this area is strictly restricted during the construction period."
+            },
+            {
+                "word": "신속하다",
+                "meaning": "to be prompt, to be swift",
+                "example_ko": "소방관들의 [신속한] 대처 덕분에 불길이 번지지 않았다.",
+                "example_en": "Thanks to the firefighters' prompt response, the flames did not spread."
+            },
+            {
+                "word": "당황하다",
+                "meaning": "to be flustered, to be bewildered",
+                "example_ko": "갑자기 컴퓨터 전원이 꺼지자 직원은 몹시 [당황했다].",
+                "example_en": "The employee was very flustered when the computer power suddenly shut off."
+            },
+            {
+                "word": "재발",
+                "meaning": "recurrence, relapse",
+                "example_ko": "안전사고의 [재발]을 막기 위해 철저한 예방 교육이 필요하다.",
+                "example_en": "Thorough preventive education is needed to prevent the recurrence of safety accidents."
+            },
+            {
+                "word": "일시적",
+                "meaning": "temporary",
+                "example_ko": "이것은 기계의 [일시적인] 오류이므로 곧 해결될 것이다.",
+                "example_en": "This is a temporary error of the machine, so it will be resolved soon."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05 11:51",
+        "title": "미 연방대법원, 군기지 총기 난사범 총살형 허용",
+        "body": "미국 연방대법원이 과거 군기지에서 총기를 난사해 13명을 숨지게 한 전직 소령에 대해 사형 집행을 허용했다. 연방대법원은 사형수 니달 하산이 제기한 사형 집행 중단 신청을 최종 기각했다. 이에 따라 하산에 대한 사형은 사건이 발생했던 육군기지에서 총살형으로 집행된다. 미국 군대에서 총살형이 실제로 집행되는 것은 1945년 이후 처음 있는 일이다. 또한 미군에서 사형 자체가 집행되는 것도 1961년 이후 수십 년 만에 처음이다. 하산은 지난 2009년 텍사스주 군부대 안에서 무차별 총격을 가해 수많은 사상자를 낸 바 있다. 오랜 재판 끝에 대법원이 집행 중단 요청을 기각함에 따라 판결은 최종 확정 단계에 이르렀다. 이번 결정은 수십 년 만에 이루어지는 총살형 집행이라는 점에서 미국 안팎의 큰 주목을 받고 있다.",
+        "translation": "미국 연방대법원이 과거 군기지에서 총기를 난사해 13명을 숨지게 한 전직 소령에 대해 사형 집행을 허용했다.\nThe U.S. Supreme Court allowed the execution of a former major who opened fire at a military base in the past, killing 13 people.\n\n연방대법원은 사형수 니달 하산이 제기한 사형 집행 중단 신청을 최종 기각했다.\nThe Supreme Court ultimately dismissed an application to halt the execution filed by death row inmate Nidal Hasan.\n\n이에 따라 하산에 대한 사형은 사건이 발생했던 육군기지에서 총살형으로 집행된다.\nAccordingly, Hasan's execution will be carried out by firing squad at the army base where the incident occurred.\n\n미국 군대에서 총살형이 실제로 집행되는 것은 1945년 이후 처음 있는 일이다.\nIt is the first time since 1945 that an execution by firing squad is actually carried out in the U.S. military.\n\n또한 미군에서 사형 자체가 집행되는 것도 1961년 이후 수십 년 만에 처음이다.\nFurthermore, the execution itself being carried out in the U.S. military is also the first time in several decades since 1961.\n\n하산은 지난 2009년 텍사스주 군부대 안에서 무차별 총격을 가해 수많은 사상자를 낸 바 있다.\nHasan carried out an indiscriminate shooting inside a military base in Texas in 2009, causing numerous casualties.\n\n오랜 재판 끝에 대법원이 집행 중단 요청을 기각함에 따라 판결은 최종 확정 단계에 이르렀다.\nFollowing the Supreme Court's dismissal of the request to halt execution after a long trial, the sentence reached its final stage of confirmation.\n\n이번 결정은 수십 년 만에 이루어지는 총살형 집행이라는 점에서 미국 안팎의 큰 주목을 받고 있다.\nThis decision is drawing significant attention both inside and outside the United States, given that it is the execution of a firing squad taking place for the first time in decades.",
+        "vocab": [
+            {
+                "word": "난사하다",
+                "meaning": "to fire indiscriminately, to spray bullets",
+                "example_ko": "범인이 공공장소에서 무차별로 총기를 [난사해] 큰 충격을 주었다.",
+                "example_en": "The criminal fired a gun indiscriminately in a public place, causing great shock."
+            },
+            {
+                "word": "사형",
+                "meaning": "capital punishment, death penalty",
+                "example_ko": "일부 국가에서는 흉악범에 대해 여전히 [사형]을 집행한다.",
+                "example_en": "Some countries still carry out capital punishment for heinous criminals."
+            },
+            {
+                "word": "총살형",
+                "meaning": "execution by firing squad",
+                "example_ko": "군사법원은 중대한 반역죄를 저지른 군인에게 [총살형]을 선고했다.",
+                "example_en": "The military court sentenced the soldier who committed serious treason to execution by firing squad."
+            },
+            {
+                "word": "집행하다",
+                "meaning": "to execute, to enforce (a law or sentence)",
+                "example_ko": "경찰은 법원의 판결에 따라 영장을 [집행했다].",
+                "example_en": "The police executed the warrant according to the court's judgment."
+            },
+            {
+                "word": "사상자",
+                "meaning": "casualties (dead and injured)",
+                "example_ko": "교통사고 현장에서 수십 명의 [사상자가] 발생해 병원으로 옮겨졌다.",
+                "example_en": "Dozens of casualties occurred at the traffic accident scene and were transported to the hospital."
+            },
+            {
+                "word": "신청",
+                "meaning": "application, request, petition",
+                "example_ko": "시민들은 지원금을 받기 위해 온라인으로 [신청]을 마쳤다.",
+                "example_en": "Citizens completed the application online to receive the subsidy."
+            },
+            {
+                "word": "무차별",
+                "meaning": "indiscriminate",
+                "example_ko": "적군은 민간인 지역에 [무차별] 공격을 가했다.",
+                "example_en": "The enemy forces launched an indiscriminate attack on civilian areas."
+            },
+            {
+                "word": "주목",
+                "meaning": "attention, notice",
+                "example_ko": "신제품 출시 소식은 많은 소비자의 큰 [주목]을 받았다.",
+                "example_en": "The news of the new product release received significant attention from many consumers."
+            },
+            {
+                "word": "군부대",
+                "meaning": "military unit, military base",
+                "example_ko": "그는 군 복무를 마치고 정들었던 [군부대를] 떠났다.",
+                "example_en": "He completed his military service and left the military base he had grown fond of."
+            },
+            {
+                "word": "확정되다",
+                "meaning": "to be finalized, to be confirmed",
+                "example_ko": "회의 끝에 다음 달 행사 일정이 최종 [확정되었다].",
+                "example_en": "At the end of the meeting, the schedule for next month's event was finalized."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-05",
         "published_at": "2026-12-05 02:53",
         "title": "국정원 \"김주애에게 오빠가 있어도 후계자 될 상황 아니다\"",
         "body": "국가정보원은 북한 김정은 국무위원장에게 아들이 있다고 하더라도 후계자가 될 상황은 아니라고 밝혔다. 국정원은 국회 정보위원장에게 제출한 인사청문회 관련 요구 자료 답변에서 이러한 분석 결과를 보고했다. 이번 보고는 국정원장 후보자에 대한 국회 검증 과정에서 의원들의 질의에 답변하는 형식으로 이루어졌다. 국정원은 김정은 위원장이 딸인 김주애보다 나이가 어린, 성별 미상의 자녀를 두고 있는 것으로 평가하고 있다고 설명했다. 이어 김주애보다 나이가 많은 오빠가 실제로 존재하는지에 대해서는 현재 확인 작업을 진행하고 있다고 전했다. 하지만 오빠가 실재한다고 가정하더라도 현재 권력 승계 구도에서 김정은의 후계자가 될 수 있는 상황은 아니라고 판단했다. 대북 정보 당국은 북한 내부의 후계 구도 동향을 다각도로 살피며 관련 첩보를 지속해서 검증하고 있다. 이번 답변은 북한의 최고 지도자 가족 관계와 후계자 지명 가능성을 둘러싼 정치권의 관심 속에서 공식적으로 제시되었다.",

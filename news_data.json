@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-06",
+        "published_at": "2026-12-06 02:56",
+        "title": "조희대 대법원장 탄핵과 특검법 공방…주말 장외서 맞붙은 여야",
+        "body": "조희대 대법원장에 대한 탄핵 추진과 특검법을 둘러싸고 여야의 대립이 갈수록 격화되고 있다. 국민의힘은 주말을 맞아 보수 지역인 경북에서 대규모 장외 집회를 열고 정부와 여당을 강하게 규탄했다. 국민의힘 장동혁 대표는 대법원장 탄핵은 삼권분립을 무너뜨리는 행위라며 여당의 탄핵 시도를 맹비난했다. 또한 야당은 이른바 조작기소 특검을 '탈옥 특검'이라고 부르며 대통령과 관련된 재판을 즉각 재개하라고 촉구했다. 같은 날 인근에서 강연을 연 무소속 한동훈 의원도 현 정부를 비판하며 징계를 바로잡고 당에 복귀하겠다는 뜻을 밝혔다. 이에 대해 여당인 더불어민주당은 탄핵의 부당성을 주장하는 사법부를 향해 먼저 스스로를 돌아보아야 한다고 맞섰다. 민주당은 사법 독립이 법관의 비판과 책임을 피하기 위한 방패가 될 수는 없다고 강조했다. 아울러 대법관들에게 지급된 거액의 격려금과 법관 재제청 거부 논란 등은 결코 사법 독립의 이름으로 덮을 수 없다고 날을 세웠다. 이처럼 정치권의 갈등이 사법부로까지 번지면서 여야 간의 정면충돌은 당분간 계속될 전망이다.",
+        "translation": "조희대 대법원장에 대한 탄핵 추진과 특검법을 둘러싸고 여야의 대립이 갈수록 격화되고 있다.\nThe confrontation between the ruling and opposition parties is increasingly intensifying over the push to impeach Chief Justice Cho Hee-dae and the special prosecutor bill.\n\n국민의힘은 주말을 맞아 보수 지역인 경북에서 대규모 장외 집회를 열고 정부와 여당을 강하게 규탄했다.\nOver the weekend, the People Power Party held a large-scale outdoor rally in Gyeongbuk, a conservative stronghold, strongly condemning the government and the ruling party.\n\n국민의힘 장동혁 대표는 대법원장 탄핵은 삼권분립을 무너뜨리는 행위라며 여당의 탄핵 시도를 맹비난했다.\nPeople Power Party leader Jang Dong-hyeok fiercely criticized the ruling party's impeachment attempt, calling the impeachment of the Chief Justice an act that destroys the separation of powers.\n\n또한 야당은 이른바 조작기소 특검을 '탈옥 특검'이라고 부르며 대통령과 관련된 재판을 즉각 재개하라고 촉구했다.\nThe opposition party also labeled the so-called fabricated prosecution special probe as a \"jailbreak special probe\" and urged the immediate resumption of trials related to the president.\n\n같은 날 인근에서 강연을 연 무소속 한동훈 의원도 현 정부를 비판하며 징계를 바로잡고 당에 복귀하겠다는 뜻을 밝혔다.\nIndependent lawmaker Han Dong-hoon, who delivered a lecture nearby on the same day, also criticized the current administration and declared his intention to rectify his disciplinary penalty and return to the party.\n\n이에 대해 여당인 더불어민주당은 탄핵의 부당성을 주장하는 사법부를 향해 먼저 스스로를 돌아보아야 한다고 맞섰다.\nIn response, the ruling Democratic Party pushed back against the judiciary, which claimed the impeachment was unjust, saying it should first reflect on itself.\n\n민주당은 사법 독립이 법관의 비판과 책임을 피하기 위한 방패가 될 수는 없다고 강조했다.\nThe Democratic Party emphasized that judicial independence cannot serve as a shield for judges to evade criticism and responsibility.\n\n아울러 대법관들에게 지급된 거액의 격려금과 법관 재제청 거부 논란 등은 결코 사법 독립의 이름으로 덮을 수 없다고 날을 세웠다.\nFurthermore, it sharpened its criticism by asserting that controversies such as large cash bonuses paid to Supreme Court justices and the refusal of justice re-recommendations can never be covered up in the name of judicial independence.\n\n이처럼 정치권의 갈등이 사법부로까지 번지면서 여야 간의 정면충돌은 당분간 계속될 전망이다.\nAs political conflict spreads even to the judiciary, a direct clash between the ruling and opposition parties is expected to continue for the time being.",
+        "vocab": [
+            {
+                "word": "대립",
+                "meaning": "confrontation, conflict",
+                "example_ko": "두 나라의 정치적 [대립]으로 인해 국경이 폐쇄되었다.",
+                "example_en": "The border was closed due to the political conflict between the two countries."
+            },
+            {
+                "word": "격화되다",
+                "meaning": "to intensify, to worsen",
+                "example_ko": "두 정당의 갈등이 날이 갈수록 심하게 [격화되고] 있다.",
+                "example_en": "The conflict between the two political parties is intensifying day by day."
+            },
+            {
+                "word": "규탄하다",
+                "meaning": "to condemn, to denounce",
+                "example_ko": "시민들은 부당한 법 개정을 반대하며 정부를 [규탄했다].",
+                "example_en": "Citizens condemned the government, opposing the unfair legal revision."
+            },
+            {
+                "word": "삼권분립",
+                "meaning": "separation of powers",
+                "example_ko": "민주주의 국가에서는 [삼권분립]의 원칙을 지키는 것이 매우 중요하다.",
+                "example_en": "In a democratic country, keeping the principle of separation of powers is very important."
+            },
+            {
+                "word": "재개하다",
+                "meaning": "to resume, to restart",
+                "example_ko": "노사 양측은 다음 주부터 협상을 다시 [재개하기로] 결정했다.",
+                "example_en": "Both labor and management decided to resume negotiations starting next week."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, to demand",
+                "example_ko": "학부모들은 학교 측에 안전 대책을 마련해 달라고 [촉구했다].",
+                "example_en": "Parents urged the school to come up with safety measures."
+            },
+            {
+                "word": "복귀하다",
+                "meaning": "to return, to make a comeback",
+                "example_ko": "그는 부상에서 완전히 회복한 뒤 팀 훈련에 [복귀했다].",
+                "example_en": "He returned to team practice after fully recovering from his injury."
+            },
+            {
+                "word": "부당성",
+                "meaning": "unfairness, illegitimacy",
+                "example_ko": "변호사는 재판에서 회사의 해고 결정에 대한 [부당성을] 입증했다.",
+                "example_en": "The lawyer proved the unfairness of the company's dismissal decision at the trial."
+            },
+            {
+                "word": "사법부",
+                "meaning": "the judiciary",
+                "example_ko": "법을 해석하고 재판을 진행하는 기관을 [사법부라고] 부른다.",
+                "example_en": "The institution that interprets laws and conducts trials is called the judiciary."
+            },
+            {
+                "word": "정면충돌",
+                "meaning": "head-on collision, direct clash",
+                "example_ko": "이번 정책을 두고 여당과 야당의 [정면충돌이] 불가피해졌다.",
+                "example_en": "A direct clash between the ruling and opposition parties has become inevitable over this policy."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-06",
+        "published_at": "2026-12-06 02:56",
+        "title": "미 의회, 대중 반도체 수출 통제 강화 추진…미중 무역 휴전 흔들",
+        "body": "미국 의회에서 인공지능 반도체 기업 엔비디아를 둘러싼 안보 논란이 커지면서 대중국 강경론이 힘을 얻고 있다. 이번 논란으로 인해 도널드 트럼프 미국 대통령이 중국과 맺은 무역 휴전 합의가 중대한 시험대에 올랐다. 최근 미국 의회 청문회에서는 첨단 반도체의 대중국 유출 문제와 기업 최고경영자의 안보 관련 의혹이 집중적으로 다루어졌다. 특히 여당인 공화당 의원들조차 경영진의 답변 태도에 분노를 나타내며 정부의 안일한 대응을 비판했다. 이에 따라 미 의회의 공화당과 민주당 의원들은 초당적으로 대중국 반도체 수출 통제를 강화하는 법안을 추진하고 있다. 이 법안에는 중국으로 향하는 반도체 수출을 제한할 뿐만 아니라 동맹국의 장비 수출까지 겨냥하는 내용이 포함된 것으로 알려졌다. 의회 내 강경파들은 이번 사태를 계기로 대중국 압박의 수위를 높여 대통령의 통상 정책에 변화를 주려 하고 있다. 전문가들은 경제적 이익을 중시해 온 트럼프 행정부가 의회의 강력한 압박 속에서 기존의 입장을 바꿀지 주목하고 있다. 이달 마이애미에서 열리는 주요 20개국 정상회의에서 성사될 미중 정상의 만남이 향후 반도체 무역 갈등의 분수령이 될 전망이다.",
+        "translation": "미국 의회에서 인공지능 반도체 기업 엔비디아를 둘러싼 안보 논란이 커지면서 대중국 강경론이 힘을 얻고 있다.\nAs security controversies surrounding AI chipmaker Nvidia grow in the US Congress, a hardline stance against China is gaining strength.\n\n이번 논란으로 인해 도널드 트럼프 미국 대통령이 중국과 맺은 무역 휴전 합의가 중대한 시험대에 올랐다.\nDue to this controversy, the trade truce agreement that US President Donald Trump entered into with China has been put to a crucial test.\n\n최근 미국 의회 청문회에서는 첨단 반도체의 대중국 유출 문제와 기업 최고경영자의 안보 관련 의혹이 집중적으로 다루어졌다.\nIn recent US congressional hearings, the issue of advanced semiconductor leaks to China and security-related allegations against the company's chief executive were intensively addressed.\n\n특히 여당인 공화당 의원들조차 경영진의 답변 태도에 분노를 나타내며 정부의 안일한 대응을 비판했다.\nIn particular, even lawmakers from the ruling Republican Party expressed outrage at the management's answering attitude and criticized the government's complacent response.\n\n이에 따라 미 의회의 공화당과 민주당 의원들은 초당적으로 대중국 반도체 수출 통제를 강화하는 법안을 추진하고 있다.\nAccordingly, Republican and Democratic lawmakers in the US Congress are pushing bipartisan legislation to strengthen controls on semiconductor exports to China.\n\n이 법안에는 중국으로 향하는 반도체 수출을 제한할 뿐만 아니라 동맹국의 장비 수출까지 겨냥하는 내용이 포함된 것으로 알려졌다.\nThis bill is reported to include provisions that not only restrict semiconductor exports heading to China but also target equipment exports by allied nations.\n\n의회 내 강경파들은 이번 사태를 계기로 대중국 압박의 수위를 높여 대통령의 통상 정책에 변화를 주려 하고 있다.\nHardliners in Congress are attempting to alter the president's trade policy by raising the level of pressure on China in the wake of this incident.\n\n전문가들은 경제적 이익을 중시해 온 트럼프 행정부가 의회의 강력한 압박 속에서 기존의 입장을 바꿀지 주목하고 있다.\nExperts are paying keen attention to whether the Trump administration, which has prioritized economic interests, will change its existing stance amid strong pressure from Congress.\n\n이달 마이애미에서 열리는 주요 20개국 정상회의에서 성사될 미중 정상의 만남이 향후 반도체 무역 갈등의 분수령이 될 전망이다.\nThe meeting between the US and Chinese leaders at the Group of 20 summit in Miami this month is expected to be a watershed moment for future semiconductor trade conflicts.",
+        "vocab": [
+            {
+                "word": "안보",
+                "meaning": "security, national security",
+                "example_ko": "정부는 국가 [안보를] 지키기 위해 군사 훈련을 강화했다.",
+                "example_en": "The government strengthened military drills to protect national security."
+            },
+            {
+                "word": "휴전",
+                "meaning": "truce, ceasefire",
+                "example_ko": "양국은 오랜 전쟁 끝에 마침내 [휴전에] 합의했다.",
+                "example_en": "The two countries finally agreed to a ceasefire after a long war."
+            },
+            {
+                "word": "시험대",
+                "meaning": "test, acid test",
+                "example_ko": "이번 신제품의 성공 여부는 새로운 경영진에게 큰 [시험대가] 될 것이다.",
+                "example_en": "The success of this new product will be a major test for the new management."
+            },
+            {
+                "word": "청문회",
+                "meaning": "hearing, congressional hearing",
+                "example_ko": "국회는 장관 후보자의 자격을 검증하기 위해 [청문회를] 열었다.",
+                "example_en": "The National Assembly held a hearing to verify the qualifications of the ministerial candidate."
+            },
+            {
+                "word": "유출",
+                "meaning": "leak, spill",
+                "example_ko": "회사의 핵심 기술 [유출] 사건으로 인해 경찰이 수사에 나섰다.",
+                "example_en": "The police launched an investigation due to the incident of key corporate technology leak."
+            },
+            {
+                "word": "초당적",
+                "meaning": "bipartisan",
+                "example_ko": "여야 의원들은 경제 위기를 극복하기 위해 [초당적인] 협력을 약속했다.",
+                "example_en": "Lawmakers from ruling and opposition parties promised bipartisan cooperation to overcome the economic crisis."
+            },
+            {
+                "word": "통제",
+                "meaning": "control, regulation",
+                "example_ko": "경찰은 도로 침수 위험 때문에 통행을 [통제했다].",
+                "example_en": "The police controlled traffic due to the risk of road flooding."
+            },
+            {
+                "word": "강경파",
+                "meaning": "hardliner, hawk",
+                "example_ko": "당내 [강경파는] 대화보다 강력한 제재 조치를 요구하고 있다.",
+                "example_en": "The hardliners in the party are demanding strong sanctions rather than dialogue."
+            },
+            {
+                "word": "통상",
+                "meaning": "commerce, trade",
+                "example_ko": "두 나라는 [통상] 마찰을 줄이기 위해 장관급 회담을 열기로 했다.",
+                "example_en": "The two countries decided to hold ministerial talks to reduce trade friction."
+            },
+            {
+                "word": "분수령",
+                "meaning": "turning point, watershed",
+                "example_ko": "이번 선거 결과는 국가 경제 발전의 중요한 [분수령이] 될 것으로 보인다.",
+                "example_en": "The outcome of this election is expected to be an important turning point for the nation's economic development."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-06",
+        "published_at": "2026-12-06 02:56",
+        "title": "기상청, 독도 관측 오류로 호우경보와 재난문자 오발송 소동",
+        "body": "기상청이 독도에 시간당 89밀리미터의 폭우가 쏟아졌다는 관측 결과를 바탕으로 호우특보와 재난문자를 발송하는 소동이 벌어졌다. 하지만 현장 조사 결과 이는 실제 집중호우가 아니라 기상 관측 장비의 오류 때문이었던 것으로 확인되었다. 기상청은 당일 저녁 독도의 자동기상관측장비에서 강수량이 급격히 늘어나자 울릉도와 독도에 호우주의보를 내린 데 이어 호우경보로 상향했다. 그러나 수증기가 부족한 겨울철에 여름철에도 보기 드문 시간당 90밀리미터 안팎의 폭우가 내릴 가능성은 기상학적으로 극히 낮다. 당시 기상 레이더와 위성 영상에서도 지상 관측값과는 상당히 다른 모습이 나타났던 것으로 파악되었다. 독도경비대를 통해 현지 상황을 확인한 결과 강한 비가 내리기는 했지만 관측된 수치는 장비 이상으로 인한 비정상적인 값이었다. 기상청은 뒤늦게 자료 오류를 확인하고 호우특보를 하향 조정했다. 이번 사태는 기계의 관측 오류가 호우경보 발령과 긴급 재난문자 발송으로까지 이어졌다는 점에서 큰 비판을 받고 있다. 기상 정보는 국민의 안전과 직결되는 만큼 관측 자료에 대한 철저한 관리와 신속한 오류 판별 체계 마련이 시급하다는 지적이 나온다.",
+        "translation": "기상청이 독도에 시간당 89밀리미터의 폭우가 쏟아졌다는 관측 결과를 바탕으로 호우특보와 재난문자를 발송하는 소동이 벌어졌다.\nA commotion occurred when the Korea Meteorological Administration issued a heavy rain warning and disaster text messages based on observation results showing that torrential rain of 89 millimeters per hour had fallen on Dokdo.\n\n하지만 현장 조사 결과 이는 실제 집중호우가 아니라 기상 관측 장비의 오류 때문이었던 것으로 확인되었다.\nHowever, an on-site investigation confirmed that this was not actual localized torrential rain, but rather an error in weather observation equipment.\n\n기상청은 당일 저녁 독도의 자동기상관측장비에서 강수량이 급격히 늘어나자 울릉도와 독도에 호우주의보를 내린 데 이어 호우경보로 상향했다.\nAs precipitation sharply increased from the automated weather observation system on Dokdo that evening, the meteorological agency issued a heavy rain advisory for Ulleungdo and Dokdo and then upgraded it to a heavy rain warning.\n\n그러나 수증기가 부족한 겨울철에 여름철에도 보기 드문 시간당 90밀리미터 안팎의 폭우가 내릴 가능성은 기상학적으로 극히 낮다.\nHowever, the probability of torrential rain around 90 millimeters per hour falling during winter, when water vapor is scarce—a rare occurrence even in summer—is meteorologically extremely low.\n\n당시 기상 레이더와 위성 영상에서도 지상 관측값과는 상당히 다른 모습이 나타났던 것으로 파악되었다.\nIt was also found that weather radar and satellite images at the time showed patterns significantly different from the ground observation values.\n\n독도경비대를 통해 현지 상황을 확인한 결과 강한 비가 내리기는 했지만 관측된 수치는 장비 이상으로 인한 비정상적인 값이었다.\nUpon verifying local conditions through the Dokdo Guards, it was confirmed that although heavy rain had fallen, the observed figures were abnormal values caused by equipment malfunction.\n\n기상청은 뒤늦게 자료 오류를 확인하고 호우특보를 하향 조정했다.\nThe Korea Meteorological Administration belatedly confirmed the data error and lowered the heavy rain alert level.\n\n이번 사태는 기계의 관측 오류가 호우경보 발령과 긴급 재난문자 발송으로까지 이어졌다는 점에서 큰 비판을 받고 있다.\nThis incident is facing major criticism in that an observation error by machinery led all the way to issuing a heavy rain warning and sending emergency disaster text messages.\n\n기상 정보는 국민의 안전과 직결되는 만큼 관측 자료에 대한 철저한 관리와 신속한 오류 판별 체계 마련이 시급하다는 지적이 나온다.\nAs weather information is directly connected to public safety, voices point out the urgent need for thorough management of observation data and the establishment of a prompt error identification system.",
+        "vocab": [
+            {
+                "word": "폭우",
+                "meaning": "heavy rain, torrential rain",
+                "example_ko": "밤사이 내린 [폭우로] 인해 도로 곳곳이 물에 잠겼다.",
+                "example_en": "Roads were submerged everywhere due to the heavy rain that fell overnight."
+            },
+            {
+                "word": "관측",
+                "meaning": "observation",
+                "example_ko": "기상청은 첨단 장비를 이용해 태풍의 이동 경로를 [관측하고] 있다.",
+                "example_en": "The Korea Meteorological Administration is observing the typhoon's path using advanced equipment."
+            },
+            {
+                "word": "수치",
+                "meaning": "numerical value, figure",
+                "example_ko": "검사 결과 혈당 [수치가] 정상 범위보다 높게 나왔다.",
+                "example_en": "The test results showed that the blood sugar level was higher than normal."
+            },
+            {
+                "word": "수증기",
+                "meaning": "water vapor",
+                "example_ko": "추운 겨울에는 따뜻한 숨을 쉴 때 하얀 [수증기가] 보인다.",
+                "example_en": "In cold winter, white water vapor can be seen when breathing out warm air."
+            },
+            {
+                "word": "극히",
+                "meaning": "extremely, exceedingly",
+                "example_ko": "이 약은 부작용이 생길 확률이 [극히] 낮아서 안전하다.",
+                "example_en": "This medicine is safe because the probability of side effects is extremely low."
+            },
+            {
+                "word": "위성",
+                "meaning": "satellite",
+                "example_ko": "기상 [위성이] 지구를 돌며 실시간으로 구름 사진을 전송한다.",
+                "example_en": "The weather satellite orbits the Earth and transmits cloud photos in real time."
+            },
+            {
+                "word": "하향",
+                "meaning": "downward, lowering",
+                "example_ko": "태풍 세력이 약해지자 기상청은 경보를 주의보로 [하향했다].",
+                "example_en": "As the typhoon weakened, the meteorological agency lowered the warning to an advisory."
+            },
+            {
+                "word": "발령",
+                "meaning": "issuing, proclamation",
+                "example_ko": "미세먼지 농도가 짙어지자 서울시는 비상 저감 조치를 [발령했다].",
+                "example_en": "As fine dust concentrations thickened, the Seoul city government issued emergency reduction measures."
+            },
+            {
+                "word": "직결되다",
+                "meaning": "to be directly connected, to directly affect",
+                "example_ko": "깨끗한 공기를 마시는 것은 건강과 [직결되는] 중요한 문제이다.",
+                "example_en": "Breathing clean air is an important issue that directly affects health."
+            },
+            {
+                "word": "판별",
+                "meaning": "distinction, discrimination, identification",
+                "example_ko": "전문가들은 진짜 그림과 가짜 그림을 정확하게 [판별해] 냈다.",
+                "example_en": "Experts accurately distinguished the genuine painting from the fake one."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-06",
+        "published_at": "2026-12-06 02:56",
+        "title": "이란, 미국과의 협상 교착 상태에 영국 정부에 외교 중재 요청",
+        "body": "이란이 미국과의 평화 협상이 교착 상태에 빠지자 영국 정부에 중재를 공식 요청한 것으로 전해졌다. 영국의 한 유력 언론에 따르면 이란의 고위 안보 책임자와 영국의 국가안보보좌관이 최근 여러 차례 통화하며 협상 방안을 논의했다. 영국 보좌관은 미국 워싱턴을 방문해 미국 정부 고위 당국자들과 면담을 가질 예정인 것으로 알려졌다. 현재 미국 트럼프 대통령이 이란과의 종전 합의에 회의적인 태도를 보이면서 양국 간 대화는 큰 어려움을 겪고 있다. 게다가 주요 원유 수송로인 호르무즈 해협 일대에서 군사적 충돌이 잇따르며 중동 지역의 긴장이 다시 높아지고 있다. 이란 측은 단순히 양측의 의견을 듣는 것에 그치지 않고 미국에 영향력을 행사할 수 있는 강력한 중재자가 필요하다고 밝혔다. 특히 이란 최고지도부가 '전쟁도 평화도 아닌' 불안정한 상태를 조속히 끝내라고 지시하면서 외교적 해결을 서두르는 분위기다. 그러나 영국 총리실은 자국 보좌관이 미국과 이란 사이의 협상에 직접 관여하고 있지 않다며 보도 내용을 부인했다. 국제사회의 우려가 커지는 가운데 영국이 얼어붙은 미·이란 관계에서 실질적인 돌파구를 마련할 수 있을지 관심이 쏠리고 있다.",
+        "translation": "이란이 미국과의 평화 협상이 교착 상태에 빠지자 영국 정부에 중재를 공식 요청한 것으로 전해졌다.\nIt has been reported that Iran officially requested mediation from the British government as its peace negotiations with the United States fell into a deadlock.\n\n영국의 한 유력 언론에 따르면 이란의 고위 안보 책임자와 영국의 국가안보보좌관이 최근 여러 차례 통화하며 협상 방안을 논의했다.\nAccording to a prominent British news outlet, a senior Iranian security official and the British national security adviser recently spoke by phone several times to discuss negotiation measures.\n\n영국 보좌관은 미국 워싱턴을 방문해 미국 정부 고위 당국자들과 면담을 가질 예정인 것으로 알려졌다.\nThe British adviser is known to be scheduled to visit Washington, DC, to hold meetings with high-ranking US government officials.\n\n현재 미국 트럼프 대통령이 이란과의 종전 합의에 회의적인 태도를 보이면서 양국 간 대화는 큰 어려움을 겪고 있다.\nCurrently, as US President Trump displays a skeptical attitude toward a peace agreement ending the war with Iran, dialogue between the two countries is experiencing great difficulty.\n\n게다가 주요 원유 수송로인 호르무즈 해협 일대에서 군사적 충돌이 잇따르며 중동 지역의 긴장이 다시 높아지고 있다.\nIn addition, military clashes have occurred repeatedly around the Strait of Hormuz, a major crude oil transport route, raising tensions in the Middle East once again.\n\n이란 측은 단순히 양측의 의견을 듣는 것에 그치지 않고 미국에 영향력을 행사할 수 있는 강력한 중재자가 필요하다고 밝혔다.\nThe Iranian side stated that it needs a strong mediator who can exert influence on the United States rather than merely listening to both sides' opinions.\n\n특히 이란 최고지도부가 '전쟁도 평화도 아닌' 불안정한 상태를 조속히 끝내라고 지시하면서 외교적 해결을 서두르는 분위기다.\nIn particular, there is an atmosphere of hastening a diplomatic resolution as Iran's top leadership ordered an early end to this unstable state of 'neither war nor peace.'\n\n그러나 영국 총리실은 자국 보좌관이 미국과 이란 사이의 협상에 직접 관여하고 있지 않다며 보도 내용을 부인했다.\nHowever, the British Prime Minister's Office denied the report, stating that its adviser is not directly involved in negotiations between the United States and Iran.\n\n국제사회의 우려가 커지는 가운데 영국이 얼어붙은 미·이란 관계에서 실질적인 돌파구를 마련할 수 있을지 관심이 쏠리고 있다.\nAmid growing concern in the international community, attention is focused on whether Britain can provide a practical breakthrough in the frozen US-Iran relations.",
+        "vocab": [
+            {
+                "word": "교착",
+                "meaning": "deadlock, stalemate",
+                "example_ko": "양측의 주장이 맞서면서 평화 회담이 [교착] 상태에 빠졌다.",
+                "example_en": "As the arguments of both sides clashed, peace talks fell into a deadlock."
+            },
+            {
+                "word": "중재",
+                "meaning": "arbitration, mediation",
+                "example_ko": "제3국의 적극적인 [중재] 덕분에 두 나라의 갈등이 해결되었다.",
+                "example_en": "Thanks to the active mediation of a third country, the conflict between the two countries was resolved."
+            },
+            {
+                "word": "유력",
+                "meaning": "influential, prominent",
+                "example_ko": "그는 다음 시장 선거에 나설 가장 [유력한] 후보로 손꼽힌다.",
+                "example_en": "He is considered the most prominent candidate to run in the next mayoral election."
+            },
+            {
+                "word": "종전",
+                "meaning": "end of war, cessation of hostilities",
+                "example_ko": "양국 지도자는 평화 협정에 서명하고 마침내 [종전을] 선언했다.",
+                "example_en": "The leaders of both countries signed a peace agreement and finally declared an end to the war."
+            },
+            {
+                "word": "회의적",
+                "meaning": "skeptical",
+                "example_ko": "전문가들은 그 프로젝트의 성공 가능성에 대해 [회의적인] 반응을 보였다.",
+                "example_en": "Experts showed a skeptical reaction regarding the feasibility of that project."
+            },
+            {
+                "word": "잇따르다",
+                "meaning": "to happen in succession, to occur repeatedly",
+                "example_ko": "폭설로 인해 고속도로에서 추돌 사고가 [잇따랐다].",
+                "example_en": "Rear-end collisions occurred repeatedly on the highway due to the heavy snowfall."
+            },
+            {
+                "word": "행사하다",
+                "meaning": "to exercise, to exert",
+                "example_ko": "국민은 투표를 통해 소중한 정치적 권리를 [행사해야] 한다.",
+                "example_en": "Citizens must exercise their precious political rights through voting."
+            },
+            {
+                "word": "최고지도부",
+                "meaning": "top leadership, supreme leadership",
+                "example_ko": "회사의 [최고지도부는] 위기를 극복하기 위해 긴급 대책을 발표했다.",
+                "example_en": "The company's top leadership announced emergency measures to overcome the crisis."
+            },
+            {
+                "word": "조속히",
+                "meaning": "promptly, as soon as possible",
+                "example_ko": "지진 피해를 입은 지역 주민들을 [조속히] 지원해야 한다.",
+                "example_en": "We must promptly support local residents who suffered earthquake damage."
+            },
+            {
+                "word": "돌파구",
+                "meaning": "breakthrough",
+                "example_ko": "두 회사는 신기술 공동 개발을 통해 경영 위기의 [돌파구를] 찾았다.",
+                "example_en": "The two companies found a breakthrough in their management crisis through joint development of new technology."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-05",
         "published_at": "2026-12-05 11:51",
         "title": "국민의힘, 민주당의 대법원장 탄핵 추진에 강력 반발",

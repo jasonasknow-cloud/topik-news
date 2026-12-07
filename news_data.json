@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-07",
+        "published_at": "2026-12-07 11:26",
+        "title": "한준호 행정안전부 장관 후보자 의혹 둘러싼 여야 공방 격화",
+        "body": "행정안전부 장관 후보자로 지명된 한준호 후보자를 둘러싸고 여야의 신경전이 거세지고 있다. 국민의힘은 한 후보자의 학력 누락 의혹과 과거 발언 등을 문제 삼으며 장관직 지명 철회는 물론 의원직 사퇴까지 요구했다. 야당 지도부는 한 후보자가 지금까지 해온 말 중에 진실이 있는지 의문이라며 강도 높은 비판을 이어갔다. 또한 한 후보자가 실제로는 유명 아나운서 전문 학원을 다녔으면서도 독학으로 시험에 합격했다고 거짓말을 했다는 의혹을 추가로 제기했다. 반면 더불어민주당은 야당의 의혹 제기가 도를 넘었다며 한 후보자를 적극적으로 엄호하고 나섰다. 여당 지도부는 한 후보자가 살아온 삶의 과정과 지금까지의 의정 활동이 객관적으로 평가받아야 한다고 강조했다. 그러면서 잘못한 부분이 있다면 사과하고 제기된 의혹에 대해서는 청문회에서 투명하게 소명하면 된다는 입장을 보였다. 여당 원내대표 역시 청문회가 시작되기도 전에 무차별적인 폭로로 후보자의 흠집을 내는 행위를 중단하라고 촉구했다. 오는 10일부터 이재명 정부 2기 내각 인사청문회가 본격적으로 시작되는 만큼 여야의 치열한 공방은 계속될 전망이다.",
+        "translation": "행정안전부 장관 후보자로 지명된 한준호 후보자를 둘러싸고 여야의 신경전이 거세지고 있다.\nThe war of nerves between the ruling and opposition parties is intensifying over nominee Han Jun-ho, who was nominated as the Minister of the Interior and Safety.\n\n국민의힘은 한 후보자의 학력 누락 의혹과 과거 발언 등을 문제 삼으며 장관직 지명 철회는 물론 의원직 사퇴까지 요구했다.\nThe People Power Party raised issues with suspicions of omitted educational background and past remarks by nominee Han, demanding not only the withdrawal of his ministerial nomination but also his resignation from his lawmaker seat.\n\n야당 지도부는 한 후보자가 지금까지 해온 말 중에 진실이 있는지 의문이라며 강도 높은 비판을 이어갔다.\nThe opposition leadership continued its high-intensity criticism, questioning whether there was any truth among the statements nominee Han has made so far.\n\n또한 한 후보자가 실제로는 유명 아나운서 전문 학원을 다녔으면서도 독학으로 시험에 합격했다고 거짓말을 했다는 의혹을 추가로 제기했다.\nFurthermore, they raised an additional allegation that nominee Han lied about passing the exam through self-study even though he actually attended a renowned academy specializing in announcers.\n\n반면 더불어민주당은 야당의 의혹 제기가 도를 넘었다며 한 후보자를 적극적으로 엄호하고 나섰다.\nOn the other hand, the Democratic Party of Korea actively stepped forward to defend nominee Han, stating that the opposition's raising of allegations has crossed the line.\n\n여당 지도부는 한 후보자가 살아온 삶의 과정과 지금까지의 의정 활동이 객관적으로 평가받아야 한다고 강조했다.\nThe ruling party leadership emphasized that nominee Han's life journey and his legislative activities so far must be evaluated objectively.\n\n그러면서 잘못한 부분이 있다면 사과하고 제기된 의혹에 대해서는 청문회에서 투명하게 소명하면 된다는 입장을 보였다.\nThey also took the stance that if there were wrongdoings he could apologize, and that the allegations raised could be clarified transparently at the hearing.\n\n여당 원내대표 역시 청문회가 시작되기도 전에 무차별적인 폭로로 후보자의 흠집을 내는 행위를 중단하라고 촉구했다.\nThe floor leader of the ruling party also urged the opposition to stop tarnishing the nominee's reputation through indiscriminate revelations even before the confirmation hearing began.\n\n오는 10일부터 이재명 정부 2기 내각 인사청문회가 본격적으로 시작되는 만큼 여야의 치열한 공방은 계속될 전망이다.\nAs the confirmation hearings for the second cabinet of the Lee Jae-myung administration begin in earnest on the 10th, the fierce battle between the ruling and opposition parties is expected to continue.",
+        "vocab": [
+            {
+                "word": "거세지다",
+                "meaning": "to become fierce, to intensify",
+                "example_ko": "[거세진] 바람 때문에 야외 행사가 결국 취소되었다.",
+                "example_en": "The outdoor event was eventually canceled due to the wind that intensified."
+            },
+            {
+                "word": "누락",
+                "meaning": "omission",
+                "example_ko": "신청서에 중요한 정보가 [누락]되어 다시 작성해야 합니다.",
+                "example_en": "Important information was omitted from the application, so it must be filled out again."
+            },
+            {
+                "word": "지명",
+                "meaning": "nomination, designation",
+                "example_ko": "대통령은 새로운 장관 후보자를 [지명]하기로 결정했다.",
+                "example_en": "The president decided to nominate a new ministerial candidate."
+            },
+            {
+                "word": "독학",
+                "meaning": "self-study",
+                "example_ko": "그는 학원에 다니지 않고 [독학]으로 한국어 시험에 합격했다.",
+                "example_en": "He passed the Korean exam through self-study without attending private academies."
+            },
+            {
+                "word": "엄호하다",
+                "meaning": "to cover, to protect, to shield",
+                "example_ko": "동료들은 비판을 받고 있는 그 사람을 적극적으로 [엄호했다].",
+                "example_en": "Colleagues actively shielded the person who was receiving criticism."
+            },
+            {
+                "word": "객관적",
+                "meaning": "objective",
+                "example_ko": "우리는 이번 사건을 감정적이 아니라 [객관적]으로 바라보아야 한다.",
+                "example_en": "We must look at this incident objectively rather than emotionally."
+            },
+            {
+                "word": "소명하다",
+                "meaning": "to explain, to clarify, to vindicate",
+                "example_ko": "그는 자신에게 제기된 의혹에 대해 당당하게 [소명했다].",
+                "example_en": "He confidently clarified the allegations raised against him."
+            },
+            {
+                "word": "무차별적",
+                "meaning": "indiscriminate",
+                "example_ko": "인터넷에 다른 사람에 대한 [무차별적인] 비난 글을 올려서는 안 된다.",
+                "example_en": "One must not post indiscriminate defamatory remarks about others on the internet."
+            },
+            {
+                "word": "흠집",
+                "meaning": "scratch, blemish, flaw",
+                "example_ko": "작은 실수가 그의 명예에 큰 [흠집]을 내고 말았다.",
+                "example_en": "A minor mistake ended up leaving a big blemish on his reputation."
+            },
+            {
+                "word": "정국",
+                "meaning": "political situation",
+                "example_ko": "여야 정당의 갈등으로 현재 [정국]이 매우 어수선하다.",
+                "example_en": "Due to conflict between ruling and opposition parties, the current political situation is very chaotic."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-07",
+        "published_at": "2026-12-07 11:26",
+        "title": "대출 규제 속 서울 주택 생애 최초 매수자 비중 역대 최대",
+        "body": "올해 서울에서 아파트와 연립주택 등 집합건물을 매수한 사람 중 생애 첫 주택 구입자의 비중이 역대 최대 수준을 기록했다. 대법원 등기정보광장에 따르면 올해 1월부터 11월까지 서울 집합건물의 생애 최초 매수자 비중은 48.2%에 달했다. 이는 지난해 평균 비중보다 약 10%포인트 늘어난 수치로, 서울 주택 매수자 두 명 중 한 명은 생애 첫 집을 장만한 셈이다. 지역별로 살펴보면 서울 노원구의 경우 전체 매매 거래 3건 중 2건을 생애 최초 구입자가 사들인 것으로 나타났다. 이처럼 상대적으로 집값이 저렴한 서울 비강남권 지역을 중심으로 무주택자들의 매수 흐름이 뚜렷하게 관찰되었다. 전문가들은 정부의 가계대출 규제가 전반적으로 강화된 상황에서 저금리 정책 대출의 영향이 컸다고 분석하고 있다. 일반 주택담보대출 문턱이 높아지자 저리의 정책 대출을 이용할 수 있는 생애 최초 구입자들에게 매수가 집중된 것이다. 여기에 최근 계속되는 전월세 가격 상승과 주거 불안정 역시 무주택자들의 내 집 마련 결정을 앞당긴 요인으로 꼽힌다. 앞으로도 대출 규제와 금리 상황에 따라 생애 첫 주택 구매자들의 시장 진입 흐름이 이어질지 관심이 쏠린다.",
+        "translation": "올해 서울에서 아파트와 연립주택 등 집합건물을 매수한 사람 중 생애 첫 주택 구입자의 비중이 역대 최대 수준을 기록했다.\nAmong people who purchased multi-unit buildings such as apartments and row houses in Seoul this year, the proportion of first-time home buyers reached an all-time high.\n\n대법원 등기정보광장에 따르면 올해 1월부터 11월까지 서울 집합건물의 생애 최초 매수자 비중은 48.2%에 달했다.\nAccording to the Supreme Court Registry Information Plaza, the proportion of first-time buyers of multi-unit buildings in Seoul reached 48.2% from January to November this year.\n\n이는 지난해 평균 비중보다 약 10%포인트 늘어난 수치로, 서울 주택 매수자 두 명 중 한 명은 생애 첫 집을 장만한 셈이다.\nThis figure is an increase of about 10 percentage points from last year's average, meaning that one out of every two home buyers in Seoul acquired their first home in life.\n\n지역별로 살펴보면 서울 노원구의 경우 전체 매매 거래 3건 중 2건을 생애 최초 구입자가 사들인 것으로 나타났다.\nExamining by region, in the case of Nowon-gu, Seoul, it was revealed that first-time buyers purchased two out of every three sales transactions.\n\n이처럼 상대적으로 집값이 저렴한 서울 비강남권 지역을 중심으로 무주택자들의 매수 흐름이 뚜렷하게 관찰되었다.\nAs such, the purchasing trend of non-homeowners was distinctly observed centered around non-Gangnam areas in Seoul where housing prices are relatively affordable.\n\n전문가들은 정부의 가계대출 규제가 전반적으로 강화된 상황에서 저금리 정책 대출의 영향이 컸다고 분석하고 있다.\nExperts analyze that low-interest government policy loans had a significant influence in a situation where household loan regulations were generally tightened.\n\n일반 주택담보대출 문턱이 높아지자 저리의 정책 대출을 이용할 수 있는 생애 최초 구입자들에게 매수가 집중된 것이다.\nAs the barrier for regular mortgage loans rose, home purchases became concentrated among first-time buyers who could utilize low-interest policy loans.\n\n여기에 최근 계속되는 전월세 가격 상승과 주거 불안정 역시 무주택자들의 내 집 마련 결정을 앞당긴 요인으로 꼽힌다.\nIn addition, the ongoing rise in jeonse and monthly rental prices and housing instability are also cited as factors that expedited non-homeowners' decisions to buy their own homes.\n\n앞으로도 대출 규제와 금리 상황에 따라 생애 첫 주택 구매자들의 시장 진입 흐름이 이어질지 관심이 쏠린다.\nAttention is focused on whether the flow of first-time home buyers entering the market will continue depending on loan regulations and interest rate conditions going forward.",
+        "vocab": [
+            {
+                "word": "집합건물",
+                "meaning": "multi-unit building, aggregate building",
+                "example_ko": "아파트와 다세대주택은 대표적인 [집합건물]에 해당한다.",
+                "example_en": "Apartments and multi-household houses correspond to representative multi-unit buildings."
+            },
+            {
+                "word": "사들이다",
+                "meaning": "to buy up, to purchase",
+                "example_ko": "그는 오랫동안 모은 돈으로 회사 근처 아파트를 [사들였다].",
+                "example_en": "He purchased an apartment near his company with money saved over a long time."
+            },
+            {
+                "word": "장만하다",
+                "meaning": "to prepare, to buy, to acquire",
+                "example_ko": "부부는 저축을 열심히 해서 마침내 작은 집을 [장만했다].",
+                "example_en": "The couple saved diligently and finally acquired a small house."
+            },
+            {
+                "word": "두드러지다",
+                "meaning": "to be prominent, to stand out",
+                "example_ko": "올해는 외국인 관광객의 방문 증가가 특히 [두드러졌다].",
+                "example_en": "This year, the increase in visits by foreign tourists was particularly prominent."
+            },
+            {
+                "word": "강화되다",
+                "meaning": "to be strengthened, to be tightened",
+                "example_ko": "안전사고를 예방하기 위해 관련 법률 규정이 크게 [강화되었다].",
+                "example_en": "Relevant legal regulations were greatly tightened to prevent safety accidents."
+            },
+            {
+                "word": "저리",
+                "meaning": "low interest",
+                "example_ko": "많은 대학생이 정부의 [저리] 학자금 대출 제도를 이용한다.",
+                "example_en": "Many university students utilize the government's low-interest student loan system."
+            },
+            {
+                "word": "문턱",
+                "meaning": "threshold, barrier",
+                "example_ko": "취업의 [문턱]이 높아져서 젊은 구직자들의 고민이 크다.",
+                "example_en": "As the threshold of employment has risen, young job seekers face great concerns."
+            },
+            {
+                "word": "불안정",
+                "meaning": "instability",
+                "example_ko": "물가가 자꾸 오르자 서민들의 생활 [불안정]이 심해졌다.",
+                "example_en": "As prices kept rising, the living instability of ordinary citizens worsened."
+            },
+            {
+                "word": "앞당기다",
+                "meaning": "to move forward, to advance",
+                "example_ko": "비가 내릴 것이라는 예보를 보고 귀가 시간을 한 시간 [앞당겼다].",
+                "example_en": "Seeing the forecast that it would rain, I moved my return time forward by one hour."
+            },
+            {
+                "word": "진입",
+                "meaning": "entry, penetration",
+                "example_ko": "경쟁이 치열한 시장으로의 신규 기업 [진입]은 쉽지 않다.",
+                "example_en": "The entry of a new business into a fiercely competitive market is not easy."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-07",
+        "published_at": "2026-12-07 11:26",
+        "title": "피부 미용시술 위장해 프로포폴 불법 투약한 일당 적발",
+        "body": "단순 피부 미용시술을 하는 것처럼 속이고 프로포폴을 상습적으로 불법 투약한 병원 관계자들과 투약자들이 무더기로 적발되었다. 대전경찰청은 마약류관리법 위반 혐의로 서울 강남의 한 피부과 원장을 구속해 검찰에 송치했다고 밝혔다. 또한 범행에 가담한 병원 관계자 6명과 병원에서 프로포폴을 불법으로 맞은 투약자 48명을 불구속 상태로 송치했다. 이들은 2020년부터 올해까지 약 6년 동안 정상적인 피부 시술인 것처럼 서류를 꾸며 프로포폴을 상습 투약해 왔다. 경찰 조사 결과 이들은 모두 818차례에 걸쳐 5만 2천 밀리리터가 넘는 마약류 프로포폴을 환자들에게 불법 투약한 것으로 드러났다. 이 피부과는 형식적인 시술로 정상 진료를 위장한 뒤 병원 내부 밀실에서 환자들에게 프로포폴을 과다 투약하도록 방치했다. 병원 원장 등은 이러한 불법 투약 행위를 통해 19억 2천여만 원에 이르는 막대한 부당이득을 챙긴 것으로 조사됐다. 경찰은 이들이 거둔 범죄수익금 전액에 대해 법원으로부터 기소 전 추징보전 결정을 받아 전액 동결 조치했다. 경찰 관계자는 의료용 마약류의 오남용과 불법 유통 행위를 근절하기 위해 앞으로도 단속을 강화할 방침이라고 강조했다.",
+        "translation": "단순 피부 미용시술을 하는 것처럼 속이고 프로포폴을 상습적으로 불법 투약한 병원 관계자들과 투약자들이 무더기로 적발되었다.\nA large group of hospital officials and drug users who deceived by pretending to perform simple skin cosmetic procedures while habitually administering propofol illegally were caught in large numbers.\n\n대전경찰청은 마약류관리법 위반 혐의로 서울 강남의 한 피부과 원장을 구속해 검찰에 송치했다고 밝혔다.\nThe Daejeon Metropolitan Police Agency announced that it had arrested the head doctor of a dermatology clinic in Gangnam, Seoul, and sent him to prosecution on charges of violating the Narcotics Control Act.\n\n또한 범행에 가담한 병원 관계자 6명과 병원에서 프로포폴을 불법으로 맞은 투약자 48명을 불구속 상태로 송치했다.\nAdditionally, six hospital officials who participated in the crime and 48 drug users who were illegally administered propofol at the clinic were referred without detention.\n\n이들은 2020년부터 올해까지 약 6년 동안 정상적인 피부 시술인 것처럼 서류를 꾸며 프로포폴을 상습 투약해 왔다.\nOver about six years from 2020 until this year, they had habitually administered propofol by disguising documents as if standard skin treatments were being conducted.\n\n경찰 조사 결과 이들은 모두 818차례에 걸쳐 5만 2천 밀리리터가 넘는 마약류 프로포폴을 환자들에게 불법 투약한 것으로 드러났다.\nAccording to the police investigation, it was revealed that they illegally administered over 52,000 milliliters of narcotic propofol to patients across 818 occasions in total.\n\n이 피부과는 형식적인 시술로 정상 진료를 위장한 뒤 병원 내부 밀실에서 환자들에게 프로포폴을 과다 투약하도록 방치했다.\nThis dermatology clinic disguised normal treatment with superficial procedures and neglected patients as they received excessive doses of propofol in secret rooms inside the clinic.\n\n병원 원장 등은 이러한 불법 투약 행위를 통해 19억 2천여만 원에 이르는 막대한 부당이득을 챙긴 것으로 조사됐다.\nIt was investigated that the clinic head and others pocketed enormous illicit profits reaching around 1.92 billion won through such illegal administration activities.\n\n경찰은 이들이 거둔 범죄수익금 전액에 대해 법원으로부터 기소 전 추징보전 결정을 받아 전액 동결 조치했다.\nThe police received a pre-indictment forfeiture preservation decision from the court for all the criminal proceeds they had earned and completely froze the entire amount.\n\n경찰 관계자는 의료용 마약류의 오남용과 불법 유통 행위를 근절하기 위해 앞으로도 단속을 강화할 방침이라고 강조했다.\nA police official emphasized that they plan to strengthen crackdowns in the future to eradicate the misuse, abuse, and illegal distribution of medical narcotics.",
+        "vocab": [
+            {
+                "word": "위장하다",
+                "meaning": "to disguise, to camouflage",
+                "example_ko": "그는 손님으로 [위장하고] 매장 안의 상황을 조용히 살폈다.",
+                "example_en": "He disguised himself as a customer and quietly observed the situation inside the store."
+            },
+            {
+                "word": "상습적",
+                "meaning": "habitual, chronic",
+                "example_ko": "그 운전자는 [상습적인] 과속 운전으로 인해 면허가 취소되었다.",
+                "example_en": "The driver had his license revoked due to habitual speeding."
+            },
+            {
+                "word": "적발되다",
+                "meaning": "to be caught, to be uncovered",
+                "example_ko": "술을 마시고 운전하던 사람이 경찰의 야간 단속에 [적발되었다].",
+                "example_en": "A person driving after drinking alcohol was caught in the police's nighttime crackdown."
+            },
+            {
+                "word": "가담하다",
+                "meaning": "to participate in, to take part in",
+                "example_ko": "그는 친구의 범죄 행위에 [가담한] 혐의로 경찰 조사를 받았다.",
+                "example_en": "He was investigated by the police on suspicion of taking part in his friend's criminal act."
+            },
+            {
+                "word": "불구속",
+                "meaning": "without detention",
+                "example_ko": "도주의 우려가 없다는 이유로 피의자는 [불구속] 상태로 재판을 받았다.",
+                "example_en": "The suspect stood trial without detention because there was no risk of flight."
+            },
+            {
+                "word": "밀실",
+                "meaning": "secret room, closed room",
+                "example_ko": "관계자들은 중요한 비밀을 논의하기 위해 어두운 [밀실]로 들어갔다.",
+                "example_en": "Officials entered a dark secret room to discuss important secrets."
+            },
+            {
+                "word": "과다",
+                "meaning": "excess, excessiveness",
+                "example_ko": "카페인의 [과다] 섭취는 심장을 빠르게 뛰게 만들 수 있다.",
+                "example_en": "Excessive intake of caffeine can cause the heart to beat rapidly."
+            },
+            {
+                "word": "부당이득",
+                "meaning": "unjust enrichment, illicit profit",
+                "example_ko": "가짜 약을 판매하여 거액의 [부당이득]을 취한 상인이 체포되었다.",
+                "example_en": "A merchant who acquired huge illicit profits by selling fake medicines was arrested."
+            },
+            {
+                "word": "동결",
+                "meaning": "freezing (assets/prices)",
+                "example_ko": "정부는 서민 물가 안정을 위해 대중교통 요금의 [동결]을 검토 중이다.",
+                "example_en": "The government is considering a freeze on public transit fares to stabilize consumer prices."
+            },
+            {
+                "word": "근절하다",
+                "meaning": "to eradicate, to root out",
+                "example_ko": "사회에 만연한 불법 도박 문화를 [근절하기] 위해 모두가 노력해야 한다.",
+                "example_en": "Everyone must make efforts to eradicate the culture of illegal gambling prevalent in society."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-07",
+        "published_at": "2026-12-07 11:26",
+        "title": "북한 \"태권도 유네스코 인류무형문화유산 만장일치 등재\"",
+        "body": "북한의 전통 무술인 태권도가 유네스코 인류무형문화유산으로 공식 등재되었다고 북한 관영 매체가 보도했다. 북한 조선중앙방송은 최근 중국에서 개최된 유네스코 회의에서 태권도를 인류의 비물질문화유산으로 등록하는 결정이 만장일치로 채택되었다고 전했다. 방송은 태권도가 깊은 역사를 자랑하는 평양택견에 뿌리를 두고 있는 민족의 고유한 정통 무도라고 설명했다. 또한 이번 등재 결정을 통해 민족 정통 무도로서 태권도의 위상이 세계적으로 널리 알려지게 되었다며 등재 의미를 강조했다. 그동안 남북한은 태권도를 유네스코에 공동으로 등재하자는 제안을 꾸준히 논의해 왔다. 하지만 태권도의 기원과 역사적 해석을 두고 남북 간의 시각 차이가 컸던 데다 남북 관계가 여러 차례 부침을 겪으면서 공동 등재는 끝내 성사되지 못했다. 결국 남북 협력이 중단된 상황에서 북한이 독자적으로 유네스코 등재 절차를 추진해 이번 결과를 얻어냈다. 전통문화 유산을 보존하고 세계화하려는 국제 사회의 관심 속에 태권도의 가치는 앞으로도 세계인의 주목을 받을 것으로 보인다.",
+        "translation": "북한의 전통 무술인 태권도가 유네스코 인류무형문화유산으로 공식 등재되었다고 북한 관영 매체가 보도했다.\nNorth Korean state media reported that Taekwondo, a traditional martial art of North Korea, has been officially registered as a UNESCO Intangible Cultural Heritage of Humanity.\n\n북한 조선중앙방송은 최근 중국에서 개최된 유네스코 회의에서 태권도를 인류의 비물질문화유산으로 등록하는 결정이 만장일치로 채택되었다고 전했다.\nNorth Korea's Korean Central Broadcasting Station reported that the decision to register Taekwondo as an intangible cultural heritage of humanity was unanimously adopted at a recent UNESCO meeting held in China.\n\n방송은 태권도가 깊은 역사를 자랑하는 평양택견에 뿌리를 두고 있는 민족의 고유한 정통 무도라고 설명했다.\nThe broadcast explained that Taekwondo is an inherent traditional martial art of the nation rooted in Pyongyang Taekkyeon, which boasts a deep history.\n\n또한 이번 등재 결정을 통해 민족 정통 무도로서 태권도의 위상이 세계적으로 널리 알려지게 되었다며 등재 의미를 강조했다.\nIt also emphasized the significance of the inscription, stating that the prestige of Taekwondo as a traditional national martial art has become widely known across the world through this inscription decision.\n\n그동안 남북한은 태권도를 유네스코에 공동으로 등재하자는 제안을 꾸준히 논의해 왔다.\nIn the meantime, South and North Korea have steadily discussed proposals to jointly inscribe Taekwondo on the UNESCO list.\n\n하지만 태권도의 기원과 역사적 해석을 두고 남북 간의 시각 차이가 컸던 데다 남북 관계가 여러 차례 부침을 겪으면서 공동 등재는 끝내 성사되지 못했다.\nHowever, because differences in perspective between North and South regarding the origin and historical interpretation of Taekwondo were significant and inter-Korean relations experienced ups and downs multiple times, a joint inscription was ultimately not realized.\n\n결국 남북 협력이 중단된 상황에서 북한이 독자적으로 유네스코 등재 절차를 추진해 이번 결과를 얻어냈다.\nUltimately, in a situation where inter-Korean cooperation was halted, North Korea independently pursued the UNESCO inscription process and achieved this result.\n\n전통문화 유산을 보존하고 세계화하려는 국제 사회의 관심 속에 태권도의 가치는 앞으로도 세계인의 주목을 받을 것으로 보인다.\nAmid the international community's interest in preserving and globalizing traditional cultural heritage, the value of Taekwondo is expected to continue drawing the attention of people around the world.",
+        "vocab": [
+            {
+                "word": "무술",
+                "meaning": "martial arts",
+                "example_ko": "그는 건강을 지키고 마음을 다스리기 위해 전통 [무술]을 배우기 시작했다.",
+                "example_en": "He began learning traditional martial arts to maintain his health and discipline his mind."
+            },
+            {
+                "word": "등재",
+                "meaning": "registration, inscription, listing",
+                "example_ko": "한국의 김장 문화는 유네스코 무형문화유산에 [등재]되었다.",
+                "example_en": "Korea's kimchi-making culture was inscribed on the UNESCO Intangible Cultural Heritage list."
+            },
+            {
+                "word": "만장일치",
+                "meaning": "unanimity",
+                "example_ko": "마을 주민들의 [만장일치] 결정으로 새 대표가 선출되었다.",
+                "example_en": "A new representative was elected by the unanimous decision of the village residents."
+            },
+            {
+                "word": "채택되다",
+                "meaning": "to be adopted, to be chosen",
+                "example_ko": "직원 회의에서 나온 참신한 아이디어가 회사 정책으로 [채택되었다].",
+                "example_en": "A novel idea from the staff meeting was adopted as company policy."
+            },
+            {
+                "word": "고유하다",
+                "meaning": "to be inherent, to be unique, to be indigenous",
+                "example_ko": "한복은 한국 민족이 지닌 [고유한] 아름다움을 잘 보여주는 전통 의상이다.",
+                "example_en": "Hanbok is traditional clothing that well displays the unique beauty possessed by the Korean nation."
+            },
+            {
+                "word": "위상",
+                "meaning": "status, prestige",
+                "example_ko": "국제 사회에서 한국 문화 콘텐츠의 [위상]이 크게 높아졌다.",
+                "example_en": "The status of Korean cultural content has risen significantly in the international community."
+            },
+            {
+                "word": "기원",
+                "meaning": "origin, genesis",
+                "example_ko": "학자들은 이 언어의 역사적 [기원]을 밝혀내기 위해 오랜 시간 연구했다.",
+                "example_en": "Scholars researched for a long time to uncover the historical origin of this language."
+            },
+            {
+                "word": "부침",
+                "meaning": "ups and downs, vicissitudes",
+                "example_ko": "그 회사는 많은 역사적 [부침]을 겪으면서도 사업을 꿋꿋이 이어왔다.",
+                "example_en": "The company has steadfastly maintained its business while undergoing many historical ups and downs."
+            },
+            {
+                "word": "성사되다",
+                "meaning": "to be accomplished, to be realized",
+                "example_ko": "양측의 협상이 마침내 잘 끝나서 대규모 계약이 [성사되었다].",
+                "example_en": "Negotiations between both sides finally ended well, so a large-scale contract was accomplished."
+            },
+            {
+                "word": "독자적",
+                "meaning": "independent, proprietary",
+                "example_ko": "그 연구소는 다른 나라의 도움을 받지 않고 [독자적인] 신기술을 개발했다.",
+                "example_en": "The laboratory developed an independent new technology without receiving help from other countries."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-07",
         "published_at": "2026-12-07 02:49",
         "title": "이재명 대통령 내외, 청와대 관저 입주로 완전한 청와대 복귀",
         "body": "이재명 대통령과 김혜경 여사가 한남동을 떠나 청와대 관저로 공식 입주했다. 이번 관저 입주는 집무실에 이어 관저까지 이전을 완료한 것으로, 지난 2022년 5월 이후 1,672일 만에 청와대로 완전히 복귀한 것이다. 이 대통령 내외는 참모들과 함께 관저 내부와 경내를 둘러보며 새로운 공간에서의 일정을 시작했다. 앞서 청와대 본관과 업무동은 정비를 마친 뒤 직원들이 출근해 정상적인 운영을 이어왔다. 대통령 관저까지 청와대로 들어오면서 청와대 중심의 국정 운영 체계가 완전히 자리를 잡게 되었다. 이 대통령은 사회관계망서비스(SNS)를 통해 출퇴근이 없는 직주일치가 이루어져 일할 수 있는 시간을 더 확보했다고 밝혔다. 아울러 국민의 삶이 나아질 수 있도록 초심을 되새기며 최선을 다하겠다는 소회도 전했다. 청와대 대변인은 이번 입주로 청와대가 온전한 모습을 갖춰 국정 컨트롤타워가 완성되었다고 설명했다. 또한 집무실과 관저가 한곳에 모이면서 업무 효율성이 높아지고 출퇴근길 교통통제에 따른 시민 불편도 줄어들 전망이다. 한편 이 대통령은 국가 역량을 총동원해 기업들의 저평가 요인을 신속하게 제거하겠다는 경제 정책 의지도 함께 나타냈다.",

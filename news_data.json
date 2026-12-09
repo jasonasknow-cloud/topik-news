@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-09",
+        "published_at": "2026-12-09 14:30",
+        "title": "강금실 국정원장 후보자, \"남북관계 당장 개선 어렵지만 북미 대화 가능성은 열려 있어\"",
+        "body": "강금실 국가정보원장 후보자가 현재의 남북관계와 향후 한반도 정세에 대한 자신의 견해를 밝혔다. 강 후보자는 국회에 제출한 인사청문 서면답변 자료에서 남북관계가 당장 개선되기는 어려울 것이라고 전망했다. 북한이 현재 '두 국가' 기조를 내세우며 남한과의 대화를 피하고 거리를 두는 태도를 완강히 고수하고 있기 때문이다. 그러나 강 후보자는 남북 및 북미 정상회담이 열린다면 현재의 교착 국면을 푸는 중요한 계기가 될 수 있다고 강조했다. 특히 북미 대화의 재개 가능성에 대해서는 긍정적인 평가를 조심스럽게 내놓았다. 북한과 미국이 대화를 다시 시작하기 위한 구체적인 조건을 두고 아직 서로 접점을 찾지 못하고 있는 것은 사실이다. 하지만 양측 모두 대화의 필요성을 분명히 느끼고 있으며 대화에 대한 의지도 강하다고 분석했다. 따라서 양국 사이의 정세 변화와 외교적 돌파구가 마련될 가능성은 여전히 열려 있다고 평가했다. 한편 국회는 강 후보자의 안보관과 국정원 개혁 과제 등을 집중적으로 검증하기 위해 인사청문회를 조만간 개최할 예정이다.",
+        "translation": "강금실 국가정보원장 후보자가 현재의 남북관계와 향후 한반도 정세에 대한 자신의 견해를 밝혔다.\nKang Geum-sil, the nominee for Director of the National Intelligence Service, revealed her views on current inter-Korean relations and the future situation on the Korean Peninsula.\n\n강 후보자는 국회에 제출한 인사청문 서면답변 자료에서 남북관계가 당장 개선되기는 어려울 것이라고 전망했다.\nIn her written response submitted to the National Assembly for the confirmation hearing, candidate Kang projected that inter-Korean relations are unlikely to improve immediately.\n\n북한이 현재 '두 국가' 기조를 내세우며 남한과의 대화를 피하고 거리를 두는 태도를 완강히 고수하고 있기 때문이다.\nThis is because North Korea is currently promoting a 'two states' stance and stubbornly adhering to an attitude of keeping its distance from South Korea while avoiding dialogue.\n\n그러나 강 후보자는 남북 및 북미 정상회담이 열린다면 현재의 교착 국면을 푸는 중요한 계기가 될 수 있다고 강조했다.\nHowever, candidate Kang emphasized that if inter-Korean or North Korea-US summit talks are held, they could serve as an important opportunity to resolve the current deadlock.\n\n특히 북미 대화의 재개 가능성에 대해서는 긍정적인 평가를 조심스럽게 내놓았다.\nIn particular, regarding the possibility of resuming North Korea-US talks, she cautiously offered a positive assessment.\n\n북한과 미국이 대화를 다시 시작하기 위한 구체적인 조건을 두고 아직 서로 접점을 찾지 못하고 있는 것은 사실이다.\nIt is true that North Korea and the United States have not yet found common ground regarding the specific conditions for resuming talks.\n\n하지만 양측 모두 대화의 필요성을 분명히 느끼고 있으며 대화에 대한 의지도 강하다고 분석했다.\nHowever, she analyzed that both sides clearly feel the need for dialogue and have a strong willingness to engage in talks.\n\n따라서 양국 사이의 정세 변화와 외교적 돌파구가 마련될 가능성은 여전히 열려 있다고 평가했다.\nTherefore, she evaluated that the possibility of changes in the situation and diplomatic breakthroughs between the two countries remains open.\n\n한편 국회는 강 후보자의 안보관과 국정원 개혁 과제 등을 집중적으로 검증하기 위해 인사청문회를 조만간 개최할 예정이다.\nMeanwhile, the National Assembly plans to hold a confirmation hearing soon to closely examine candidate Kang's views on national security and tasks for reforming the National Intelligence Service.",
+        "vocab": [
+            {
+                "word": "후보자",
+                "meaning": "candidate, nominee",
+                "example_ko": "이번 선거에 출마한 [후보자]들이 공약을 발표했습니다.",
+                "example_en": "Candidates running in this election announced their pledges."
+            },
+            {
+                "word": "정세",
+                "meaning": "political situation, state of affairs",
+                "example_ko": "국제 [정세]가 급격하게 변하면서 경제적 불확실성이 커졌습니다.",
+                "example_en": "As the international situation changed rapidly, economic uncertainty increased."
+            },
+            {
+                "word": "전망하다",
+                "meaning": "to forecast, to predict",
+                "example_ko": "전문가들은 내년 경제 성장률이 낮아질 것이라고 [전망했습니다].",
+                "example_en": "Experts predicted that economic growth next year would slow down."
+            },
+            {
+                "word": "기조",
+                "meaning": "basic stance, keynote policy",
+                "example_ko": "정부는 물가를 안정시키겠다는 정책 [기조]를 유지하고 있습니다.",
+                "example_en": "The government is maintaining its policy stance of stabilizing consumer prices."
+            },
+            {
+                "word": "고수하다",
+                "meaning": "to adhere to, to stick to",
+                "example_ko": "그는 자신의 원칙을 끝까지 [고수하며] 타협하지 않았습니다.",
+                "example_en": "He stuck to his principles until the end and did not compromise."
+            },
+            {
+                "word": "교착",
+                "meaning": "deadlock, stalemate",
+                "example_ko": "양측의 의견 차이가 커서 협상이 [교착] 상태에 빠졌습니다.",
+                "example_en": "The difference of opinion between both sides was so large that negotiations fell into a deadlock."
+            },
+            {
+                "word": "국면",
+                "meaning": "phase, situation",
+                "example_ko": "새로운 증거가 발견되면서 사건 수사는 새로운 [국면]을 맞이했습니다.",
+                "example_en": "As new evidence was discovered, the investigation entered a new phase."
+            },
+            {
+                "word": "접점",
+                "meaning": "common ground, point of contact",
+                "example_ko": "노사는 오랜 대화 끝에 서로 양보하며 [접점을] 찾았습니다.",
+                "example_en": "After long discussions, management and labor conceded to each other and found common ground."
+            },
+            {
+                "word": "재개하다",
+                "meaning": "to resume, to reopen",
+                "example_ko": "공사는 날씨가 좋아지는 대로 즉시 작업을 [재개할] 예정입니다.",
+                "example_en": "The construction work will resume immediately as soon as the weather improves."
+            },
+            {
+                "word": "검증하다",
+                "meaning": "to verify, to scrutinize",
+                "example_ko": "회사는 제품을 시장에 출시하기 전에 철저하게 성능을 [검증했습니다].",
+                "example_en": "The company thoroughly verified the performance before releasing the product to the market."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-09",
+        "published_at": "2026-12-09 14:30",
+        "title": "서대전역 중심 광역철도망 확충…충청권 초광역 경제권 구축 속도",
+        "body": "대전시가 서대전역을 중심으로 충청권 철도망을 대대적으로 개편하여 지역 경제에 새로운 활력을 불어넣기로 했다. 서대전역은 지난 2015년 호남고속철도 개통 이후 고속철도 운행 횟수가 급감하면서 주변 상권이 크게 침체되었다. 그러나 대전시는 충청권광역급행철도와 충청권광역철도 연결 사업을 본격적으로 추진하여 서대전역을 광역교통의 핵심 거점으로 육성할 계획이다. 우선 총사업비 6,700억여 원을 투입해 광역급행철도를 서대전역까지 연장하고 청주공항과 수도권까지 연결하는 노선을 구축한다. 또한 5,600억여 원 규모의 충청권광역철도 1단계 사업도 내년부터 공사에 들어가 오는 2029년 개통을 목표로 하고 있다. 이와 함께 서대전역 복합환승센터를 건립하고 도시철도 2호선 트램과 이어지는 지하 환승 통로를 만들어 시민들의 환승 편의를 높일 방침이다. 대전시는 이러한 교통망 확충을 통해 서해안과 충청권, 전북권을 아우르는 초광역 경제 생활권을 구축하겠다는 구상을 밝혔다. 시 관계자는 철도 교통망이 완성되면 서대전역 일대에 다시 유동 인구가 늘어나 원도심 상권이 활성화될 것이라고 설명했다. 이번 철도망 재편이 침체된 지역 경제를 되살리고 충청권의 공동 발전을 이끄는 새로운 성장 동력이 될지 주목된다.",
+        "translation": "대전시가 서대전역을 중심으로 충청권 철도망을 대대적으로 개편하여 지역 경제에 새로운 활력을 불어넣기로 했다.\nDaejeon City has decided to overhaul the Chungcheong region's railway network centered on West Daejeon Station to breathe new vitality into the local economy.\n\n서대전역은 지난 2015년 호남고속철도 개통 이후 고속철도 운행 횟수가 급감하면서 주변 상권이 크게 침체되었다.\nWest Daejeon Station suffered a severe slump in its surrounding commercial district as high-speed train operations sharply decreased after the opening of the Honam High-Speed Railway in 2015.\n\n그러나 대전시는 충청권광역급행철도와 충청권광역철도 연결 사업을 본격적으로 추진하여 서대전역을 광역교통의 핵심 거점으로 육성할 계획이다.\nHowever, Daejeon City plans to develop West Daejeon Station into a key regional transportation hub by actively pursuing projects to connect the Chungcheong Area Express Railway and the Chungcheong Area Metropolitan Railway.\n\n우선 총사업비 6,700억여 원을 투입해 광역급행철도를 서대전역까지 연장하고 청주공항과 수도권까지 연결하는 노선을 구축한다.\nFirst, an investment of around 670 billion won will be made to extend the express railway to West Daejeon Station and build a route connecting Cheongju Airport and the Seoul metropolitan area.\n\n또한 5,600억여 원 규모의 충청권광역철도 1단계 사업도 내년부터 공사에 들어가 오는 2029년 개통을 목표로 하고 있다.\nIn addition, the 560-billion-won first phase of the Chungcheong Area Metropolitan Railway project will begin construction next year, aiming for completion by 2029.\n\n이와 함께 서대전역 복합환승센터를 건립하고 도시철도 2호선 트램과 이어지는 지하 환승 통로를 만들어 시민들의 환승 편의를 높일 방침이다.\nAlong with this, the city plans to construct a complex transit center at West Daejeon Station and build an underground transfer passage connecting to Metro Line 2 tram to enhance transfer convenience for citizens.\n\n대전시는 이러한 교통망 확충을 통해 서해안과 충청권, 전북권을 아우르는 초광역 경제 생활권을 구축하겠다는 구상을 밝혔다.\nDaejeon City announced its plan to build a mega-regional economic and living zone encompassing the West Coast, Chungcheong region, and Jeonbuk region through this expansion of the transportation network.\n\n시 관계자는 철도 교통망이 완성되면 서대전역 일대에 다시 유동 인구가 늘어나 원도심 상권이 활성화될 것이라고 설명했다.\nA city official explained that once the railway transport network is completed, floating population will increase around West Daejeon Station again, revitalizing the old downtown commercial district.\n\n이번 철도망 재편이 침체된 지역 경제를 되살리고 충청권의 공동 발전을 이끄는 새로운 성장 동력이 될지 주목된다.\nAttention is focused on whether this railway network reorganization will serve as a new growth engine to revive the depressed local economy and lead joint development in the Chungcheong area.",
+        "vocab": [
+            {
+                "word": "개편하다",
+                "meaning": "to reorganize, to overhaul",
+                "example_ko": "회사는 업무 효율을 높이기 위해 부서 조직을 대폭 [개편했습니다].",
+                "example_en": "The company overhauled its departmental organization to improve work efficiency."
+            },
+            {
+                "word": "상권",
+                "meaning": "commercial district, business area",
+                "example_ko": "지하철역이 새로 생기면서 역 주변의 [상권이] 빠르게 발달했습니다.",
+                "example_en": "As a new subway station opened, the commercial district around the station developed rapidly."
+            },
+            {
+                "word": "침체되다",
+                "meaning": "to stagnate, to be depressed",
+                "example_ko": "경기 불황이 길어지면서 소비 심리가 크게 [침체되었습니다].",
+                "example_en": "As the economic recession dragged on, consumer sentiment stagnated significantly."
+            },
+            {
+                "word": "거점",
+                "meaning": "hub, base, center",
+                "example_ko": "이 도시는 물류와 무역의 중심 [거점으로] 성장하고 있습니다.",
+                "example_en": "This city is growing into a central hub for logistics and trade."
+            },
+            {
+                "word": "투입하다",
+                "meaning": "to invest, to inject",
+                "example_ko": "정부는 신기술 개발을 지원하기 위해 막대한 예산을 [투입하기로] 결정했습니다.",
+                "example_en": "The government decided to invest a huge budget to support the development of new technology."
+            },
+            {
+                "word": "연장하다",
+                "meaning": "to extend, to prolong",
+                "example_ko": "도서관은 시험 기간 동안 운영 시간을 두 시간 [연장하기로] 했습니다.",
+                "example_en": "The library decided to extend its operating hours by two hours during the exam period."
+            },
+            {
+                "word": "건립하다",
+                "meaning": "to construct, to build",
+                "example_ko": "시는 시민들을 위한 대규모 문화 예술 센터를 [건립할] 계획입니다.",
+                "example_en": "The city plans to construct a large cultural and arts center for citizens."
+            },
+            {
+                "word": "아우르다",
+                "meaning": "to encompass, to embrace",
+                "example_ko": "이 축제는 전통문화와 현대 예술을 [아우르는] 다양한 행사를 선보입니다.",
+                "example_en": "This festival showcases diverse events encompassing traditional culture and modern art."
+            },
+            {
+                "word": "유동 인구",
+                "meaning": "floating population, pedestrian traffic",
+                "example_ko": "번화가는 주말마다 쇼핑을 즐기려는 [유동 인구가] 매우 많습니다.",
+                "example_en": "The busy downtown area has a very large floating population looking to enjoy shopping every weekend."
+            },
+            {
+                "word": "활성화하다",
+                "meaning": "to revitalize, to invigorate",
+                "example_ko": "정부는 전통시장을 [활성화하기] 위해 다양한 할인 행사를 지원합니다.",
+                "example_en": "The government supports various discount events to revitalize traditional markets."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-09",
+        "published_at": "2026-12-09 14:30",
+        "title": "'대북송금 수사' 박상용 검사 징계위원회 개최…'회유 의혹' 진실 공방",
+        "body": "쌍방울 대북송금 사건 수사 과정에서 피의자를 회유했다는 의혹을 받는 박상용 검사에 대한 징계위원회가 열린다. 이번 징계위에서는 박 검사가 이화영 전 경기도 평화부지사에게 자백을 유도하며 형량을 낮춰주는 거래를 제안했는지가 핵심 쟁점이다. 최근 두 사람의 대화가 담긴 녹취록이 추가로 공개되면서 양측의 주장이 더욱 날카롭게 엇갈리고 있다. 공개된 통화 녹취록에 따르면 박 검사와 변호인은 이 전 부지사의 혐의 인정 여부와 기소 방식을 둘러싸고 대화를 나눈 것으로 확인됐다. 박 검사는 변호인에게 자백을 통해 법적으로 선처를 구하라는 정당한 변론을 권유했을 뿐이라고 해명했다. 또한 피의자 측이 진술을 번복하며 수사를 지연시켰기 때문에 비정상적인 담합이나 회유는 결코 없었다고 강조했다. 반면 이 전 부지사 측 변호인은 검찰이 먼저 형량 거래 조건을 제시했는지 확인하는 과정이었을 뿐이라며 반박했다. 박 검사는 징계위원회에 직접 출석해 관련 의혹에 대해 적극적으로 사실관계를 소명할 예정이다. 법무부 징계위원회는 박 검사의 진술과 관련 증거 자료를 면밀히 검토한 뒤 징계 여부와 처벌 수위를 결정할 방침이다.",
+        "translation": "쌍방울 대북송금 사건 수사 과정에서 피의자를 회유했다는 의혹을 받는 박상용 검사에 대한 징계위원회가 열린다.\nA disciplinary committee is being held for prosecutor Park Sang-yong, who is accused of coaxing a suspect during the investigation of the Ssangbangwool North Korea remittance case.\n\n이번 징계위에서는 박 검사가 이화영 전 경기도 평화부지사에게 자백을 유도하며 형량을 낮춰주는 거래를 제안했는지가 핵심 쟁점이다.\nIn this disciplinary committee, whether prosecutor Park proposed a plea deal reducing sentencing while inducing a confession from former Gyeonggi Vice Governor Lee Hwa-young is the key issue.\n\n최근 두 사람의 대화가 담긴 녹취록이 추가로 공개되면서 양측의 주장이 더욱 날카롭게 엇갈리고 있다.\nAs audio transcripts containing conversations between the two individuals were additionally disclosed recently, the assertions of both sides are clashing more sharply.\n\n공개된 통화 녹취록에 따르면 박 검사와 변호인은 이 전 부지사의 혐의 인정 여부와 기소 방식을 둘러싸고 대화를 나눈 것으로 확인됐다.\nAccording to the released phone call transcript, prosecutor Park and the defense attorney were confirmed to have spoken regarding former Vice Governor Lee's admission of charges and the method of indictment.\n\n박 검사는 변호인에게 자백을 통해 법적으로 선처를 구하라는 정당한 변론을 권유했을 뿐이라고 해명했다.\nProsecutor Park explained that he merely advised the defense attorney to offer legitimate legal representation by seeking leniency through a confession.\n\n또한 피의자 측이 진술을 번복하며 수사를 지연시켰기 때문에 비정상적인 담합이나 회유는 결코 없었다고 강조했다.\nHe also emphasized that there was never any abnormal collusion or conciliation, as the suspect's side delayed the investigation by reversing statements.\n\n반면 이 전 부지사 측 변호인은 검찰이 먼저 형량 거래 조건을 제시했는지 확인하는 과정이었을 뿐이라며 반박했다.\nOn the other hand, former Vice Governor Lee's attorney countered that it was merely a process to confirm whether the prosecution had proposed terms for a plea bargain first.\n\n박 검사는 징계위원회에 직접 출석해 관련 의혹에 대해 적극적으로 사실관계를 소명할 예정이다.\nProsecutor Park plans to attend the disciplinary committee in person and actively clarify the facts regarding the suspicions.\n\n법무부 징계위원회는 박 검사의 진술과 관련 증거 자료를 면밀히 검토한 뒤 징계 여부와 처벌 수위를 결정할 방침이다.\nThe Ministry of Justice's disciplinary committee plans to determine whether to take disciplinary action and the level of punishment after closely reviewing prosecutor Park's statement and related evidentiary materials.",
+        "vocab": [
+            {
+                "word": "피의자",
+                "meaning": "suspect",
+                "example_ko": "경찰은 도난 사건 현장에서 체포된 [피의자를] 조사하고 있습니다.",
+                "example_en": "The police are investigating the suspect arrested at the scene of the theft."
+            },
+            {
+                "word": "회유하다",
+                "meaning": "to coax, to conciliate, to win over",
+                "example_ko": "범인은 목격자에게 거짓 진술을 하도록 돈으로 [회유했습니다].",
+                "example_en": "The criminal coaxed the witness with money to make a false statement."
+            },
+            {
+                "word": "쟁점",
+                "meaning": "issue in dispute, contentious point",
+                "example_ko": "이번 회의에서 가장 뜨겁게 논의된 [쟁점은] 예산 분배였습니다.",
+                "example_en": "The most hotly debated issue in this meeting was the budget allocation."
+            },
+            {
+                "word": "자백하다",
+                "meaning": "to confess",
+                "example_ko": "용의자는 명백한 증거를 보자 결국 범행을 [자백했습니다].",
+                "example_en": "Seeing the clear evidence, the suspect eventually confessed to the crime."
+            },
+            {
+                "word": "기소하다",
+                "meaning": "to indict, to prosecute",
+                "example_ko": "검찰은 사기 혐의로 체포된 피의자를 법원에 [기소하기로] 했습니다.",
+                "example_en": "The prosecution decided to indict the suspect arrested on fraud charges in court."
+            },
+            {
+                "word": "선처",
+                "meaning": "leniency, favorable consideration",
+                "example_ko": "피고인은 깊이 반성하고 있다며 재판부의 따뜻한 [선처를] 호소했습니다.",
+                "example_en": "The defendant pleaded for warm leniency from the court, saying he deeply reflected on his actions."
+            },
+            {
+                "word": "번복하다",
+                "meaning": "to reverse, to retract",
+                "example_ko": "그는 언론과의 인터뷰에서 자신이 했던 발언을 하루 만에 [번복했습니다].",
+                "example_en": "He retracted the remarks he had made during the interview with the media within just one day."
+            },
+            {
+                "word": "담합",
+                "meaning": "collusion, bid rigging",
+                "example_ko": "공정거래위원회는 가격을 몰래 올리기로 [담합한] 기업들을 적발했습니다.",
+                "example_en": "The Fair Trade Commission caught companies that colluded to secretly raise prices."
+            },
+            {
+                "word": "소명하다",
+                "meaning": "to explain, to clarify, to substantiate",
+                "example_ko": "그는 청문회에서 자신에게 제기된 의혹을 명확하게 [소명하지] 못했습니다.",
+                "example_en": "He failed to clearly explain the suspicions raised against him at the hearing."
+            },
+            {
+                "word": "수위",
+                "meaning": "level, intensity",
+                "example_ko": "정부는 상황이 악화되자 방역 [수위를] 한 단계 높이기로 결정했습니다.",
+                "example_en": "As the situation worsened, the government decided to raise the level of quarantine measures by one notch."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-09",
+        "published_at": "2026-12-09 14:30",
+        "title": "앤디 김 미국 상원의원, \"트럼프 행정부의 대 한국 정책은 착취적\" 비판",
+        "body": "한국계 미국인인 앤디 김 미국 연방 상원의원이 트럼프 행정부의 한국 관련 정책을 강하게 비판했다. 김 의원은 워싱턴의 한 싱크탱크 토론회에 참석해 현재 미국의 대외 정책이 일방적으로 흐르고 있다고 지적했다. 그는 미국 정부가 한국을 비롯한 우방국들에 파트너십을 보여주지 않고 기본적으로 괴롭히는 태도를 취하고 있다고 주장했다. 특히 트럼프 행정부가 한국 기업들에 대규모 미국 투자를 요구하면서도 높은 관세를 매겨 사업을 제약하고 있다고 꼬집었다. 김 의원은 이러한 압박은 동맹국에 대한 올바른 도리가 아니며 착취적인 성격을 띠고 있다고 규탄했다. 또한 미국 정부가 막대한 투자 자금을 강요하면서 정작 한국에 구체적인 자금 활용 기회는 거의 주지 않았다고 설명했다. 게다가 미국 측이 장기적인 투자 집행 전략조차 제대로 마련하지 못한 채 성급하게 자금을 요구하고 있다고 덧붙였다. 김 의원의 이번 발언은 한미 동맹의 신뢰가 흔들릴 수 있다는 미국 정치권 내부의 깊은 우려를 반영하고 있다. 국제사회에서는 향후 미국의 일방주의적 통상 압박이 주요 동맹국들과의 외교 관계에 미칠 파장을 주목하고 있다.",
+        "translation": "한국계 미국인인 앤디 김 미국 연방 상원의원이 트럼프 행정부의 한국 관련 정책을 강하게 비판했다.\nAndy Kim, a Korean American US Senator, strongly criticized the Trump administration's policy toward South Korea.\n\n김 의원은 워싱턴의 한 싱크탱크 토론회에 참석해 현재 미국의 대외 정책이 일방적으로 흐르고 있다고 지적했다.\nSenator Kim attended a think tank forum in Washington and pointed out that current US foreign policy is flowing unilaterally.\n\n그는 미국 정부가 한국을 비롯한 우방국들에 파트너십을 보여주지 않고 기본적으로 괴롭히는 태도를 취하고 있다고 주장했다.\nHe argued that the US government is fundamentally taking an attitude of bullying allies, including South Korea, rather than showing partnership.\n\n특히 트럼프 행정부가 한국 기업들에 대규모 미국 투자를 요구하면서도 높은 관세를 매겨 사업을 제약하고 있다고 꼬집었다.\nIn particular, he pointed out that the Trump administration is restricting businesses by imposing high tariffs while demanding large-scale US investments from South Korean companies.\n\n김 의원은 이러한 압박은 동맹국에 대한 올바른 도리가 아니며 착취적인 성격을 띠고 있다고 규탄했다.\nSenator Kim condemned such pressure, stating that it is not proper conduct toward an ally and has an exploitative character.\n\n또한 미국 정부가 막대한 투자 자금을 강요하면서 정작 한국에 구체적인 자금 활용 기회는 거의 주지 않았다고 설명했다.\nHe also explained that while the US government coerced massive investment funds, it rarely gave South Korea actual opportunities to decide how the funds would be utilized.\n\n게다가 미국 측이 장기적인 투자 집행 전략조차 제대로 마련하지 못한 채 성급하게 자금을 요구하고 있다고 덧붙였다.\nFurthermore, he added that the US side is hastily demanding funds without even properly preparing a long-term investment implementation strategy.\n\n김 의원의 이번 발언은 한미 동맹의 신뢰가 흔들릴 수 있다는 미국 정치권 내부의 깊은 우려를 반영하고 있다.\nSenator Kim's remarks reflect deep concerns within US political circles that trust in the South Korea-US alliance could be shaken.\n\n국제사회에서는 향후 미국의 일방주의적 통상 압박이 주요 동맹국들과의 외교 관계에 미칠 파장을 주목하고 있다.\nThe international community is paying close attention to the repercussions that future US unilateral trade pressure will have on diplomatic relations with key allies.",
+        "vocab": [
+            {
+                "word": "일방적",
+                "meaning": "unilateral, one-sided",
+                "example_ko": "어느 한쪽의 [일방적인] 희생만 요구하는 합의는 오래 지속될 수 없습니다.",
+                "example_en": "An agreement that demands only unilateral sacrifice from one side cannot last long."
+            },
+            {
+                "word": "우방국",
+                "meaning": "allied nation, friendly country",
+                "example_ko": "양국은 오랜 세월 동안 서로를 돕는 든든한 [우방국으로] 지내왔습니다.",
+                "example_en": "Both countries have remained dependable allies helping each other over many years."
+            },
+            {
+                "word": "관세",
+                "meaning": "tariff, customs duty",
+                "example_ko": "정부는 수입 농산물에 높은 [관세를] 부과하여 국내 농가를 보호했습니다.",
+                "example_en": "The government protected domestic farmers by imposing high tariffs on imported agricultural products."
+            },
+            {
+                "word": "제약하다",
+                "meaning": "to restrict, to constrain",
+                "example_ko": "지나친 규제는 기업들의 창의적인 기술 개발을 [제약할] 수 있습니다.",
+                "example_en": "Excessive regulations can restrict companies' creative technology development."
+            },
+            {
+                "word": "도리",
+                "meaning": "duty, proper way, moral obligation",
+                "example_ko": "어려울 때 도움을 준 친구에게 감사 인사를 전하는 것은 당연한 [도리입니다].",
+                "example_en": "Expressing gratitude to a friend who helped in difficult times is a natural duty."
+            },
+            {
+                "word": "착취적",
+                "meaning": "exploitative",
+                "example_ko": "회사는 노동자들에게 정당한 임금을 주지 않고 [착취적인] 태도로 대했습니다.",
+                "example_en": "The company treated workers with an exploitative attitude without paying fair wages."
+            },
+            {
+                "word": "규탄하다",
+                "meaning": "to condemn, to denounce",
+                "example_ko": "시민단체는 정부의 부당한 정책 결정을 소리 높여 [규탄했습니다].",
+                "example_en": "Civic groups raised their voices to condemn the government's unfair policy decision."
+            },
+            {
+                "word": "강요하다",
+                "meaning": "to force, to coerce",
+                "example_ko": "부모는 자녀에게 자신이 원하는 직업을 선택하도록 [강요해서는] 안 됩니다.",
+                "example_en": "Parents must not force their children to choose the career they desire."
+            },
+            {
+                "word": "집행하다",
+                "meaning": "to execute, to enforce, to implement",
+                "example_ko": "정부는 국민들의 안전을 지키기 위해 책정된 예산을 신속하게 [집행했습니다].",
+                "example_en": "The government promptly executed the budget allocated to protect the safety of the citizens."
+            },
+            {
+                "word": "파장",
+                "meaning": "repercussion, impact, wave",
+                "example_ko": "그 정치인의 돌발 발언은 사회 전반에 엄청난 [파장을] 불러일으켰습니다.",
+                "example_en": "The politician's unexpected remark caused enormous repercussions throughout society."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-09",
         "published_at": "2026-12-09 06:20",
         "title": "미 하원, 연방정부 셧다운 막기 위한 임시예산안 표결 추진",
         "body": "미국 연방정부의 업무 정지, 즉 셧다운 시한이 다가오는 가운데 연방 하원이 이를 막기 위한 임시예산안을 마련했다. 마이크 존슨 미국 하원의장은 대다수 정부 기관의 예산을 현 수준으로 유지하는 임시예산안을 표결에 부칠 예정이라고 밝혔다. 이번 예산안이 통과되면 연방정부의 주요 부처와 기관은 내년 3월 19일까지 안정적으로 재정을 지원받게 된다. 또한 군사 건설과 재향군인 지원 등 일부 필수 분야의 예산은 내년 9월 말까지 연장 지원하는 내용도 포함되었다. 현재 미국 의회에서는 이란 전쟁 관련 예산과 국방수권법안을 둘러싸고 여야 간의 대립이 깊어지면서 정규 예산안 협상이 난항을 겪고 있다. 특히 민주당이 전쟁 예산의 삭감과 제한을 요구하자 공화당과 도널드 트럼프 대통령이 이에 강력하게 반발하고 나섰다. 트럼프 대통령은 야당이 협조하지 않아 셧다운이 현실화할 경우 해외 주둔 미군을 이동시킬 수 있다며 강경한 태도를 보였다. 이러한 상황에서 하원의장이 갈등 요인을 제외한 임시예산안을 제시한 것은 일단 파국을 피하고 추가 논의 시간을 확보하기 위한 조치로 풀이된다. 오는 11일까지 상원과 하원이 동일한 예산안을 통과시키지 못하면 연방정부의 행정 업무가 즉시 중단되는 초유의 사태가 발생한다. 하지만 여야 간의 입장 차이가 여전히 커서 이번 임시예산안이 의회의 최종 문턱을 넘을 수 있을지는 불투명하다.",

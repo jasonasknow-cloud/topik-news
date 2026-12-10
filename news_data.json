@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 09:01",
+        "title": "한미 국방 당국, 제7차 핵협의그룹 회의서 '북한 비핵화' 공동 목표 재확인",
+        "body": "한미 국방 당국은 미국 워싱턴에서 제7차 핵협의그룹 회의를 열고 북한의 비핵화 목표를 다시 한번 확인했다. 이번 회의에는 한국 국방부 국방정책실장과 미국 국방부 핵억제 및 대량살상무기 대응정책 부차관보가 공동으로 참석했다. 양측은 회의를 마친 뒤 공동성명을 발표하며 북한의 비핵화가 변함없는 공동의 목표임을 분명히 밝혔다. 최근 북중 정상회담에서 비핵화에 대한 언급이 없어 우려가 제기된 상황에서 이번 성명이 나와 주목을 받았다. 한미는 북한의 핵과 미사일 능력이 점차 고도화되는 안보 환경 속에서 확장억제 공약을 더욱 강화하기로 했다. 특히 미국은 모든 범주의 군사 능력을 활용해 한국에 강력한 확장억제를 제공하겠다는 약속을 강조했다. 아울러 양국은 미국의 확장억제 체제 안에서 한국의 재래식 전력이 북핵 억제에 기여할 구체적 방안을 논의했다. 또한 양측은 모의연습을 진행해 핵 위기 상황에서 동맹 간의 협의 절차와 의사결정 과정을 점검했다. 한미 핵협의그룹은 지난 2023년 한미 정상의 워싱턴 선언을 계기로 출범한 양자 간 협의체이다. 양국은 다음 제8차 핵협의그룹 회의를 서울에서 개최하기로 합의하고 주요 과업을 계속 추진하기로 했다.",
+        "translation": "한미 국방 당국은 미국 워싱턴에서 제7차 핵협의그룹 회의를 열고 북한의 비핵화 목표를 다시 한번 확인했다.\nDefense authorities of South Korea and the United States held the 7th Nuclear Consultative Group meeting in Washington, D.C., and reaffirmed their goal of North Korea's denuclearization.\n\n이번 회의에는 한국 국방부 국방정책실장과 미국 국방부 핵억제 및 대량살상무기 대응정책 부차관보가 공동으로 참석했다.\nThe meeting was jointly attended by the Deputy Minister for National Defense Policy of South Korea's Ministry of National Defense and the U.S. Deputy Assistant Secretary of War for Nuclear Deterrence and Countering WMD.\n\n양측은 회의를 마친 뒤 공동성명을 발표하며 북한의 비핵화가 변함없는 공동의 목표임을 분명히 밝혔다.\nFollowing the meeting, both sides issued a joint press statement making it clear that North Korea's denuclearization remains their unchanging common goal.\n\n최근 북중 정상회담에서 비핵화에 대한 언급이 없어 우려가 제기된 상황에서 이번 성명이 나와 주목을 받았다.\nThis statement drew particular attention as concerns had been raised because denuclearization was not mentioned at all during the recent North Korea-China summit.\n\n한미는 북한의 핵과 미사일 능력이 점차 고도화되는 안보 환경 속에서 확장억제 공약을 더욱 강화하기로 했다.\nSouth Korea and the U.S. decided to further strengthen their extended deterrence commitments amid a shifting security environment where North Korea's nuclear and missile capabilities are becoming increasingly sophisticated.\n\n특히 미국은 모든 범주의 군사 능력을 활용해 한국에 강력한 확장억제를 제공하겠다는 약속을 강조했다.\nIn particular, the U.S. emphasized its firm commitment to providing extended deterrence to South Korea utilizing the full range of its military capabilities.\n\n아울러 양국은 미국의 확장억제 체제 안에서 한국의 재래식 전력이 북핵 억제에 기여할 구체적 방안을 논의했다.\nIn addition, the two nations discussed concrete measures for South Korea's conventional forces to contribute substantially to North Korean nuclear deterrence within the U.S. extended deterrence system.\n\n또한 양측은 모의연습을 진행해 핵 위기 상황에서 동맹 간의 협의 절차와 의사결정 과정을 점검했다.\nBoth sides also conducted a simulated exercise to review consultation procedures and decision-making processes between the allies in the event of a nuclear crisis.\n\n한미 핵협의그룹은 지난 2023년 한미 정상의 워싱턴 선언을 계기로 출범한 양자 간 협의체이다.\nThe South Korea-U.S. Nuclear Consultative Group is a bilateral consultative body launched following the Washington Declaration by the leaders of both nations in 2023.\n\n양국은 다음 제8차 핵협의그룹 회의를 서울에서 개최하기로 합의하고 주요 과업을 계속 추진하기로 했다.\nThe two countries agreed to hold the next 8th Nuclear Consultative Group meeting in Seoul and continue pursuing their key tasks.",
+        "vocab": [
+            {
+                "word": "당국",
+                "meaning": "authorities",
+                "example_ko": "방역 [당국]의 지침에 따라 마스크를 착용했다.",
+                "example_en": "I wore a mask according to the guidelines of the quarantine authorities."
+            },
+            {
+                "word": "비핵화",
+                "meaning": "denuclearization",
+                "example_ko": "한반도의 [비핵화]는 평화를 위해 매우 중요하다.",
+                "example_en": "The denuclearization of the Korean Peninsula is very important for peace."
+            },
+            {
+                "word": "공동",
+                "meaning": "joint, common",
+                "example_ko": "두 나라는 환경 문제를 해결하기 위해 [공동]으로 연구를 시작했다.",
+                "example_en": "The two countries jointly began research to solve environmental problems."
+            },
+            {
+                "word": "성명",
+                "meaning": "statement, announcement",
+                "example_ko": "정부는 회담이 끝난 후 공식 [성명]을 발표했다.",
+                "example_en": "The government released an official statement after the meeting ended."
+            },
+            {
+                "word": "언급",
+                "meaning": "mention, reference",
+                "example_ko": "회의 중에 그 문제에 대한 [언급]은 전혀 없었다.",
+                "example_en": "There was no mention of that issue at all during the meeting."
+            },
+            {
+                "word": "고도화되다",
+                "meaning": "to become advanced, to be sophisticated",
+                "example_ko": "기술이 [고도화되면서] 생활이 더욱 편리해졌다.",
+                "example_en": "As technology has become more advanced, life has become more convenient."
+            },
+            {
+                "word": "전력",
+                "meaning": "military strength, combat capability",
+                "example_ko": "국방부는 나라를 지키기 위해 군사 [전력]을 강화하고 있다.",
+                "example_en": "The Ministry of National Defense is strengthening its military forces to defend the country."
+            },
+            {
+                "word": "기여하다",
+                "meaning": "to contribute",
+                "example_ko": "그의 조언은 프로젝트를 성공적으로 끝내는 데 크게 [기여했다].",
+                "example_en": "His advice contributed greatly to successfully finishing the project."
+            },
+            {
+                "word": "모의",
+                "meaning": "simulation, mock, practice",
+                "example_ko": "학생들은 시험 전에 [모의] 시험을 치렀다.",
+                "example_en": "The students took a mock test before the actual exam."
+            },
+            {
+                "word": "절차",
+                "meaning": "procedure, process",
+                "example_ko": "여권을 만들기 위한 신청 [절차]는 생각보다 간단하다.",
+                "example_en": "The application procedure for getting a passport is simpler than I thought."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 09:01",
+        "title": "기아 송호성 사장, 지방 소멸 위기 대응과 상생 협업으로 대통령 표창 받아",
+        "body": "기아는 송호성 사장이 지역과 기업의 상생 협업에 기여한 공로로 대통령 표창을 수상했다고 밝혔다. 이번 대통령 표창은 급격한 인구 감소로 인한 지방 소멸 위기에 대응하고 지역 사회 발전을 도운 이들에게 주어졌다. 기아는 소멸 위기에 놓인 지역 주민들의 생활 불편을 덜어주기 위해 사회공헌 사업인 '무브투유'를 운영해 왔다. 이 사업은 생필품 구매 환경이 열악한 지역의 고령층 주민들에게 차량을 활용해 필요한 물품을 배송하는 프로그램이다. 기아는 넓은 적재 공간을 갖춘 차량을 이용해 마을회관과 노인정 같은 거점 공간으로 생필품을 직접 전달했다. 이를 통해 주민들은 먼 거리를 이동하지 않고도 필요한 물품을 합리적인 가격에 편리하게 구매할 수 있었다. 기아는 행정안전부와의 협약을 바탕으로 경북 의성군에서 사업을 시작한 뒤 전북 순창군으로 서비스 지역을 넓혔다. 앞으로 기아는 사업 지역을 점진적으로 확대하며 고령층을 위한 통합 돌봄 서비스도 함께 연계할 계획이다. 송 사장은 기업의 사회적 책임을 다하며 지역과 함께 성장해 온 활동이 인정받아 뜻깊다고 소감을 전했다. 그는 모빌리티를 기반으로 모두가 더 나은 내일을 누릴 수 있는 지속가능한 상생 생태계를 만들겠다고 강조했다.",
+        "translation": "기아는 송호성 사장이 지역과 기업의 상생 협업에 기여한 공로로 대통령 표창을 수상했다고 밝혔다.\nKia announced that President Song Ho-sung received a Presidential Commendation in recognition of his contributions to win-win cooperation between regions and enterprises.\n\n이번 대통령 표창은 급격한 인구 감소로 인한 지방 소멸 위기에 대응하고 지역 사회 발전을 도운 이들에게 주어졌다.\nThis Presidential Commendation was awarded to individuals and groups who responded to the crisis of regional extinction caused by sharp population decline and helped local community development.\n\n기아는 소멸 위기에 놓인 지역 주민들의 생활 불편을 덜어주기 위해 사회공헌 사업인 '무브투유'를 운영해 왔다.\nKia has been operating its social contribution initiative 'Move to You' to ease daily inconveniences for residents in regions facing the threat of extinction.\n\n이 사업은 생필품 구매 환경이 열악한 지역의 고령층 주민들에게 차량을 활용해 필요한 물품을 배송하는 프로그램이다.\nThis initiative is a program that uses vehicles to deliver necessary goods to elderly residents in areas with inadequate infrastructure for purchasing daily necessities.\n\n기아는 넓은 적재 공간을 갖춘 차량을 이용해 마을회관과 노인정 같은 거점 공간으로 생필품을 직접 전달했다.\nKia directly delivered daily supplies to community hubs such as village halls and senior centers using vehicles equipped with spacious loading capacity.\n\n이를 통해 주민들은 먼 거리를 이동하지 않고도 필요한 물품을 합리적인 가격에 편리하게 구매할 수 있었다.\nThrough this, residents were able to conveniently purchase necessary goods at reasonable prices without traveling long distances.\n\n기아는 행정안전부와의 협약을 바탕으로 경북 의성군에서 사업을 시작한 뒤 전북 순창군으로 서비스 지역을 넓혔다.\nBased on an agreement with the Ministry of the Interior and Safety, Kia launched the service in Uiseong County, North Gyeongsang Province, and expanded it to Sunchang County, North Jeolla Province.\n\n앞으로 기아는 사업 지역을 점진적으로 확대하며 고령층을 위한 통합 돌봄 서비스도 함께 연계할 계획이다.\nMoving forward, Kia plans to gradually expand service areas and connect programs such as integrated elderly care services.\n\n송 사장은 기업의 사회적 책임을 다하며 지역과 함께 성장해 온 활동이 인정받아 뜻깊다고 소감을 전했다.\nPresident Song stated that it is deeply meaningful that the company's activities of fulfilling corporate social responsibility and growing alongside local communities have been recognized at the national level.\n\n그는 모빌리티를 기반으로 모두가 더 나은 내일을 누릴 수 있는 지속가능한 상생 생태계를 만들겠다고 강조했다.\nHe emphasized that Kia will strive to foster a sustainable win-win ecosystem based on mobility where everyone can enjoy a better tomorrow.",
+        "vocab": [
+            {
+                "word": "상생",
+                "meaning": "win-win cooperation, mutual coexistence",
+                "example_ko": "대기업과 중소기업의 [상생]을 위한 정책이 필요하다.",
+                "example_en": "Policies for the mutual coexistence of large corporations and small businesses are necessary."
+            },
+            {
+                "word": "표창",
+                "meaning": "commendation, citation",
+                "example_ko": "그는 모범적인 봉사 활동으로 시장에게 [표창]을 받았다.",
+                "example_en": "He received a commendation from the mayor for his exemplary volunteer work."
+            },
+            {
+                "word": "극심하다",
+                "meaning": "to be severe, to be extreme",
+                "example_ko": "가뭄 때문에 농부들이 [극심한] 어려움을 겪고 있다.",
+                "example_en": "Due to the drought, farmers are experiencing extreme hardship."
+            },
+            {
+                "word": "공헌",
+                "meaning": "contribution",
+                "example_ko": "그는 지역 사회의 발전에 큰 [공헌]을 세웠다.",
+                "example_en": "He made a great contribution to the development of the local community."
+            },
+            {
+                "word": "인프라",
+                "meaning": "infrastructure",
+                "example_ko": "도시에 교통 [인프라]가 잘 갖추어져 있어 이동이 편리하다.",
+                "example_en": "Transportation infrastructure is well established in the city, making travel convenient."
+            },
+            {
+                "word": "적재",
+                "meaning": "loading, stowing",
+                "example_ko": "트럭에 짐을 안전하게 [적재]해야 사고를 막을 수 있다.",
+                "example_en": "Cargo must be loaded safely onto the truck to prevent accidents."
+            },
+            {
+                "word": "거점",
+                "meaning": "hub, base, foothold",
+                "example_ko": "회사는 아시아 시장 진출을 위한 새로운 [거점]을 마련했다.",
+                "example_en": "The company established a new base for entering the Asian market."
+            },
+            {
+                "word": "합리적",
+                "meaning": "reasonable, rational",
+                "example_ko": "우리는 [합리적인] 가격으로 좋은 물건을 샀다.",
+                "example_en": "We bought a good product at a reasonable price."
+            },
+            {
+                "word": "점진적",
+                "meaning": "gradual, step-by-step",
+                "example_ko": "경제 상황은 [점진적으로] 나아질 것으로 보인다.",
+                "example_en": "The economic situation is expected to improve gradually."
+            },
+            {
+                "word": "조성하다",
+                "meaning": "to create, to build, to foster",
+                "example_ko": "주민들은 깨끗한 마을 환경을 [조성하기] 위해 함께 청소를 했다.",
+                "example_en": "The residents cleaned together to create a clean village environment."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 09:01",
+        "title": "노년기 남성의 가느다란 목둘레, 치매 위험 알리는 신호일 수 있어",
+        "body": "나이가 들면서 팔다리가 가늘어지는 현상과 함께 노년기 남성의 가느다란 목둘레도 건강 이상 신호일 수 있다는 연구가 나왔다. 분당서울대병원 연구팀은 치매가 없는 60세 이상 남녀 4,600여 명을 대상으로 약 6년 동안 추적 관찰을 진행했다. 관찰 기간 동안 전체 참가자 가운데 240명이 치매 진단을 받았으며, 이 중 상당수는 알츠하이머병 환자였다. 연구 결과 참가자의 목둘레가 5센티미터 클수록 치매와 알츠하이머병의 발생 위험이 각각 낮아지는 것으로 나타났다. 이러한 연관성은 여성 참가자들에게서는 뚜렷하지 않았으나 남성 노인에게서 특히 두드러지게 관찰되었다. 남성을 목둘레 크기에 따라 네 개 그룹으로 나누었을 때, 가장 목이 가는 그룹은 가장 굵은 그룹보다 치매 위험이 4배 이상 높았다. 이번 분석은 대상자들의 나이와 교육 수준, 흡연, 음주 및 만성 질환 등의 요인을 모두 고려하여 산출되었다. 연구팀은 노년기 목둘레가 줄어드는 것은 목 근육의 감소와 영양 부족, 전반적인 신체 쇠약을 반영한다고 설명했다. 즉 노인의 가는 목은 단순한 체형 변화를 넘어 영양 상태와 근육량의 급격한 저하를 나타내는 지표가 될 수 있다. 다만 연구팀은 이번 결과가 치매를 예방하기 위해 억지로 살을 찌워야 한다는 뜻은 아니라고 선을 그었다.",
+        "translation": "나이가 들면서 팔다리가 가늘어지는 현상과 함께 노년기 남성의 가느다란 목둘레도 건강 이상 신호일 수 있다는 연구가 나왔다.\nA study has revealed that, along with thinning limbs as one ages, a slender neck circumference in older men can also be a health warning sign.\n\n분당서울대병원 연구팀은 치매가 없는 60세 이상 남녀 4,600여 명을 대상으로 약 6년 동안 추적 관찰을 진행했다.\nA research team at Seoul National University Bundang Hospital conducted a follow-up observation of approximately 4,600 dementia-free men and women aged 60 and older over about six years.\n\n관찰 기간 동안 전체 참가자 가운데 240명이 치매 진단을 받았으며, 이 중 상당수는 알츠하이머병 환자였다.\nDuring the observation period, 240 participants were diagnosed with dementia, a substantial number of whom were Alzheimer's disease patients.\n\n연구 결과 참가자의 목둘레가 5센티미터 클수록 치매와 알츠하이머병의 발생 위험이 각각 낮아지는 것으로 나타났다.\nThe study showed that for every 5 cm increase in neck circumference, the risk of developing dementia and Alzheimer's disease decreased, respectively.\n\n이러한 연관성은 여성 참가자들에게서는 뚜렷하지 않았으나 남성 노인에게서 특히 두드러지게 관찰되었다.\nThis association was not pronounced among female participants, but it was observed prominently among elderly men.\n\n남성을 목둘레 크기에 따라 네 개 그룹으로 나누었을 때, 가장 목이 가는 그룹은 가장 굵은 그룹보다 치매 위험이 4배 이상 높았다.\nWhen the men were divided into four groups based on neck circumference, the group with the thinnest necks had more than a four-fold higher risk of dementia than the thickest group.\n\n이번 분석은 대상자들의 나이와 교육 수준, 흡연, 음주 및 만성 질환 등의 요인을 모두 고려하여 산출되었다.\nThis analysis was calculated after taking into account factors such as the subjects' age, education level, smoking, alcohol consumption, and chronic diseases.\n\n연구팀은 노년기 목둘레가 줄어드는 것은 목 근육의 감소와 영양 부족, 전반적인 신체 쇠약을 반영한다고 설명했다.\nThe research team explained that a shrinking neck circumference in old age reflects decreased neck muscle mass, poor nutrition, and general physical frailty.\n\n즉 노인의 가는 목은 단순한 체형 변화를 넘어 영양 상태와 근육량의 급격한 저하를 나타내는 지표가 될 수 있다.\nIn other words, a slender neck in the elderly can serve as an indicator reflecting a sharp decline in nutritional status and muscle mass beyond simple body shape changes.\n\n다만 연구팀은 이번 결과가 치매를 예방하기 위해 억지로 살을 찌워야 한다는 뜻은 아니라고 선을 그었다.\nHowever, the research team drew the line, clarifying that this finding does not mean one should intentionally gain weight to prevent dementia.",
+        "vocab": [
+            {
+                "word": "징후",
+                "meaning": "sign, symptom, indication",
+                "example_ko": "감기 [징후]가 나타나면 따뜻한 물을 마시는 것이 좋다.",
+                "example_en": "When signs of a cold appear, it is good to drink warm water."
+            },
+            {
+                "word": "추적",
+                "meaning": "tracking, follow-up, tracing",
+                "example_ko": "경찰은 범인의 도주 경로를 [추적]하고 있다.",
+                "example_en": "The police are tracking the suspect's escape route."
+            },
+            {
+                "word": "관찰하다",
+                "meaning": "to observe, to monitor",
+                "example_ko": "아이들은 식물이 자라는 과정을 주의 깊게 [관찰했다].",
+                "example_en": "The children carefully observed the process of plants growing."
+            },
+            {
+                "word": "두드러지다",
+                "meaning": "to be prominent, to be conspicuous",
+                "example_ko": "올해 우리 팀의 성적이 특히 [두드러졌다].",
+                "example_en": "Our team's performance was particularly prominent this year."
+            },
+            {
+                "word": "산출하다",
+                "meaning": "to calculate, to estimate, to produce",
+                "example_ko": "정확한 통계를 바탕으로 평균 점수를 [산출했다].",
+                "example_en": "We calculated the average score based on accurate statistics."
+            },
+            {
+                "word": "지탱하다",
+                "meaning": "to support, to sustain, to hold up",
+                "example_ko": "두 다리로 무거운 몸을 [지탱하기가] 힘들었다.",
+                "example_en": "It was difficult to support the heavy body with both legs."
+            },
+            {
+                "word": "축적",
+                "meaning": "accumulation",
+                "example_ko": "꾸준한 독서는 지식의 [축적]에 큰 도움이 된다.",
+                "example_en": "Steady reading is very helpful for the accumulation of knowledge."
+            },
+            {
+                "word": "반영하다",
+                "meaning": "to reflect, to mirror",
+                "example_ko": "이번 시험 문제는 학생들의 의견을 적극적으로 [반영했다].",
+                "example_en": "This exam actively reflected the students' feedback."
+            },
+            {
+                "word": "쇠약",
+                "meaning": "weakness, debility, frailty",
+                "example_ko": "할아버지는 오랜 병으로 기력이 많이 [쇠약해지셨다].",
+                "example_en": "My grandfather's energy weakened a lot due to his long illness."
+            },
+            {
+                "word": "지표",
+                "meaning": "indicator, index",
+                "example_ko": "물가 상승률은 국가 경제를 파악하는 중요한 [지표]이다.",
+                "example_en": "The inflation rate is an important indicator for understanding a national economy."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 09:01",
+        "title": "중동 정세 불안 속에서도 국제농구연맹 \"내년 카타르 월드컵 예정대로 개최\"",
+        "body": "중동 지역의 군사적 긴장과 정세 불안이 이어지고 있지만 국제농구연맹은 내년 월드컵을 예정대로 치르겠다고 밝혔다. 안드레아스 자글리스 국제농구연맹 사무총장은 최근 인터뷰에서 대회 준비 작업이 현재 정점에 도달했다고 설명했다. 그는 어려운 지정학적 상황 속에서도 현지 조직위원회와 긴밀히 협력해 성공적인 대회 준비를 이어가고 있다고 강조했다. 이어 대회 개최 장소를 카타르 밖으로 옮길 생각은 전혀 없다며 기존 계획을 고수하겠다는 입장을 분명히 했다. 오는 2027년 농구 월드컵은 내년 8월 말 카타르의 수도 도하에서 열리며 전 세계 32개국 대표팀이 참가한다. 하지만 최근 중동 내 전쟁 위험이 고조되자 미국 국무부는 자국민에게 카타르 여행을 재고하라고 권고했다. 실제로 현재 카타르에서 열리고 있는 다른 청소년 축구 대회에서는 미국 대표팀이 안전 문제를 이유로 참가를 기권했다. 이러한 안보 우려에도 불구하고 국제농구연맹은 현지 당국과의 긴밀한 소통을 바탕으로 대회를 안전하게 열겠다고 다짐했다. 카타르 조직위원회 역시 각국 선수단과 팬들의 안전을 최우선으로 두고 경기장 시설 점검에 박차를 가하고 있다. 국제 스포츠계는 불안한 국제 정세 속에서 대회가 차질 없이 안전하게 치러질 수 있을지 관심 있게 지켜보고 있다.",
+        "translation": "중동 지역의 군사적 긴장과 정세 불안이 이어지고 있지만 국제농구연맹은 내년 월드컵을 예정대로 치르겠다고 밝혔다.\nDespite ongoing military tensions and political instability in the Middle East, the International Basketball Federation (FIBA) announced that next year's World Cup will be held as scheduled.\n\n안드레아스 자글리스 국제농구연맹 사무총장은 최근 인터뷰에서 대회 준비 작업이 현재 정점에 도달했다고 설명했다.\nAndreas Zagklis, Secretary-General of FIBA, explained in a recent interview that preparations for the tournament have now reached their peak.\n\n그는 어려운 지정학적 상황 속에서도 현지 조직위원회와 긴밀히 협력해 성공적인 대회 준비를 이어가고 있다고 강조했다.\nHe emphasized that despite difficult geopolitical conditions, they are closely cooperating with the local organizing committee to continue successful preparations.\n\n이어 대회 개최 장소를 카타르 밖으로 옮길 생각은 전혀 없다며 기존 계획을 고수하겠다는 입장을 분명히 했다.\nHe further clarified his stance to adhere to the original plan, stating that there is no intention whatsoever to move the tournament venue outside Qatar.\n\n오는 2027년 농구 월드컵은 내년 8월 말 카타르의 수도 도하에서 열리며 전 세계 32개국 대표팀이 참가한다.\nThe upcoming 2027 Basketball World Cup will be held in late August next year in Doha, the capital of Qatar, featuring national teams from 32 countries worldwide.\n\n하지만 최근 중동 내 전쟁 위험이 고조되자 미국 국무부는 자국민에게 카타르 여행을 재고하라고 권고했다.\nHowever, as risks of war in the Middle East have escalated recently, the U.S. Department of State advised its citizens to reconsider travel to Qatar.\n\n실제로 현재 카타르에서 열리고 있는 다른 청소년 축구 대회에서는 미국 대표팀이 안전 문제를 이유로 참가를 기권했다.\nIn fact, at another youth soccer tournament currently taking place in Qatar, the U.S. national team withdrew its participation citing safety concerns.\n\n이러한 안보 우려에도 불구하고 국제농구연맹은 현지 당국과의 긴밀한 소통을 바탕으로 대회를 안전하게 열겠다고 다짐했다.\nDespite these security concerns, FIBA pledged to host the tournament safely based on close communication with local authorities.\n\n카타르 조직위원회 역시 각국 선수단과 팬들의 안전을 최우선으로 두고 경기장 시설 점검에 박차를 가하고 있다.\nThe Qatari organizing committee is also accelerating venue inspections while placing top priority on the safety of teams and fans from each nation.\n\n국제 스포츠계는 불안한 국제 정세 속에서 대회가 차질 없이 안전하게 치러질 수 있을지 관심 있게 지켜보고 있다.\nThe international sporting world is watching with keen interest to see whether the event can be safely conducted without disruption amidst the volatile international situation.",
+        "vocab": [
+            {
+                "word": "정세",
+                "meaning": "situation, conditions, state of affairs",
+                "example_ko": "최근 국제 [정세]가 급격하게 변하고 있다.",
+                "example_en": "The international situation has been changing rapidly recently."
+            },
+            {
+                "word": "긴장",
+                "meaning": "tension, strain",
+                "example_ko": "국경 지역에서 군사적 [긴장이] 계속 높아지고 있다.",
+                "example_en": "Military tension continues to rise in the border region."
+            },
+            {
+                "word": "사무총장",
+                "meaning": "secretary-general",
+                "example_ko": "그는 국제기구의 [사무총장]으로 임명되어 활동을 시작했다.",
+                "example_en": "He was appointed as secretary-general of the international organization and began his work."
+            },
+            {
+                "word": "정점",
+                "meaning": "peak, climax, apex",
+                "example_ko": "두 사람의 갈등은 어제 회의에서 [정점에] 달했다.",
+                "example_en": "The conflict between the two reached its peak at yesterday's meeting."
+            },
+            {
+                "word": "지정학적",
+                "meaning": "geopolitical",
+                "example_ko": "그 나라는 [지정학적] 위치 때문에 역사적으로 많은 침략을 받았다.",
+                "example_en": "That country suffered many invasions historically due to its geopolitical location."
+            },
+            {
+                "word": "고수하다",
+                "meaning": "to stick to, to adhere to",
+                "example_ko": "그는 자신의 원칙을 끝까지 [고수했다].",
+                "example_en": "He adhered to his principles until the end."
+            },
+            {
+                "word": "재고하다",
+                "meaning": "to reconsider, to rethink",
+                "example_ko": "결정을 내리기 전에 계획을 다시 [재고해] 보아야 한다.",
+                "example_en": "You should reconsider the plan before making a decision."
+            },
+            {
+                "word": "권고하다",
+                "meaning": "to advise, to recommend",
+                "example_ko": "의사는 환자에게 규칙적인 운동을 [권고했다].",
+                "example_en": "The doctor advised the patient to exercise regularly."
+            },
+            {
+                "word": "기권하다",
+                "meaning": "to withdraw, to forfeit, to abstain",
+                "example_ko": "선수가 부상 때문에 결국 경기를 [기권했다].",
+                "example_en": "The player eventually forfeited the match due to an injury."
+            },
+            {
+                "word": "차질",
+                "meaning": "disruption, setback, hindrance",
+                "example_ko": "폭우로 인해 열차 운행에 큰 [차질이] 생겼다.",
+                "example_en": "Due to the heavy rain, there was a major disruption to train operations."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-09",
         "published_at": "2026-12-09 14:30",
         "title": "강금실 국정원장 후보자, \"남북관계 당장 개선 어렵지만 북미 대화 가능성은 열려 있어\"",

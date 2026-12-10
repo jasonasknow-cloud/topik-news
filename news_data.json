@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-10",
+        "published_at": "2026-12-10 18:21",
+        "title": "조희대 대법원장 탄핵소추안 국회 본회의 통과…헌정사상 초유",
+        "body": "조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의를 통과했다. 헌정사상 현직 대법원장에 대한 탄핵안이 가결되어 탄핵심판 절차가 개시된 것은 이번이 처음이다. 국회 본회의 표결에서 이번 탄핵안은 재석 의원 180명 가운데 찬성 169명으로 최종 가결되었다. 이번 탄핵소추안은 범여권 정당들과 무소속 의원 등 180명이 공동으로 발의했다. 탄핵소추안에는 비상계엄 선포 당시의 침묵과 사법권 수호 책무 방기 등 총 6가지 사유가 적시되었다. 국민의힘 의원들은 국회의장실 앞을 점거하고 거세게 항의했으나 표결을 막지 못했다. 표결 과정에서 여야 간의 극심한 대치가 벌어지며 회의가 1시간 넘게 지연되기도 했다. 국민의힘 측은 이번 탄핵이 사법부 독립을 침해하는 위헌적 폭거라며 강력히 반발했다. 소추의결서가 송달되면 조 대법원장은 헌법재판소의 결정이 나올 때까지 직무가 정지된다. 사법부 수장의 직무 정지로 향후 사법부 운영과 재판 일정 전반에 큰 파장이 예상된다.",
+        "translation": "조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의를 통과했다.\nThe motion to impeach Chief Justice Cho Hee-dae passed the National Assembly's plenary session on the 10th.\n\n헌정사상 현직 대법원장에 대한 탄핵안이 가결되어 탄핵심판 절차가 개시된 것은 이번이 처음이다.\nThis is the first time in constitutional history that an impeachment motion against an incumbent Chief Justice has passed, initiating impeachment trial proceedings.\n\n국회 본회의 표결에서 이번 탄핵안은 재석 의원 180명 가운데 찬성 169명으로 최종 가결되었다.\nIn the National Assembly plenary vote, the impeachment motion was ultimately approved with 169 votes in favor out of 180 lawmakers present.\n\n이번 탄핵소추안은 범여권 정당들과 무소속 의원 등 180명이 공동으로 발의했다.\nThis impeachment motion was jointly proposed by 180 lawmakers, including members of pan-ruling parties and independents.\n\n탄핵소추안에는 비상계엄 선포 당시의 침묵과 사법권 수호 책무 방기 등 총 6가지 사유가 적시되었다.\nA total of six grounds were specified in the impeachment motion, including silence during the emergency martial law declaration and neglect of the duty to defend judicial power.\n\n국민의힘 의원들은 국회의장실 앞을 점거하고 거세게 항의했으나 표결을 막지 못했다.\nPeople Power Party lawmakers occupied the area in front of the National Assembly Speaker's office and protested fiercely, but failed to block the vote.\n\n표결 과정에서 여야 간의 극심한 대치가 벌어지며 회의가 1시간 넘게 지연되기도 했다.\nDuring the voting process, an intense confrontation between the ruling and opposition parties took place, delaying the meeting by more than an hour.\n\n국민의힘 측은 이번 탄핵이 사법부 독립을 침해하는 위헌적 폭거라며 강력히 반발했다.\nThe People Power Party strongly pushed back, calling the impeachment an unconstitutional tyrannical act that violates the independence of the judiciary.\n\n소추의결서가 송달되면 조 대법원장은 헌법재판소의 결정이 나올 때까지 직무가 정지된다.\nOnce the resolution of impeachment is delivered, Chief Justice Cho's duties will be suspended until the Constitutional Court reaches a decision.\n\n사법부 수장의 직무 정지로 향후 사법부 운영과 재판 일정 전반에 큰 파장이 예상된다.\nWith the suspension of the head of the judiciary, significant repercussions are anticipated across the overall administration of the judiciary and trial schedules.",
+        "vocab": [
+            {
+                "word": "가결",
+                "meaning": "approval, passage",
+                "example_ko": "새로운 예산안이 국회에서 [가결]되었다.",
+                "example_en": "The new budget bill was approved in the National Assembly."
+            },
+            {
+                "word": "발의하다",
+                "meaning": "to propose (a bill or motion)",
+                "example_ko": "의원들이 청년을 지원하는 법안을 [발의했다].",
+                "example_en": "Lawmakers proposed a bill supporting young adults."
+            },
+            {
+                "word": "수호",
+                "meaning": "protection, defense",
+                "example_ko": "평화 [수호]를 위해 많은 사람들이 노력하고 있다.",
+                "example_en": "Many people are making efforts for the defense of peace."
+            },
+            {
+                "word": "방기하다",
+                "meaning": "to neglect, to abandon",
+                "example_ko": "자신의 의무를 [방기하면] 사회적 비판을 받는다.",
+                "example_en": "If you neglect your duties, you will face public criticism."
+            },
+            {
+                "word": "적시되다",
+                "meaning": "to be specified, to be clearly stated",
+                "example_ko": "계약서에 모든 조건이 상세히 [적시되어] 있다.",
+                "example_en": "All terms are clearly specified in detail in the contract."
+            },
+            {
+                "word": "점거하다",
+                "meaning": "to occupy",
+                "example_ko": "시위대가 건물 앞 광장을 [점거했다].",
+                "example_en": "Protesters occupied the square in front of the building."
+            },
+            {
+                "word": "대치",
+                "meaning": "confrontation, standoff",
+                "example_ko": "노사 양측의 팽팽한 [대치]가 며칠째 이어지고 있다.",
+                "example_en": "The tense confrontation between labor and management has continued for days."
+            },
+            {
+                "word": "침해하다",
+                "meaning": "to infringe, to violate",
+                "example_ko": "타인의 사생활을 [침해해서는] 안 된다.",
+                "example_en": "You must not infringe upon the privacy of others."
+            },
+            {
+                "word": "송달되다",
+                "meaning": "to be officially delivered or served",
+                "example_ko": "법원 서류가 우편으로 당사자에게 [송달되었다].",
+                "example_en": "The court document was served to the party by mail."
+            },
+            {
+                "word": "파장",
+                "meaning": "repercussions, impact",
+                "example_ko": "그 사건은 사회 전체에 커다란 [파장을] 불러왔다.",
+                "example_en": "The incident caused enormous repercussions throughout society."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 18:21",
+        "title": "여수 석유화학 4개사 사업 재편안 승인…구조재편 본격화",
+        "body": "전남 여수 국가산업단지의 석유화학 기업들이 사업 구조 재편을 본격적으로 추진한다. 롯데케미칼, 한화솔루션, DL케미칼, 여천NCC 등 4개 기업은 각자 이사회를 열고 공동 사업재편 총괄계약을 맺기로 결의했다. 이번 계약은 산업통상부가 지난 7월 사업재편계획서를 승인한 지 5개월 만에 이루어진 성과이다. 계획안에 따르면 여천NCC는 2공장을 추가로 폐쇄하고 1공장을 롯데케미칼 여수 공장과 합쳐 통합법인을 세우기로 했다. 한화솔루션과 DL케미칼은 여천NCC에 9,017억 원 상당의 현물출자와 추가 현금출자를 단행한다. 롯데케미칼은 법원의 인가를 거친 뒤 여수 사업 부문을 물적분할하여 신설회사를 만들 예정이다. 이후 신설회사와 여천NCC의 합병을 진행하여 3개 주요 주주사가 지분을 3분의 1씩 나누어 가질 계획이다. 또한 기업들은 여천NCC의 차입금 상환을 위해 각각 2,725억 원씩 현금을 출자하기로 합의했다. 이번 합의를 통해 여수 석유화학 업계의 경쟁력 회복과 운영 효율화가 기대된다.",
+        "translation": "전남 여수 국가산업단지의 석유화학 기업들이 사업 구조 재편을 본격적으로 추진한다.\nPetrochemical companies in the Yeosu National Industrial Complex in South Jeolla Province are fully promoting business restructuring.\n\n롯데케미칼, 한화솔루션, DL케미칼, 여천NCC 등 4개 기업은 각자 이사회를 열고 공동 사업재편 총괄계약을 맺기로 결의했다.\nFour companies—Lotte Chemical, Hanwha Solutions, DL Chemical, and Yeocheon NCC—each held board meetings and resolved to sign a master agreement for joint business restructuring.\n\n이번 계약은 산업통상부가 지난 7월 사업재편계획서를 승인한 지 5개월 만에 이루어진 성과이다.\nThis agreement is an achievement accomplished five months after the Ministry of Trade, Industry and Energy approved the business restructuring plan in July.\n\n계획안에 따르면 여천NCC는 2공장을 추가로 폐쇄하고 1공장을 롯데케미칼 여수 공장과 합쳐 통합법인을 세우기로 했다.\nAccording to the plan, Yeocheon NCC will permanently close Plant 2 and combine Plant 1 with Lotte Chemical's Yeosu plant to establish an integrated corporation.\n\n한화솔루션과 DL케미칼은 여천NCC에 9,017억 원 상당의 현물출자와 추가 현금출자를 단행한다.\nHanwha Solutions and DL Chemical will carry out 901.7 billion won worth of in-kind contributions and additional cash injections into Yeocheon NCC.\n\n롯데케미칼은 법원의 인가를 거친 뒤 여수 사업 부문을 물적분할하여 신설회사를 만들 예정이다.\nLotte Chemical plans to physically spin off its Yeosu business division to create a new corporation after receiving court approval.\n\n이후 신설회사와 여천NCC의 합병을 진행하여 3개 주요 주주사가 지분을 3분의 1씩 나누어 가질 계획이다.\nAfterward, the newly established entity will merge with Yeocheon NCC, and the three major shareholders plan to divide the equity one-third each.\n\n또한 기업들은 여천NCC의 차입금 상환을 위해 각각 2,725억 원씩 현금을 출자하기로 합의했다.\nIn addition, the companies agreed to inject 272.5 billion won in cash each to pay off Yeocheon NCC's borrowings.\n\n이번 합의를 통해 여수 석유화학 업계의 경쟁력 회복과 운영 효율화가 기대된다.\nThrough this agreement, the recovery of competitiveness and operational efficiency in Yeosu's petrochemical industry are expected.",
+        "vocab": [
+            {
+                "word": "재편",
+                "meaning": "reorganization, restructuring",
+                "example_ko": "회사는 위기를 극복하기 위해 조직 [재편]을 단행했다.",
+                "example_en": "The company carried out organizational restructuring to overcome the crisis."
+            },
+            {
+                "word": "이사회",
+                "meaning": "board of directors",
+                "example_ko": "신규 투자 계획이 [이사회]에서 통과되었다.",
+                "example_en": "The new investment plan was passed by the board of directors."
+            },
+            {
+                "word": "결의하다",
+                "meaning": "to resolve, to decide formally",
+                "example_ko": "주주총회에서 공장 증설을 [결의했다].",
+                "example_en": "The shareholders' meeting resolved to expand the factory."
+            },
+            {
+                "word": "폐쇄",
+                "meaning": "shutdown, closure",
+                "example_ko": "적자가 계속되자 지점의 [폐쇄]가 결정되었다.",
+                "example_en": "As deficits continued, the closure of the branch was decided."
+            },
+            {
+                "word": "출자",
+                "meaning": "capital investment, financial contribution",
+                "example_ko": "두 회사가 공동으로 자본을 [출자]하여 합작 회사를 세웠다.",
+                "example_en": "The two companies jointly invested capital to establish a joint venture."
+            },
+            {
+                "word": "인가",
+                "meaning": "authorization, official approval",
+                "example_ko": "정부의 사업 [인가]를 받기 위해 서류를 제출했다.",
+                "example_en": "They submitted documents to receive government authorization for the project."
+            },
+            {
+                "word": "분할",
+                "meaning": "division, split",
+                "example_ko": "기업은 사업의 효율성을 높이고자 법인 [분할]을 추진했다.",
+                "example_en": "The corporation promoted a corporate split to increase business efficiency."
+            },
+            {
+                "word": "합병",
+                "meaning": "merger",
+                "example_ko": "두 은행의 [합병]으로 거대 금융 회사가 탄생했다.",
+                "example_en": "A giant financial firm was born through the merger of the two banks."
+            },
+            {
+                "word": "상환",
+                "meaning": "repayment, redemption",
+                "example_ko": "매달 대출금 [상환]을 위해 열심히 일하고 있다.",
+                "example_en": "I am working hard every month for the repayment of my loan."
+            },
+            {
+                "word": "효율화",
+                "meaning": "streamlining, enhancing efficiency",
+                "example_ko": "공정 개선은 업무의 [효율화]에 큰 도움을 준다.",
+                "example_en": "Process improvement helps greatly in enhancing work efficiency."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 18:21",
+        "title": "'수능 첨단기술 부정행위 시 10년 응시 제한' 법안 국회 통과",
+        "body": "대학수학능력시험 등 대입 시험에서 첨단기술을 이용해 부정행위를 저지르면 10년간 시험을 볼 수 없게 된다. 국회는 본회의를 열고 이러한 내용을 담은 고등교육법 개정안을 만장일치로 가결했다. 이번 개정안은 최근 인공지능이나 통신기기를 활용한 부정행위가 늘어나면서 시험의 공정성을 확보하기 위해 추진되었다. 법안에 따르면 AI나 전자기기를 이용한 행위, 대리 응시, 문제 유출 등 중대한 부정행위자는 해당 시험이 무효 처리된다. 더불어 부정행위자는 다음 해부터 10년 동안 대입 시험 응시 자격을 박탈당한다. 통신 기능이 있는 반입 금지 물품을 단순 소지했을 때도 당해 시험이 무효가 되고 1년간 응시가 제한된다. 아울러 시험장 물품 검사와 감독관 지원, 부정행위 신고자에 대한 포상금 지급의 법적 근거도 신설되었다. 새로운 제재 규정은 올해 11월 19일에 치러질 2027학년도 수능 시행일 이후 적발되는 사례부터 엄격히 적용된다.",
+        "translation": "대학수학능력시험 등 대입 시험에서 첨단기술을 이용해 부정행위를 저지르면 10년간 시험을 볼 수 없게 된다.\nIf someone commits cheating using advanced technology on college entrance exams like the CSAT, they will be barred from taking the exam for 10 years.\n\n국회는 본회의를 열고 이러한 내용을 담은 고등교육법 개정안을 만장일치로 가결했다.\nThe National Assembly held a plenary session and unanimously passed an amendment to the Higher Education Act containing these provisions.\n\n이번 개정안은 최근 인공지능이나 통신기기를 활용한 부정행위가 늘어나면서 시험의 공정성을 확보하기 위해 추진되었다.\nThis amendment was pursued to secure the fairness of examinations as cheating using artificial intelligence or communication devices has recently increased.\n\n법안에 따르면 AI나 전자기기를 이용한 행위, 대리 응시, 문제 유출 등 중대한 부정행위자는 해당 시험이 무효 처리된다.\nAccording to the bill, serious cheaters—such as those using AI or electronic devices, taking exams by proxy, or leaking questions—will have their relevant exam invalidated.\n\n더불어 부정행위자는 다음 해부터 10년 동안 대입 시험 응시 자격을 박탈당한다.\nIn addition, cheaters will be stripped of their eligibility to take college entrance exams for 10 years starting the following year.\n\n통신 기능이 있는 반입 금지 물품을 단순 소지했을 때도 당해 시험이 무효가 되고 1년간 응시가 제한된다.\nEven simply possessing prohibited items with communication functions will invalidate the exam in question and restrict exam-taking for one year.\n\n아울러 시험장 물품 검사와 감독관 지원, 부정행위 신고자에 대한 포상금 지급의 법적 근거도 신설되었다.\nFurthermore, legal grounds were newly established for checking belongings at testing sites, supporting proctors, and paying monetary rewards to cheating informants.\n\n새로운 제재 규정은 올해 11월 19일에 치러질 2027학년도 수능 시행일 이후 적발되는 사례부터 엄격히 적용된다.\nThe new sanction regulations will be strictly applied starting from cases uncovered after the test date of the 2027 academic year CSAT, scheduled for November 19 this year.",
+        "vocab": [
+            {
+                "word": "부정행위",
+                "meaning": "cheating, illicit act",
+                "example_ko": "시험 중 [부정행위]를 저지르면 즉시 퇴실 처분을 받는다.",
+                "example_en": "If you commit cheating during an exam, you will be expelled immediately."
+            },
+            {
+                "word": "개정안",
+                "meaning": "revised bill, amendment",
+                "example_ko": "환경 보호를 위한 법률 [개정안]이 국회에 제출되었다.",
+                "example_en": "A revised bill for environmental protection was submitted to the National Assembly."
+            },
+            {
+                "word": "공정성",
+                "meaning": "fairness, impartiality",
+                "example_ko": "채용 과정에서는 무엇보다 평가의 [공정성]이 중요하다.",
+                "example_en": "Above all, fairness of evaluation is important in the hiring process."
+            },
+            {
+                "word": "무효",
+                "meaning": "invalid, void",
+                "example_ko": "규정을 지키지 않은 투표용지는 [무효]로 처리된다.",
+                "example_en": "Ballots that do not follow the regulations are treated as invalid."
+            },
+            {
+                "word": "박탈당하다",
+                "meaning": "to be stripped of, to be deprived of",
+                "example_ko": "선수는 금지 약물 복용으로 메달을 [박탈당했다].",
+                "example_en": "The athlete was stripped of the medal due to using banned substances."
+            },
+            {
+                "word": "반입",
+                "meaning": "bringing in, carrying in",
+                "example_ko": "공연장 안으로 위험 물품의 [반입]을 엄격히 금지한다.",
+                "example_en": "Carrying dangerous items into the concert hall is strictly prohibited."
+            },
+            {
+                "word": "소지하다",
+                "meaning": "to possess, to carry",
+                "example_ko": "해외여행 중에는 항상 신분증을 [소지해야] 한다.",
+                "example_en": "You must always carry identification while traveling abroad."
+            },
+            {
+                "word": "포상금",
+                "meaning": "reward money, bounty",
+                "example_ko": "불법 쓰레기 투기를 신고한 시민이 [포상금을] 받았다.",
+                "example_en": "A citizen who reported illegal trash dumping received reward money."
+            },
+            {
+                "word": "제재",
+                "meaning": "sanction, restriction",
+                "example_ko": "규정을 어긴 기업에 대해 경제적 [제재]가 내려졌다.",
+                "example_en": "Economic sanctions were imposed on the company that violated regulations."
+            },
+            {
+                "word": "적발되다",
+                "meaning": "to be caught, to be detected",
+                "example_ko": "음주 운전을 하던 운전자가 경찰 단속에 [적발되었다].",
+                "example_en": "A driver who drove under the influence was caught in a police crackdown."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-10",
+        "published_at": "2026-12-10 18:21",
+        "title": "북한, 동해상으로 탄도미사일 발사…안보실 긴급 점검회의",
+        "body": "북한이 평양 일대에서 동해상으로 수 발의 탄도미사일을 발사해 긴장이 고조되고 있다. 이번 발사에 대응하여 청와대 국가안보실은 즉시 긴급안보상황점검회의를 소집했다. 회의에서 정부는 북한의 연이은 미사일 도발 동향을 점검하고 우리 군의 안보 태세를 확인했다. 또한 이번 미사일 발사가 한반도 안보 환경에 미칠 부정적인 영향을 집중적으로 분석하고 평가했다. 정부 당국은 한미 연합 감시 및 대응 능력을 바탕으로 빈틈없는 대비 태세를 유지할 것을 주문했다. 아울러 정부는 북한의 이번 탄도미사일 발사가 유엔 안전보장이사회 결의를 명백히 위반한 불법 행위라고 지적했다. 또한 한반도와 동북아시아 지역의 안정을 심각하게 저해하는 행위임을 강조하며 도발 중단을 강력히 촉구했다. 국제사회 역시 북한의 반복되는 군사 행동에 대해 깊은 우려를 표명하고 있다.",
+        "translation": "북한이 평양 일대에서 동해상으로 수 발의 탄도미사일을 발사해 긴장이 고조되고 있다.\nTensions are escalating as North Korea fired several ballistic missiles toward the East Sea from the Pyongyang area.\n\n이번 발사에 대응하여 청와대 국가안보실은 즉시 긴급안보상황점검회의를 소집했다.\nIn response to this launch, the National Security Office of Cheong Wa Dae immediately convened an emergency security situation review meeting.\n\n회의에서 정부는 북한의 연이은 미사일 도발 동향을 점검하고 우리 군의 안보 태세를 확인했다.\nAt the meeting, the government examined North Korea's recent trend of successive missile provocations and verified our military's security readiness.\n\n또한 이번 미사일 발사가 한반도 안보 환경에 미칠 부정적인 영향을 집중적으로 분석하고 평가했다.\nIn addition, they intensively analyzed and assessed the negative impact that this missile launch will have on the Korean Peninsula's security environment.\n\n정부 당국은 한미 연합 감시 및 대응 능력을 바탕으로 빈틈없는 대비 태세를 유지할 것을 주문했다.\nGovernment authorities called for maintaining an airtight posture of readiness based on South Korea-U.S. combined surveillance and response capabilities.\n\n아울러 정부는 북한의 이번 탄도미사일 발사가 유엔 안전보장이사회 결의를 명백히 위반한 불법 행위라고 지적했다.\nFurthermore, the government pointed out that North Korea's latest ballistic missile launch is an illegal act that clearly violates UN Security Council resolutions.\n\n또한 한반도와 동북아시아 지역의 안정을 심각하게 저해하는 행위임을 강조하며 도발 중단을 강력히 촉구했다.\nThey also emphasized that it is an act that severely undermines stability on the Korean Peninsula and Northeast Asia, strongly urging an immediate halt to provocations.\n\n국제사회 역시 북한의 반복되는 군사 행동에 대해 깊은 우려를 표명하고 있다.\nThe international community is also expressing deep concern over North Korea's repeated military actions.",
+        "vocab": [
+            {
+                "word": "고조되다",
+                "meaning": "to heighten, to escalate",
+                "example_ko": "국경 지역에서 군사적 긴장감이 크게 [고조되었다].",
+                "example_en": "Military tension escalated significantly in the border area."
+            },
+            {
+                "word": "소집하다",
+                "meaning": "to convene, to call a meeting",
+                "example_ko": "위원장은 위기 상황을 해결하고자 긴급회의를 [소집했다].",
+                "example_en": "The chairperson convened an emergency meeting to resolve the crisis situation."
+            },
+            {
+                "word": "도발",
+                "meaning": "provocation",
+                "example_ko": "군은 적의 어떠한 [도발]에도 즉각 대응할 준비가 되어 있다.",
+                "example_en": "The military is prepared to respond immediately to any provocation from the enemy."
+            },
+            {
+                "word": "태세",
+                "meaning": "readiness, posture",
+                "example_ko": "소방관들은 언제든 출동할 수 있는 [태세를] 갖추고 있다.",
+                "example_en": "Firefighters maintain a posture of readiness to be dispatched at any time."
+            },
+            {
+                "word": "연합",
+                "meaning": "alliance, coalition, combined",
+                "example_ko": "두 나라는 군사적 협력을 위해 [연합] 훈련을 실시했다.",
+                "example_en": "The two countries conducted combined exercises for military cooperation."
+            },
+            {
+                "word": "대비",
+                "meaning": "preparedness, provision",
+                "example_ko": "태풍에 [대비]하여 창문을 단단히 고정해야 한다.",
+                "example_en": "You should fasten the windows firmly in preparation for the typhoon."
+            },
+            {
+                "word": "결의",
+                "meaning": "resolution, formal decision",
+                "example_ko": "국제기구는 기후 위기 극복을 위한 공동 [결의를] 채택했다.",
+                "example_en": "The international organization adopted a joint resolution to overcome the climate crisis."
+            },
+            {
+                "word": "저해하다",
+                "meaning": "to impede, to undermine, to hinder",
+                "example_ko": "지나친 스트레스는 건강한 성장을 [저해한다].",
+                "example_en": "Excessive stress impedes healthy growth."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, to call for",
+                "example_ko": "시민단체는 근로 조건 개선을 회사에 강력히 [촉구했다].",
+                "example_en": "The civic group strongly urged the company to improve working conditions."
+            },
+            {
+                "word": "표명하다",
+                "meaning": "to express, to state officially",
+                "example_ko": "장관은 피해자 가족들에게 깊은 유감을 [표명했다].",
+                "example_en": "The minister expressed deep regret to the victims' families."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-10",
         "published_at": "2026-12-10 09:01",
         "title": "한미 국방 당국, 제7차 핵협의그룹 회의서 '북한 비핵화' 공동 목표 재확인",
         "body": "한미 국방 당국은 미국 워싱턴에서 제7차 핵협의그룹 회의를 열고 북한의 비핵화 목표를 다시 한번 확인했다. 이번 회의에는 한국 국방부 국방정책실장과 미국 국방부 핵억제 및 대량살상무기 대응정책 부차관보가 공동으로 참석했다. 양측은 회의를 마친 뒤 공동성명을 발표하며 북한의 비핵화가 변함없는 공동의 목표임을 분명히 밝혔다. 최근 북중 정상회담에서 비핵화에 대한 언급이 없어 우려가 제기된 상황에서 이번 성명이 나와 주목을 받았다. 한미는 북한의 핵과 미사일 능력이 점차 고도화되는 안보 환경 속에서 확장억제 공약을 더욱 강화하기로 했다. 특히 미국은 모든 범주의 군사 능력을 활용해 한국에 강력한 확장억제를 제공하겠다는 약속을 강조했다. 아울러 양국은 미국의 확장억제 체제 안에서 한국의 재래식 전력이 북핵 억제에 기여할 구체적 방안을 논의했다. 또한 양측은 모의연습을 진행해 핵 위기 상황에서 동맹 간의 협의 절차와 의사결정 과정을 점검했다. 한미 핵협의그룹은 지난 2023년 한미 정상의 워싱턴 선언을 계기로 출범한 양자 간 협의체이다. 양국은 다음 제8차 핵협의그룹 회의를 서울에서 개최하기로 합의하고 주요 과업을 계속 추진하기로 했다.",

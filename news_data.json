@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-13",
+        "published_at": "2026-12-13 18:02",
+        "title": "권영세 의원, 홍익표 후보자 재산 신고 누락 주장…인사청문준비단은 해명 나서",
+        "body": "홍익표 통일부 장관 후보자가 국회의원 시절 재산 일부를 축소하여 신고했다는 의혹이 제기되었다. 국회 외교통일위원회 소속 국민의힘 권영세 의원은 홍 후보자가 과거 국회의원 재산 신고 당시 문제를 보였다고 밝혔다. 권 의원에 따르면 홍 후보자는 2022년과 2023년에 모친 명의로 된 서울 마장동 아파트 전세보증금 5억 3천만 원을 등록했다. 그러나 전세 계약이 끝난 후 이 보증금은 홍 후보자의 개인 계좌로 들어갔다. 홍 후보자는 이 돈으로 부모가 거주하는 다른 아파트의 전세 계약을 맺었다. 홍 후보자 측은 보증금 중 3억 6천만 원은 과거 어머니에게 빌려준 돈을 돌려받은 것이며 증여세를 납부했다고 국회에 설명했다. 이에 대해 권 의원은 서면 답변과 재산 신고 내용이 서로 달라 위법 행위에 책임을 져야 한다고 촉구했다. 반면 통일부 인사청문준비단은 임대인의 동의를 얻지 못해 불가피하게 모친 명의로 계약했을 뿐이라고 해명했다. 또한 청문준비단은 재산을 고의로 축소하려던 것이 아니며 부모를 포함한 전체 재산 총액에도 변동이 없다고 덧붙였다.",
+        "translation": "홍익표 통일부 장관 후보자가 국회의원 시절 재산 일부를 축소하여 신고했다는 의혹이 제기되었다.\nAllegations have been raised that Unification Minister nominee Hong Ik-pyo underreported part of his assets during his time as a lawmaker.\n\n국회 외교통일위원회 소속 국민의힘 권영세 의원은 홍 후보자가 과거 국회의원 재산 신고 당시 문제를 보였다고 밝혔다.\nPeople Power Party lawmaker Kwon Young-se, a member of the National Assembly's Foreign Affairs and Unification Committee, stated that nominee Hong showed irregularities during his past asset reporting as a lawmaker.\n\n권 의원에 따르면 홍 후보자는 2022년과 2023년에 모친 명의로 된 서울 마장동 아파트 전세보증금 5억 3천만 원을 등록했다.\nAccording to lawmaker Kwon, nominee Hong registered a 530 million won key money deposit for an apartment in Majang-dong, Seoul, under his mother's name in 2022 and 2023.\n\n그러나 전세 계약이 끝난 후 이 보증금은 홍 후보자의 개인 계좌로 들어갔다.\nHowever, after the lease contract expired, this deposit went into nominee Hong's personal bank account.\n\n홍 후보자는 이 돈으로 부모가 거주하는 다른 아파트의 전세 계약을 맺었다.\nNominee Hong used this money to sign a lease contract for another apartment where his parents currently reside.\n\n홍 후보자 측은 보증금 중 3억 6천만 원은 과거 어머니에게 빌려준 돈을 돌려받은 것이며 증여세를 납부했다고 국회에 설명했다.\nNominee Hong's side explained to the National Assembly that 360 million won of the deposit was the repayment of money he had lent to his mother in the past, and that gift tax was paid.\n\n이에 대해 권 의원은 서면 답변과 재산 신고 내용이 서로 달라 위법 행위에 책임을 져야 한다고 촉구했다.\nIn response, lawmaker Kwon urged him to take responsibility for unlawful acts, noting that the written response and the asset declarations contradict each other.\n\n반면 통일부 인사청문준비단은 임대인의 동의를 얻지 못해 불가피하게 모친 명의로 계약했을 뿐이라고 해명했다.\nOn the other hand, the Unification Ministry's confirmation hearing preparation team clarified that the contract was inevitably signed under his mother's name because the lessor's consent could not be obtained.\n\n또한 청문준비단은 재산을 고의로 축소하려던 것이 아니며 부모를 포함한 전체 재산 총액에도 변동이 없다고 덧붙였다.\nThe preparation team also added that there was no intention to deliberately reduce assets, and that there was no change in the total assets including those of his parents.",
+        "vocab": [
+            {
+                "word": "후보자",
+                "meaning": "candidate, nominee",
+                "example_ko": "많은 시민들이 새로운 시장 [후보자]의 정책에 관심을 보이고 있다.",
+                "example_en": "Many citizens are showing interest in the new mayoral candidate's policies."
+            },
+            {
+                "word": "축소하다",
+                "meaning": "to reduce, downscale",
+                "example_ko": "회사는 지출을 줄이기 위해 프로젝트 규모를 [축소했다].",
+                "example_en": "The company reduced the scale of the project to cut expenditures."
+            },
+            {
+                "word": "명의",
+                "meaning": "name, title (under whose name)",
+                "example_ko": "이 자동차는 아버지의 [명의]로 등록되어 있습니다.",
+                "example_en": "This car is registered under my father's name."
+            },
+            {
+                "word": "보증금",
+                "meaning": "deposit, security money",
+                "example_ko": "방을 계약할 때 집주인에게 [보증금]을 먼저 지불해야 합니다.",
+                "example_en": "You must pay a deposit to the landlord first when renting a room."
+            },
+            {
+                "word": "계좌",
+                "meaning": "bank account",
+                "example_ko": "월급이 매달 제 은행 [계좌]로 입금됩니다.",
+                "example_en": "My salary is deposited into my bank account every month."
+            },
+            {
+                "word": "납부하다",
+                "meaning": "to pay (taxes, bills)",
+                "example_ko": "주민들은 기한 내에 세금을 성실히 [납부해야] 합니다.",
+                "example_en": "Residents must faithfully pay their taxes within the deadline."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, demand",
+                "example_ko": "시민 단체는 정부에 즉각적인 해결책을 마련할 것을 [촉구했다].",
+                "example_en": "The civic group urged the government to come up with an immediate solution."
+            },
+            {
+                "word": "불가피하다",
+                "meaning": "to be inevitable, unavoidable",
+                "example_ko": "폭설 때문에 비행기 출발 시간이 늦어지는 것은 [불가피했다].",
+                "example_en": "A delay in flight departure was inevitable due to the heavy snow."
+            },
+            {
+                "word": "해명하다",
+                "meaning": "to clarify, explain, vindicate",
+                "example_ko": "그는 오해를 풀기 위해 언론 앞에서 사실을 [해명했다].",
+                "example_en": "He clarified the facts in front of the press to clear up the misunderstanding."
+            },
+            {
+                "word": "변동",
+                "meaning": "change, fluctuation",
+                "example_ko": "국제 유가의 [변동]에 따라 국내 기름값도 자주 바뀐다.",
+                "example_en": "Domestic oil prices frequently change according to fluctuations in international oil prices."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-13",
+        "published_at": "2026-12-13 18:02",
+        "title": "택배비 납부 유도하는 문자 사기 급증…금융감독원 '주의' 경보 발령",
+        "body": "택배비 납부를 유도하여 돈을 빼앗아 가는 문자 사기가 잇따르자 금융 당국이 주의를 당부했다. 금융감독원은 최근 택배 재배송비나 범칙금 납부를 가장한 스미싱 피해가 늘고 있다고 발표했다. 실제로 택배 재배송비 4천 원을 결제하려다 270만 원이 결제되는 등 심각한 피해 사례가 발생했다. 사기범들은 문자메시지에 가짜 인터넷 주소를 첨부하여 피해자가 카드 정보를 입력하도록 유도한다. 피해자가 개인 정보를 입력하면 해외에서 거액의 결제가 몰래 진행되는 방식이다. 이에 따라 금융감독원은 소비자 경보 '주의' 단계를 발령하며 피해 예방을 강조했다. 금감원은 해외 발송이나 출처가 불분명한 번호로 온 문자의 링크를 절대로 누르지 말라고 권고했다. 또한 모르는 사이트에 접속하더라도 신용카드 번호나 개인 정보를 직접 입력해서는 안 된다고 당부했다. 의심스러운 문자를 받으면 즉시 삭제하고 공식 고객센터를 통해 확인하는 태도가 필요하다.",
+        "translation": "택배비 납부를 유도하여 돈을 빼앗아 가는 문자 사기가 잇따르자 금융 당국이 주의를 당부했다.\nAs text message scams that induce the payment of delivery fees to steal money continue to occur, financial authorities urged caution.\n\n금융감독원은 최근 택배 재배송비나 범칙금 납부를 가장한 스미싱 피해가 늘고 있다고 발표했다.\nThe Financial Supervisory Service announced that damage from smishing disguised as delivery redelivery fees or traffic fines is increasing recently.\n\n실제로 택배 재배송비 4천 원을 결제하려다 270만 원이 결제되는 등 심각한 피해 사례가 발생했다.\nIn fact, serious damage cases have occurred, such as 2.7 million won being charged while attempting to pay a 4,000-won package redelivery fee.\n\n사기범들은 문자메시지에 가짜 인터넷 주소를 첨부하여 피해자가 카드 정보를 입력하도록 유도한다.\nFraudsters attach fake web links to text messages to lure victims into entering their card details.\n\n피해자가 개인 정보를 입력하면 해외에서 거액의 결제가 몰래 진행되는 방식이다.\nOnce the victim inputs personal information, a large payment is processed secretly overseas.\n\n이에 따라 금융감독원은 소비자 경보 '주의' 단계를 발령하며 피해 예방을 강조했다.\nAccordingly, the Financial Supervisory Service issued a 'Caution' consumer warning and emphasized damage prevention.\n\n금감원은 해외 발송이나 출처가 불분명한 번호로 온 문자의 링크를 절대로 누르지 말라고 권고했다.\nThe Financial Supervisory Service advised people never to click links in text messages sent from abroad or from numbers with unclear sources.\n\n또한 모르는 사이트에 접속하더라도 신용카드 번호나 개인 정보를 직접 입력해서는 안 된다고 당부했다.\nIt also urged that users should not directly enter credit card numbers or personal details even if they access an unknown site.\n\n의심스러운 문자를 받으면 즉시 삭제하고 공식 고객센터를 통해 확인하는 태도가 필요하다.\nWhen receiving a suspicious text message, an attitude of deleting it immediately and verifying it through an official customer center is necessary.",
+        "vocab": [
+            {
+                "word": "유도하다",
+                "meaning": "to induce, guide, lure",
+                "example_ko": "안내원은 손님들이 안전한 통로로 이동하도록 [유도했다].",
+                "example_en": "The guide guided the guests to move to a safe passage."
+            },
+            {
+                "word": "범칙금",
+                "meaning": "fine, penalty",
+                "example_ko": "신호를 위반한 운전자는 경찰에게 [범칙금]을 부과받았다.",
+                "example_en": "The driver who violated the traffic signal was fined by the police."
+            },
+            {
+                "word": "가장하다",
+                "meaning": "to disguise, pose as",
+                "example_ko": "사기꾼은 은행원을 [가장하여] 노인의 돈을 가로채려 했다.",
+                "example_en": "The fraudster disguised himself as a bank employee to try to steal the elderly person's money."
+            },
+            {
+                "word": "피해",
+                "meaning": "damage, harm",
+                "example_ko": "태풍으로 인해 농작물이 큰 [피해]를 입었다.",
+                "example_en": "Crops suffered great damage due to the typhoon."
+            },
+            {
+                "word": "첨부하다",
+                "meaning": "to attach",
+                "example_ko": "신청서를 보낼 때 신분증 사본을 반드시 [첨부해야] 합니다.",
+                "example_en": "You must attach a copy of your identification when submitting the application form."
+            },
+            {
+                "word": "발령하다",
+                "meaning": "to issue (an alert, order)",
+                "example_ko": "기상청은 밤사이에 전국에 한파 특보를 [발령했다].",
+                "example_en": "The Korea Meteorological Administration issued a cold wave advisory nationwide overnight."
+            },
+            {
+                "word": "예방",
+                "meaning": "prevention",
+                "example_ko": "손을 깨끗이 씻는 것은 감기 [예방]에 매우 효과적이다.",
+                "example_en": "Washing hands cleanly is very effective in cold prevention."
+            },
+            {
+                "word": "불분명하다",
+                "meaning": "to be unclear, ambiguous",
+                "example_ko": "사고가 일어난 정확한 원인은 아직 [불분명하다].",
+                "example_en": "The exact cause of the accident is still unclear."
+            },
+            {
+                "word": "접속하다",
+                "meaning": "to connect, access (a network or website)",
+                "example_ko": "수업을 듣기 위해 학교 온라인 포털에 [접속했다].",
+                "example_en": "I logged into the school's online portal to attend the class."
+            },
+            {
+                "word": "의심스럽다",
+                "meaning": "to be suspicious, doubtful",
+                "example_ko": "길가에 놓인 낯선 가방의 주인이 [의심스러워] 경찰에 알렸다.",
+                "example_en": "I informed the police because the owner of the strange bag left on the street seemed suspicious."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-13",
+        "published_at": "2026-12-13 18:02",
+        "title": "'가짜 번역가' 내세운 출판사 대표 재차 사과…도서 재출간 진행",
+        "body": "인공지능으로 번역한 책에 가짜 번역가를 내세워 물의를 빚은 출판사가 다시 사과했다. 출판사 글항아리의 이은혜 대표는 소셜미디어를 통해 책 '분열하는 미국'을 다시 펴내겠다고 밝혔다. 이 대표는 원저자의 동의를 얻어 전문 번역가가 새롭게 재번역을 진행하고 있다고 전했다. 앞서 해당 출판사는 인공지능 프로그램을 이용해 도서를 번역했음에도 가상의 인물을 번역가로 소개해 큰 비판을 받았다. 이 대표는 담당 편집자가 외부 번역과 감수를 제안했으나 자신이 이를 거절했다고 인정했다. 그러면서 독자들에게 가짜 번역가를 내세운 행위는 명백한 기만이었다며 거듭 고개를 숙였다. 다만 일부에서 제기된 경영난 때문에 비용을 줄이려고 인공지능 번역을 쓴 것은 아니라고 선을 그었다. 이번 사건은 출판계의 직업윤리와 인공지능 번역물의 투명성 문제를 둘러싼 많은 논의를 불러일으켰다.",
+        "translation": "인공지능으로 번역한 책에 가짜 번역가를 내세워 물의를 빚은 출판사가 다시 사과했다.\nA publishing company that caused controversy by introducing a fake translator for a book translated by AI apologized once again.\n\n출판사 글항아리의 이은혜 대표는 소셜미디어를 통해 책 '분열하는 미국'을 다시 펴내겠다고 밝혔다.\nLee Eun-hye, head of the publisher Geulhangari, announced through social media that she would republish the book 'Splintered America'.\n\n이 대표는 원저자의 동의를 얻어 전문 번역가가 새롭게 재번역을 진행하고 있다고 전했다.\nCEO Lee shared that, with the consent of the original author, a professional translator is conducting a fresh retranslation.\n\n앞서 해당 출판사는 인공지능 프로그램을 이용해 도서를 번역했음에도 가상의 인물을 번역가로 소개해 큰 비판을 받았다.\nPreviously, the publisher received heavy criticism for introducing a fictitious persona as the translator, even though the book was translated using AI programs.\n\n이 대표는 담당 편집자가 외부 번역과 감수를 제안했으나 자신이 이를 거절했다고 인정했다.\nCEO Lee admitted that she had rejected an editor's suggestion to seek outside translation and proofreading.\n\n그러면서 독자들에게 가짜 번역가를 내세운 행위는 명백한 기만이었다며 거듭 고개를 숙였다.\nShe then bowed her head repeatedly, stating that presenting a fake translator to readers was an obvious deception.\n\n다만 일부에서 제기된 경영난 때문에 비용을 줄이려고 인공지능 번역을 쓴 것은 아니라고 선을 그었다.\nHowever, she drew the line against claims that AI translation was used to reduce costs due to financial difficulties.\n\n이번 사건은 출판계의 직업윤리와 인공지능 번역물의 투명성 문제를 둘러싼 많은 논의를 불러일으켰다.\nThis incident sparked widespread discussions regarding professional ethics in publishing and transparency in AI translations.",
+        "vocab": [
+            {
+                "word": "물의",
+                "meaning": "public criticism, scandal, controversy",
+                "example_ko": "그 정치인은 부적절한 발언으로 사회적 [물의]를 일으켰다.",
+                "example_en": "The politician caused public controversy with his inappropriate remarks."
+            },
+            {
+                "word": "펴내다",
+                "meaning": "to publish, bring out",
+                "example_ko": "작가는 지난 3년간 쓴 시들을 모아 새 책을 [펴냈다].",
+                "example_en": "The author gathered poems written over the past three years and published a new book."
+            },
+            {
+                "word": "동의",
+                "meaning": "consent, agreement",
+                "example_ko": "부모님의 [동의]를 받아야 해외여행을 떠날 수 있다.",
+                "example_en": "You must obtain your parents' consent to travel abroad."
+            },
+            {
+                "word": "가상",
+                "meaning": "virtual, imaginary, fictitious",
+                "example_ko": "학생들은 [가상] 현실 기술을 활용해 과학 실험을 체험했다.",
+                "example_en": "The students experienced science experiments using virtual reality technology."
+            },
+            {
+                "word": "편집자",
+                "meaning": "editor",
+                "example_ko": "[편집자]는 원고의 오탈자를 꼼꼼하게 수정했다.",
+                "example_en": "The editor meticulously corrected typos in the manuscript."
+            },
+            {
+                "word": "감수",
+                "meaning": "supervision, editorial check",
+                "example_ko": "이 번역서는 해당 분야 전문가의 철저한 [감수]를 거쳤다.",
+                "example_en": "This translated book underwent thorough supervision by an expert in the field."
+            },
+            {
+                "word": "기만",
+                "meaning": "deception, cheating",
+                "example_ko": "소비자를 속이는 과장 광고는 명백한 [기만] 행위이다.",
+                "example_en": "Exaggerated advertising that tricks consumers is an explicit act of deception."
+            },
+            {
+                "word": "경영난",
+                "meaning": "financial difficulties, business hardship",
+                "example_ko": "많은 영세 상인들이 경기 침체로 극심한 [경영난]을 겪고 있다.",
+                "example_en": "Many small merchants are experiencing severe financial difficulties due to the economic slump."
+            },
+            {
+                "word": "투명성",
+                "meaning": "transparency",
+                "example_ko": "정부는 공공사업의 [투명성]을 높이기 위해 관련 자료를 공개했다.",
+                "example_en": "The government released relevant materials to increase the transparency of public projects."
+            },
+            {
+                "word": "불러일으키다",
+                "meaning": "to cause, arouse, stir up",
+                "example_ko": "새로운 제도는 시민들 사이에서 큰 관심을 [불러일으켰다].",
+                "example_en": "The new system aroused great interest among the citizens."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-13",
+        "published_at": "2026-12-13 18:02",
+        "title": "이재명 대통령, 미국 G20 정상회의 참석차 출국…트럼프 회동 여부 주목",
+        "body": "이재명 대통령이 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의에 참석하기 위해 순방길에 올랐다. 이 대통령은 정상회의 공식 일정에 참석하여 세계 정상들과 다양한 의제를 논의할 예정이다. 이 대통령은 회의 세션에서 성장과 규제 완화, 에너지 풍요 등을 주제로 국제사회 협력 방안을 제시할 계획이다. 이번 순방에서 가장 큰 관심사는 도널드 트럼프 미국 대통령과의 양자 정상회담 성사 여부이다. 한미 정상이 공식 회동할 경우 핵추진잠수함 건조 지원과 전시작전통제권 환수 등 안보 현안이 다뤄질 가능성이 높다. 또한 대미 투자와 관세 문제를 포함한 양국 간 통상 현안도 주요 의제로 꼽힌다. 양국은 최근 물밑 협상을 이어왔으나 세부 문구를 두고 치열한 신경전을 벌여왔다. 이 대통령은 미국 일정을 마친 뒤 페루를 방문해 방위산업 협력과 핵심 광물 공급망 문제를 협의할 예정이다.",
+        "translation": "이재명 대통령이 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의에 참석하기 위해 순방길에 올랐다.\nPresident Lee Jae-myung departed on an overseas trip to attend the Group of 20 (G20) Summit held in Miami, United States.\n\n이 대통령은 정상회의 공식 일정에 참석하여 세계 정상들과 다양한 의제를 논의할 예정이다.\nPresident Lee is scheduled to participate in the summit's official schedule and discuss various agendas with world leaders.\n\n이 대통령은 회의 세션에서 성장과 규제 완화, 에너지 풍요 등을 주제로 국제사회 협력 방안을 제시할 계획이다.\nPresident Lee plans to present cooperation plans for the international community under themes such as growth, deregulation, and energy abundance during the meeting sessions.\n\n이번 순방에서 가장 큰 관심사는 도널드 트럼프 미국 대통령과의 양자 정상회담 성사 여부이다.\nThe greatest point of interest on this trip is whether a bilateral summit with U.S. President Donald Trump will take place.\n\n한미 정상이 공식 회동할 경우 핵추진잠수함 건조 지원과 전시작전통제권 환수 등 안보 현안이 다뤄질 가능성이 높다.\nIf the South Korean and U.S. leaders hold an official meeting, security issues such as support for building nuclear-powered submarines and the return of wartime operational control are highly likely to be addressed.\n\n또한 대미 투자와 관세 문제를 포함한 양국 간 통상 현안도 주요 의제로 꼽힌다.\nIn addition, bilateral trade issues including investment in the U.S. and tariffs are counted as major agenda items.\n\n양국은 최근 물밑 협상을 이어왔으나 세부 문구를 두고 치열한 신경전을 벌여왔다.\nBoth countries have continued behind-the-scenes negotiations recently, but engaged in an intense battle of nerves over detailed wording.\n\n이 대통령은 미국 일정을 마친 뒤 페루를 방문해 방위산업 협력과 핵심 광물 공급망 문제를 협의할 예정이다.\nAfter completing his schedule in the United States, President Lee is scheduled to visit Peru to discuss defense industry cooperation and core mineral supply chain issues.",
+        "vocab": [
+            {
+                "word": "순방",
+                "meaning": "round of visits, tour, state visit",
+                "example_ko": "대통령은 외교 관계 강화를 위해 유럽 여러 나라를 [순방]했다.",
+                "example_en": "The president toured several European countries to strengthen diplomatic ties."
+            },
+            {
+                "word": "기착지",
+                "meaning": "stopover, port of call",
+                "example_ko": "유럽으로 가기 전 비행기는 두바이를 [기착지]로 삼아 잠시 멈췄다.",
+                "example_en": "Before heading to Europe, the airplane stopped briefly using Dubai as a stopover."
+            },
+            {
+                "word": "완화",
+                "meaning": "easing, relaxation, deregulation",
+                "example_ko": "정부는 기업 투자를 늘리기 위해 각종 규제의 [완화]를 추진했다.",
+                "example_en": "The government pushed for the relaxation of various regulations to increase corporate investment."
+            },
+            {
+                "word": "성사되다",
+                "meaning": "to be accomplished, materialize",
+                "example_ko": "오랜 대화 끝에 두 회사 간의 합병 계약이 성공적으로 [성사되었다].",
+                "example_en": "After lengthy talks, the merger contract between the two companies successfully materialized."
+            },
+            {
+                "word": "현안",
+                "meaning": "pending issue, unresolved problem",
+                "example_ko": "양측 대표는 노사 갈등을 풀기 위한 긴급 [현안]을 먼저 논의했다.",
+                "example_en": "Representatives of both sides discussed urgent pending issues first to resolve the labor-management conflict."
+            },
+            {
+                "word": "환수",
+                "meaning": "retrieval, redemption, taking back",
+                "example_ko": "국가는 해외로 유출된 소중한 문화재의 [환수]에 힘쓰고 있다.",
+                "example_en": "The nation is striving for the retrieval of valuable cultural heritage leaked abroad."
+            },
+            {
+                "word": "통상",
+                "meaning": "commerce, trade",
+                "example_ko": "양국은 새로운 [통상] 조약을 맺어 무역 교류를 더욱 확대하기로 했다.",
+                "example_en": "The two countries decided to further expand trade exchanges by signing a new commerce treaty."
+            },
+            {
+                "word": "관세",
+                "meaning": "tariff, customs duty",
+                "example_ko": "수입 과일에 부과되는 [관세]가 오르자 국내 마트 가격도 올랐다.",
+                "example_en": "When tariffs imposed on imported fruits rose, domestic supermarket prices also rose."
+            },
+            {
+                "word": "공급망",
+                "meaning": "supply chain",
+                "example_ko": "원자재 [공급망]이 원활하지 않으면 공장 가동이 멈출 수 있다.",
+                "example_en": "If the raw material supply chain is not smooth, factory operations may stop."
+            },
+            {
+                "word": "협의하다",
+                "meaning": "to discuss, consult",
+                "example_ko": "우리는 프로젝트 일정을 어떻게 조정할지 동료들과 [협의했다].",
+                "example_en": "We consulted with colleagues on how to adjust the project schedule."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-13",
         "published_at": "2026-12-13 10:07",
         "title": "북한, 일본 장사정 미사일 배치에 반발…\"군사적 타격 목표 추가할 것\"",
         "body": "북한이 최근 일본의 장사정 미사일 배치에 강하게 반발하며 이를 군사적 목표로 삼겠다고 위협했다. 북한 조선중앙통신은 김정식 노동당 군수공업부 제1부부장이 지난 12일 이러한 내용이 담긴 공식 경고 입장을 발표했다고 보도했다. 김 부부장은 발표를 통해 일본이 자위대를 선제공격이 가능한 침략 세력으로 키우고 있다는 현실에 대해 엄중한 우려를 표한다고 밝혔다. 그는 일본의 이러한 군사력 강화 행보가 지역의 평화와 안정을 심각하게 해치는 위험한 행동이라고 지적했다. 앞서 일본 정부는 주변국의 공격에 대응하는 이른바 '반격 능력'을 확보하겠다는 명분을 내세웠다. 이에 따라 일본은 사거리가 수백 킬로미터에 달하고 요격이 매우 어려운 최신 장사정 미사일을 홋카이도에 배치했다. 북한은 일본의 미사일 배치가 자신들의 안보를 직접적으로 위협하는 행위라며 새로운 무력 대응 표적으로 추가하겠다고 강조했다. 일본의 군사적 조치에 북한이 강경한 태도로 맞서면서 동북아시아의 군사적 긴장감이 다시 높아지고 있다.",

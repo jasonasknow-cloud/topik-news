@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-14",
+        "published_at": "2026-12-14 09:46",
+        "title": "이재명 대통령 국정 지지율 33.2% 기록…취임 후 최저치",
+        "body": "이재명 대통령의 국정수행 지지도가 취임 후 최저치를 기록했다는 여론조사 결과가 나왔다. 여론조사 기관 리얼미터가 전국 성인 유권자를 대상으로 실시한 조사에 따르면, 이 대통령의 국정수행 긍정 평가는 33.2%로 나타났다. 이는 직전 조사보다 2.1%포인트 하락한 수치로, 지지율은 3주 연속 내림세를 이어가고 있다. 반면 부정 평가는 직전 조사보다 2.8%포인트 상승한 64.3%에 달했다. 특히 일간 기준으로는 조희대 대법원장 탄핵소추안이 국회를 통과한 다음 날 지지율이 20%대로 떨어지기도 했다. 정당 지지도 조사에서는 더불어민주당이 31.5%를 기록했고, 국민의힘은 45%를 기록했다. 이로써 양당의 지지율 격차는 13.5%포인트로 벌어지며 5주 연속 오차범위 밖을 유지했다. 리얼미터 측은 사법부와의 갈등과 장관 후보자 검증 논란 등이 중도층과 청년층의 이탈을 부른 것으로 분석했다. 또한 최근의 증시 급락과 전세난, 물가 상승 등 민생 불안 요인도 지지율 하락에 영향을 미쳤다고 평가했다.",
+        "translation": "이재명 대통령의 국정수행 지지도가 취임 후 최저치를 기록했다는 여론조사 결과가 나왔다.\nA public opinion poll showed that President Lee Jae-myung's state administration approval rating hit its lowest level since taking office.\n\n여론조사 기관 리얼미터가 전국 성인 유권자를 대상으로 실시한 조사에 따르면, 이 대통령의 국정수행 긍정 평가는 33.2%로 나타났다.\nAccording to a survey conducted by pollster Realmeter on adult voters nationwide, positive evaluation of President Lee's state administration stood at 33.2%.\n\n이는 직전 조사보다 2.1%포인트 하락한 수치로, 지지율은 3주 연속 내림세를 이어가고 있다.\nThis figure is down 2.1 percentage points from the previous survey, with the approval rating continuing its downward trend for three consecutive weeks.\n\n반면 부정 평가는 직전 조사보다 2.8%포인트 상승한 64.3%에 달했다.\nOn the other hand, negative evaluation reached 64.3%, up 2.8 percentage points from the previous survey.\n\n특히 일간 기준으로는 조희대 대법원장 탄핵소추안이 국회를 통과한 다음 날 지지율이 20%대로 떨어지기도 했다.\nIn particular, on a daily basis, the approval rating even dropped to the 20% range the day after the impeachment motion against Supreme Court Chief Justice Cho Hee-dae passed the National Assembly.\n\n정당 지지도 조사에서는 더불어민주당이 31.5%를 기록했고, 국민의힘은 45%를 기록했다.\nIn the party support survey, the Democratic Party of Korea recorded 31.5%, while the People Power Party recorded 45%.\n\n이로써 양당의 지지율 격차는 13.5%포인트로 벌어지며 5주 연속 오차범위 밖을 유지했다.\nWith this, the gap in approval ratings between the two parties widened to 13.5 percentage points, staying outside the margin of error for five consecutive weeks.\n\n리얼미터 측은 사법부와의 갈등과 장관 후보자 검증 논란 등이 중도층과 청년층의 이탈을 부른 것으로 분석했다.\nRealmeter analyzed that conflicts with the judiciary and controversies surrounding the vetting of minister nominees led to the departure of moderates and young people.\n\n또한 최근의 증시 급락과 전세난, 물가 상승 등 민생 불안 요인도 지지율 하락에 영향을 미쳤다고 평가했다.\nIt also assessed that public livelihood anxiety factors, such as the recent sharp decline in the stock market, the leasehold housing shortage, and rising consumer prices, influenced the drop in approval ratings.",
+        "vocab": [
+            {
+                "word": "국정수행",
+                "meaning": "performance of state affairs, administration",
+                "example_ko": "새 정부의 [국정수행] 능력에 대해 국민들의 관심이 큽니다.",
+                "example_en": "The public is very interested in the new government's ability to run state affairs."
+            },
+            {
+                "word": "여론조사",
+                "meaning": "public opinion poll",
+                "example_ko": "선거를 앞두고 실시한 [여론조사] 결과가 오늘 발표되었습니다.",
+                "example_en": "The results of the public opinion poll conducted ahead of the election were announced today."
+            },
+            {
+                "word": "유권자",
+                "meaning": "voter",
+                "example_ko": "모든 [유권자]는 선거일에 소중한 한 표를 행사해야 합니다.",
+                "example_en": "Every voter should cast their precious ballot on election day."
+            },
+            {
+                "word": "내림세",
+                "meaning": "downward trend, declining tendency",
+                "example_ko": "최근 기름값이 계속해서 [내림세]를 보이고 있습니다.",
+                "example_en": "Recently, oil prices have been showing a continuous downward trend."
+            },
+            {
+                "word": "탄핵소추안",
+                "meaning": "impeachment bill, motion for impeachment",
+                "example_ko": "국회에서 장관에 대한 [탄핵소추안]이 가결되었습니다.",
+                "example_en": "The impeachment motion against the minister was passed in the National Assembly."
+            },
+            {
+                "word": "오차범위",
+                "meaning": "margin of error",
+                "example_ko": "두 후보의 지지율 차이는 [오차범위] 안에 있습니다.",
+                "example_en": "The difference in support ratings between the two candidates is within the margin of error."
+            },
+            {
+                "word": "사법부",
+                "meaning": "judiciary, the judicial branch",
+                "example_ko": "[사법부]는 법률에 따라 공정하게 판결을 내려야 합니다.",
+                "example_en": "The judiciary must deliver fair judgments in accordance with the law."
+            },
+            {
+                "word": "이탈",
+                "meaning": "breakaway, departure, defection",
+                "example_ko": "정책 실패로 인해 핵심 지지자들의 [이탈]이 늘어났습니다.",
+                "example_en": "Due to policy failure, the defection of key supporters has increased."
+            },
+            {
+                "word": "급락하다",
+                "meaning": "to plunge, to drop sharply",
+                "example_ko": "국제 유가가 하루 만에 큰 폭으로 [급락했습니다].",
+                "example_en": "International oil prices plunged sharply in a single day."
+            },
+            {
+                "word": "전세난",
+                "meaning": "shortage of jeonse (leasehold housing)",
+                "example_ko": "도시 지역의 심각한 [전세난] 때문에 신혼부부들이 집을 구하기 어렵습니다.",
+                "example_en": "Due to the severe shortage of leasehold housing in urban areas, it is hard for newlywed couples to find a home."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-14",
+        "published_at": "2026-12-14 09:46",
+        "title": "코스피, 전 거래일 급락 딛고 1.95% 상승 출발",
+        "body": "국내 주식시장에서 코스피가 지난주 급락세를 딛고 반등하며 5,160선에서 거래를 시작했다. 코스피는 전 거래일보다 1.95% 오른 5,163.16에 개장하여 회복세를 보이고 있다. 지난 금요일 코스피가 5% 넘게 크게 하락하며 장을 마쳤던 만큼, 이번 반등에 시장의 이목이 쏠리고 있다. 시가총액 상위 종목인 삼성전자와 SK하이닉스 등 주요 반도체 기업의 주가가 일제히 상승하며 지수를 끌어올렸다. 삼성전자는 장 초반 2%대 상승세를 기록했고, SK하이닉스도 3%대 오름세를 나타냈다. 코스닥 지수 역시 전 거래일보다 2.04% 오른 722.30에 개장하며 안정적인 흐름을 나타냈다. 한편 서울 외환시장에서 원·달러 환율은 1,320원 중반대에서 안정적인 등락을 보였다. 시장 전문가들은 지난주 급락에 따른 반발 매수세가 유입되면서 주가가 반등한 것으로 보고 있다. 투자자들은 국내외 경제 상황과 주요 기업들의 실적 발표를 주시하며 신중한 움직임을 이어가고 있다.",
+        "translation": "국내 주식시장에서 코스피가 지난주 급락세를 딛고 반등하며 5,160선에서 거래를 시작했다.\nIn the domestic stock market, the KOSPI rebounded from last week's sharp decline and began trading in the 5,160 range.\n\n코스피는 전 거래일보다 1.95% 오른 5,163.16에 개장하여 회복세를 보이고 있다.\nThe KOSPI opened at 5,163.16, up 1.95% from the previous trading day, showing a recovery trend.\n\n지난 금요일 코스피가 5% 넘게 크게 하락하며 장을 마쳤던 만큼, 이번 반등에 시장의 이목이 쏠리고 있다.\nAs the KOSPI closed down by more than 5% last Friday, the market's attention is focused on this rebound.\n\n시가총액 상위 종목인 삼성전자와 SK하이닉스 등 주요 반도체 기업의 주가가 일제히 상승하며 지수를 끌어올렸다.\nStock prices of major semiconductor companies, such as Samsung Electronics and SK Hynix, which are top market capitalization stocks, rose across the board and lifted the index.\n\n삼성전자는 장 초반 2%대 상승세를 기록했고, SK하이닉스도 3%대 오름세를 나타냈다.\nSamsung Electronics recorded an increase in the 2% range early in the session, and SK Hynix also showed a rise in the 3% range.\n\n코스닥 지수 역시 전 거래일보다 2.04% 오른 722.30에 개장하며 안정적인 흐름을 나타냈다.\nThe KOSDAQ index also opened at 722.30, up 2.04% from the previous trading day, showing a stable trend.\n\n한편 서울 외환시장에서 원·달러 환율은 1,320원 중반대에서 안정적인 등락을 보였다.\nMeanwhile, in the Seoul foreign exchange market, the won-dollar exchange rate fluctuated stably in the mid-1,320 won range.\n\n시장 전문가들은 지난주 급락에 따른 반발 매수세가 유입되면서 주가가 반등한 것으로 보고 있다.\nMarket experts view that stock prices rebounded as bargain-hunting buying flowed in following last week's sharp drop.\n\n투자자들은 국내외 경제 상황과 주요 기업들의 실적 발표를 주시하며 신중한 움직임을 이어가고 있다.\nInvestors are maintaining cautious movements while closely watching domestic and foreign economic conditions and earnings announcements of major companies.",
+        "vocab": [
+            {
+                "word": "반등하다",
+                "meaning": "to rebound, to bounce back",
+                "example_ko": "하락세를 보이던 주가가 오후 들어 큰 폭으로 [반등했습니다].",
+                "example_en": "The stock price, which had been declining, rebounded significantly in the afternoon."
+            },
+            {
+                "word": "개장하다",
+                "meaning": "to open (a market)",
+                "example_ko": "주식시장은 오전 9시에 정식으로 [개장합니다].",
+                "example_en": "The stock market officially opens at 9 a.m."
+            },
+            {
+                "word": "시가총액",
+                "meaning": "market capitalization",
+                "example_ko": "이 회사는 국내 [시가총액] 순위에서 1위를 차지하고 있습니다.",
+                "example_en": "This company holds first place in domestic market capitalization rankings."
+            },
+            {
+                "word": "일제히",
+                "meaning": "all at once, simultaneously",
+                "example_ko": "종소리가 울리자 학생들이 [일제히] 교실 밖으로 나왔습니다.",
+                "example_en": "When the bell rang, the students came out of the classroom all at once."
+            },
+            {
+                "word": "끌어올리다",
+                "meaning": "to pull up, to raise",
+                "example_ko": "수출 증가가 경제 성장률을 크게 [끌어올렸습니다].",
+                "example_en": "An increase in exports significantly raised the economic growth rate."
+            },
+            {
+                "word": "외환시장",
+                "meaning": "foreign exchange market",
+                "example_ko": "오늘 [외환시장]에서는 원화 가치가 다소 떨어졌습니다.",
+                "example_en": "In the foreign exchange market today, the value of the won dropped slightly."
+            },
+            {
+                "word": "등락",
+                "meaning": "rise and fall, fluctuation",
+                "example_ko": "최근 물가는 심한 [등락]을 거듭하고 있습니다.",
+                "example_en": "Recently, prices have been undergoing severe fluctuations."
+            },
+            {
+                "word": "매수세",
+                "meaning": "buying trend, buying sentiment",
+                "example_ko": "외국인 투자자들의 강한 [매수세]로 주가가 올랐습니다.",
+                "example_en": "Stock prices rose due to strong buying sentiment from foreign investors."
+            },
+            {
+                "word": "유입되다",
+                "meaning": "to flow in, to be introduced",
+                "example_ko": "새로운 자금이 시장으로 대거 [유입되었습니다].",
+                "example_en": "A large amount of new capital flowed into the market."
+            },
+            {
+                "word": "주시하다",
+                "meaning": "to closely observe, to watch carefully",
+                "example_ko": "정부는 향후 부동산 시장의 변화를 면밀히 [주시하고] 있습니다.",
+                "example_en": "The government is closely watching future changes in the real estate market."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-14",
+        "published_at": "2026-12-14 09:46",
+        "title": "인터넷 여성 사진으로 성적 허위 영상물 제작 의뢰한 남성에게 벌금형",
+        "body": "인터넷에서 구한 여성의 사진으로 성적 허위 영상물 제작을 의뢰한 남성이 법원에서 벌금형을 선고받았다. 부산지방법원 동부지원은 성폭력범죄 처벌 등에 관한 특례법 위반 혐의로 기소된 남성에게 벌금 500만 원을 선고했다. 해당 남성은 지난 1월 소셜미디어를 통해 전문 제작업자에게 신원 미상 피해자의 얼굴 사진을 전달했다. 제작업자는 이 사진을 음란물과 합성하여 실제 동영상 플랫폼에 올라온 영상처럼 꾸민 허위 영상물 2개를 만들었다. 남성은 이 허위 영상물을 전송받는 대가로 제작업자에게 1만 5천 원을 송금한 것으로 조사되었다. 조사 결과 해당 제작업자는 소셜미디어에서 여러 계정을 운영하며 불법 영상을 상습적으로 제작해 온 것으로 드러났다. 제작업자는 앞서 지난 8월에 다른 법원에서 구속 상태로 재판에 넘겨진 바 있다. 재판부는 이러한 디지털 성범죄 행위를 엄하게 처벌할 필요가 있다고 지적했다. 다만 제작된 허위 영상물이 실제로 유포되지 않았고 범행이 한 차례에 그친 점 등을 고려해 양형을 결정했다고 밝혔다.",
+        "translation": "인터넷에서 구한 여성의 사진으로 성적 허위 영상물 제작을 의뢰한 남성이 법원에서 벌금형을 선고받았다.\nA man who commissioned the creation of a sexually explicit fake video using a woman's photograph obtained from the internet was sentenced to a fine by a court.\n\n부산지방법원 동부지원은 성폭력범죄 처벌 등에 관한 특례법 위반 혐의로 기소된 남성에게 벌금 500만 원을 선고했다.\nThe Dongbu Branch of the Busan District Court sentenced the man, who was indicted on charges of violating the Act on Special Cases Concerning the Punishment of Sexual Crimes, to a fine of 5 million won.\n\n해당 남성은 지난 1월 소셜미디어를 통해 전문 제작업자에게 신원 미상 피해자의 얼굴 사진을 전달했다.\nIn January, the man forwarded a face photograph of an unidentified victim to a professional producer via social media.\n\n제작업자는 이 사진을 음란물과 합성하여 실제 동영상 플랫폼에 올라온 영상처럼 꾸민 허위 영상물 2개를 만들었다.\nThe producer synthesized this photo with sexually explicit material to create two fake videos disguised as if they were videos posted on an actual video platform.\n\n남성은 이 허위 영상물을 전송받는 대가로 제작업자에게 1만 5천 원을 송금한 것으로 조사되었다.\nThe man was found to have wired 15,000 won to the producer in exchange for receiving these fake videos.\n\n조사 결과 해당 제작업자는 소셜미디어에서 여러 계정을 운영하며 불법 영상을 상습적으로 제작해 온 것으로 드러났다.\nThe investigation revealed that the producer had operated multiple accounts on social media and habitually produced illegal videos.\n\n제작업자는 앞서 지난 8월에 다른 법원에서 구속 상태로 재판에 넘겨진 바 있다.\nThe producer had previously been indicted under detention at another court in August.\n\n재판부는 이러한 디지털 성범죄 행위를 엄하게 처벌할 필요가 있다고 지적했다.\nThe court pointed out that it is necessary to strictly punish such acts of digital sex crimes.\n\n다만 제작된 허위 영상물이 실제로 유포되지 않았고 범행이 한 차례에 그친 점 등을 고려해 양형을 결정했다고 밝혔다.\nHowever, it stated that it determined the sentencing taking into account that the produced fake videos were not actually distributed and that the crime was committed only once.",
+        "vocab": [
+            {
+                "word": "의뢰하다",
+                "meaning": "to request, to commission",
+                "example_ko": "중요한 계약서 번역을 전문 번역가에게 [의뢰했습니다].",
+                "example_en": "I commissioned a professional translator to translate the important contract."
+            },
+            {
+                "word": "선고받다",
+                "meaning": "to be sentenced",
+                "example_ko": "피고인은 법정에서 징역 2년을 [선고받았습니다].",
+                "example_en": "The defendant was sentenced to two years in prison in court."
+            },
+            {
+                "word": "기소되다",
+                "meaning": "to be indicted, to be prosecuted",
+                "example_ko": "그 정치인은 뇌물을 받은 혐의로 결국 [기소되었습니다].",
+                "example_en": "The politician was eventually indicted on charges of receiving bribes."
+            },
+            {
+                "word": "미상",
+                "meaning": "unknown, unidentified",
+                "example_ko": "경찰은 신원 [미상]의 남성을 찾기 위해 제보를 받고 있습니다.",
+                "example_en": "The police are receiving tips to locate an unidentified man."
+            },
+            {
+                "word": "합성하다",
+                "meaning": "to synthesize, to composite",
+                "example_ko": "컴퓨터 프로그램을 이용해 사진 두 장을 자연스럽게 [합성했습니다].",
+                "example_en": "I naturally composited two photos using a computer program."
+            },
+            {
+                "word": "송금하다",
+                "meaning": "to wire money, to remit",
+                "example_ko": "스마트폰 은행 앱을 사용해 친구에게 돈을 [송금했습니다].",
+                "example_en": "I wired money to my friend using a smartphone banking app."
+            },
+            {
+                "word": "상습적으로",
+                "meaning": "habitually, repeatedly",
+                "example_ko": "그는 약속 시간에 [상습적으로] 늦는 버릇이 있습니다.",
+                "example_en": "He has a habit of habitually arriving late for appointments."
+            },
+            {
+                "word": "엄하다",
+                "meaning": "to be strict, to be severe",
+                "example_ko": "음주 운전자에 대해서는 법을 [엄하게] 적용해야 합니다.",
+                "example_en": "The law should be strictly applied to drunk drivers."
+            },
+            {
+                "word": "유포되다",
+                "meaning": "to be circulated, to be distributed",
+                "example_ko": "거짓 소문이 인터넷을 통해 순식간에 [유포되었습니다].",
+                "example_en": "False rumors were circulated in an instant through the internet."
+            },
+            {
+                "word": "양형",
+                "meaning": "sentencing, determination of punishment",
+                "example_ko": "판사는 피고인의 반성 태도를 [양형]에 참작했습니다.",
+                "example_en": "The judge took the defendant's remorseful attitude into account in the sentencing."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-14",
+        "published_at": "2026-12-14 09:46",
+        "title": "트럼프 미국 대통령, 미중 무역휴전 연장 질문에 \"시진핑과 좋은 관계\"",
+        "body": "도널드 트럼프 미국 대통령이 중국과의 무역휴전 연장 합의 여부를 묻는 질문에 명확한 답변을 피했다. 트럼프 대통령은 G20 정상회의 참석을 위해 미국 플로리다주 마이애미에 도착한 뒤 취재진과 만났다. 그는 시진핑 중국 국가주석이 무역휴전 연장에 동의했는지 묻는 기자들의 질문에 두 사람의 친분을 강조했다. 트럼프 대통령은 시 주석과 좋은 관계를 유지하고 있으며 그동안 여러 문제를 원만히 해결해 왔다고 말했다. 또한 마이애미에 와 있는 시 주석을 존경받는 훌륭한 지도자라고 높이 평가하면서도 구체적인 합의 기간은 밝히지 않았다. 앞서 트럼프 대통령은 무역휴전이 연장될 것이라고 언급했으나, 중국 측은 아직 공식적인 입장을 내놓지 않고 있다. 트럼프 대통령은 이번 G20 정상회의에서 무역과 전쟁, 평화 등 다양한 국제적 사안을 중점적으로 다룰 것이라고 설명했다. 그는 이번 회의에서 전쟁보다는 평화 구축에 초점을 맞출 것이라며 여러 나라의 정상들과 연쇄 회담을 열 계획이라고 덧붙였다. 아울러 베트남과 인도뿐만 아니라 다른 여러 국가와의 무역 협상도 활발히 진행 중이라고 밝혔다.",
+        "translation": "도널드 트럼프 미국 대통령이 중국과의 무역휴전 연장 합의 여부를 묻는 질문에 명확한 답변을 피했다.\nU.S. President Donald Trump avoided giving a clear answer to a question asking whether an agreement had been reached on extending the trade truce with China.\n\n트럼프 대통령은 G20 정상회의 참석을 위해 미국 플로리다주 마이애미에 도착한 뒤 취재진과 만났다.\nPresident Trump met with reporters after arriving in Miami, Florida, to attend the G20 summit.\n\n그는 시진핑 중국 국가주석이 무역휴전 연장에 동의했는지 묻는 기자들의 질문에 두 사람의 친분을 강조했다.\nIn response to reporters' questions asking whether Chinese President Xi Jinping agreed to extend the trade truce, he emphasized the personal relationship between the two.\n\n트럼프 대통령은 시 주석과 좋은 관계를 유지하고 있으며 그동안 여러 문제를 원만히 해결해 왔다고 말했다.\nPresident Trump said that he maintains a good relationship with President Xi and that they have resolved various issues amicably so far.\n\n또한 마이애미에 와 있는 시 주석을 존경받는 훌륭한 지도자라고 높이 평가하면서도 구체적인 합의 기간은 밝히지 않았다.\nHe also praised President Xi, who is in Miami, as a respected and great leader, but did not disclose a specific agreement duration.\n\n앞서 트럼프 대통령은 무역휴전이 연장될 것이라고 언급했으나, 중국 측은 아직 공식적인 입장을 내놓지 않고 있다.\nEarlier, President Trump had mentioned that the trade truce would be extended, but the Chinese side has not yet released an official stance.\n\n트럼프 대통령은 이번 G20 정상회의에서 무역과 전쟁, 평화 등 다양한 국제적 사안을 중점적으로 다룰 것이라고 설명했다.\nPresident Trump explained that this G20 summit will focus heavily on various international issues such as trade, war, and peace.\n\n그는 이번 회의에서 전쟁보다는 평화 구축에 초점을 맞출 것이라며 여러 나라의 정상들과 연쇄 회담을 열 계획이라고 덧붙였다.\nHe added that the meeting would focus on building peace rather than war, planning to hold a series of talks with leaders of multiple countries.\n\n아울러 베트남과 인도뿐만 아니라 다른 여러 국가와의 무역 협상도 활발히 진행 중이라고 밝혔다.\nIn addition, he stated that trade negotiations with several other countries, as well as Vietnam and India, are actively underway.",
+        "vocab": [
+            {
+                "word": "휴전",
+                "meaning": "truce, armistice, ceasefire",
+                "example_ko": "두 나라는 긴 대화 끝에 임시 [휴전]에 합의했습니다.",
+                "example_en": "The two countries agreed to a temporary truce after long talks."
+            },
+            {
+                "word": "취재진",
+                "meaning": "press corps, reporters, media crew",
+                "example_ko": "공항 출구는 유명 배우를 보려는 [취재진]으로 붐볐습니다.",
+                "example_en": "The airport exit was crowded with reporters trying to see the famous actor."
+            },
+            {
+                "word": "친분",
+                "meaning": "close relationship, intimacy",
+                "example_ko": "두 사람은 어린 시절부터 깊은 [친분]을 쌓아 왔습니다.",
+                "example_en": "The two have built a deep personal relationship since childhood."
+            },
+            {
+                "word": "원만히",
+                "meaning": "amicably, smoothly",
+                "example_ko": "양측의 양보 덕분에 갈등이 [원만히] 해결되었습니다.",
+                "example_en": "Thanks to concessions from both sides, the conflict was resolved amicably."
+            },
+            {
+                "word": "지도자",
+                "meaning": "leader",
+                "example_ko": "훌륭한 [지도자]는 다른 사람의 의견을 귀담아들을 줄 알아야 합니다.",
+                "example_en": "A great leader must know how to listen carefully to the opinions of others."
+            },
+            {
+                "word": "공식적",
+                "meaning": "official, formal",
+                "example_ko": "회사는 아직 이번 사건에 대해 [공식적]인 입장을 밝히지 않았습니다.",
+                "example_en": "The company has not yet announced an official stance on this incident."
+            },
+            {
+                "word": "사안",
+                "meaning": "matter, issue",
+                "example_ko": "이것은 국가 경제와 직결된 매우 중요한 [사안]입니다.",
+                "example_en": "This is a very important matter directly connected to the national economy."
+            },
+            {
+                "word": "구축",
+                "meaning": "building, establishment, construction",
+                "example_ko": "정부는 안전한 사회망 [구축]을 위해 예산을 늘리기로 했습니다.",
+                "example_en": "The government decided to increase the budget to establish a safer social network."
+            },
+            {
+                "word": "연쇄",
+                "meaning": "series, chain",
+                "example_ko": "대통령은 주요 국가들과의 [연쇄] 회담을 성공적으로 마쳤습니다.",
+                "example_en": "The president successfully concluded a series of talks with major nations."
+            },
+            {
+                "word": "협상",
+                "meaning": "negotiation",
+                "example_ko": "임금 인상을 둘러싼 노사 간의 [협상]이 길어지고 있습니다.",
+                "example_en": "Negotiations between labor and management over wage increases are dragging on."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-13",
         "published_at": "2026-12-13 18:02",
         "title": "권영세 의원, 홍익표 후보자 재산 신고 누락 주장…인사청문준비단은 해명 나서",

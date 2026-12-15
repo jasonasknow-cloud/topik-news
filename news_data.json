@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-15",
+        "published_at": "2026-12-15 15:31",
+        "title": "조작기소 특검, 법무부에 검사 파견 공식 요청…본격 수사 착수",
+        "body": "윤석열 정부 시절 국가기관의 조작 수사와 기소 의혹을 밝히기 위한 특별검사팀이 본격적인 수사 준비에 나섰다. 조작 기소 의혹을 수사하는 이임성 특별검사는 최근 법무부에 검사 파견과 관련 사건 기록 송부를 공식 요청했다. 이에 따라 법무부는 공소청 내부 전산망에 파견 검사 공모를 게시하고 지원자 모집 절차를 시작했다. 파견을 희망하는 검사는 오는 21일까지 법무부 형사사법총괄과에 이메일로 지원서를 제출해야 한다. 그러나 수사 대상의 대부분이 과거 검찰이 직접 다룬 사건이라는 점에서 검사 파견이 원활하지 않을 것이라는 관측도 나온다. 과거 수사 과정의 문제점을 밝혀야 하는 수사 특성상 현직 검사들이 적극적으로 지원하기 어려울 수 있다는 분석이다. 한편 특검팀은 법무부 검찰인권존중미래위원회 진상조사단에도 관련 사건 기록을 보내 달라고 요청한 상태이다. 현재 진상조사단은 이재명 대통령과 관련된 대장동과 백현동 개발 비리 의혹 및 대북송금 사건 등 19개 사건을 조사하고 있다. 이 가운데 11개 사건이 이번 특검의 수사 대상과 중복되는 것으로 확인되면서 향후 진상 규명 작업에 관심이 쏠리고 있다.",
+        "translation": "윤석열 정부 시절 국가기관의 조작 수사와 기소 의혹을 밝히기 위한 특별검사팀이 본격적인 수사 준비에 나섰다.\nA special prosecutor team has begun full-scale preparations for an investigation to uncover allegations of fabricated investigations and indictments by state agencies during the Yoon Suk-yeol administration.\n\n조작 기소 의혹을 수사하는 이임성 특별검사는 최근 법무부에 검사 파견과 관련 사건 기록 송부를 공식 요청했다.\nSpecial Prosecutor Lee Im-sung, who is investigating the fabricated indictment allegations, recently formally requested the Ministry of Justice to dispatch prosecutors and send related case records.\n\n이에 따라 법무부는 공소청 내부 전산망에 파견 검사 공모를 게시하고 지원자 모집 절차를 시작했다.\nAccordingly, the Ministry of Justice posted a public call for dispatched prosecutors on the prosecution service's intranet and began the applicant recruitment process.\n\n파견을 희망하는 검사는 오는 21일까지 법무부 형사사법총괄과에 이메일로 지원서를 제출해야 한다.\nProsecutors wishing to be dispatched must submit an application by email to the Ministry of Justice's Criminal Justice General Division by the 21st.\n\n그러나 수사 대상의 대부분이 과거 검찰이 직접 다룬 사건이라는 점에서 검사 파견이 원활하지 않을 것이라는 관측도 나온다.\nHowever, some observe that recruiting prosecutors may not be smooth given that most of the investigation subjects are cases previously handled directly by the prosecution.\n\n과거 수사 과정의 문제점을 밝혀야 하는 수사 특성상 현직 검사들이 적극적으로 지원하기 어려울 수 있다는 분석이다.\nThis analysis suggests that current prosecutors might find it difficult to actively apply due to the nature of an investigation that requires uncovering problems in past investigation processes.\n\n한편 특검팀은 법무부 검찰인권존중미래위원회 진상조사단에도 관련 사건 기록을 보내 달라고 요청한 상태이다.\nMeanwhile, the special prosecutor team has also requested the fact-finding investigation team under the Ministry of Justice's Prosecution Human Rights Respect Future Committee to send relevant case records.\n\n현재 진상조사단은 이재명 대통령과 관련된 대장동과 백현동 개발 비리 의혹 및 대북송금 사건 등 19개 사건을 조사하고 있다.\nCurrently, the fact-finding team is investigating 19 cases, including allegations of corruption in the Daejang-dong and Baekhyeon-dong developments related to President Lee Jae-myung, as well as the North Korea remittance case.\n\n이 가운데 11개 사건이 이번 특검의 수사 대상과 중복되는 것으로 확인되면서 향후 진상 규명 작업에 관심이 쏠리고 있다.\nAs 11 of these cases were confirmed to overlap with the targets of this special investigation, attention is focused on future efforts to uncover the truth.",
+        "vocab": [
+            {
+                "word": "파견하다",
+                "meaning": "to dispatch, to send",
+                "example_ko": "회사는 김 대리를 부산 지사로 [파견했다].",
+                "example_en": "The company dispatched Assistant Manager Kim to the Busan branch."
+            },
+            {
+                "word": "규명하다",
+                "meaning": "to investigate and clarify, to determine the truth",
+                "example_ko": "경찰은 이번 화재 사건의 원인을 철저하게 [규명하고] 있다.",
+                "example_en": "The police are thoroughly investigating to clarify the cause of this fire incident."
+            },
+            {
+                "word": "공모",
+                "meaning": "open recruitment, public contest",
+                "example_ko": "시청에서는 새로운 공원 디자인에 대한 시민 [공모]를 진행한다.",
+                "example_en": "City Hall is conducting an open contest for citizens on a new park design."
+            },
+            {
+                "word": "관측",
+                "meaning": "observation, prediction, forecast",
+                "example_ko": "전문가들은 올해 경제 성장률이 작년보다 낮아질 것이라는 [관측]을 내놓았다.",
+                "example_en": "Experts offered the prediction that this year's economic growth rate would be lower than last year's."
+            },
+            {
+                "word": "충원하다",
+                "meaning": "to supplement, to recruit personnel",
+                "example_ko": "병원에서는 환자가 늘어나자 부족한 간호 인력을 서둘러 [충원했다].",
+                "example_en": "As the number of patients increased, the hospital hurried to recruit lacking nursing staff."
+            },
+            {
+                "word": "송부하다",
+                "meaning": "to send, to forward (documents)",
+                "example_ko": "요청하신 계약서 서류를 우편으로 [송부했습니다].",
+                "example_en": "I forwarded the requested contract documents by mail."
+            },
+            {
+                "word": "전산망",
+                "meaning": "computer network, intranet",
+                "example_ko": "은행의 내부 [전산망]에 문제가 생겨 업무가 일시적으로 중단되었다.",
+                "example_en": "Work was temporarily halted because a problem occurred in the bank's internal computer network."
+            },
+            {
+                "word": "연관되다",
+                "meaning": "to be related, to be connected",
+                "example_ko": "이번 연구 결과는 사람들의 수면 습관과 밀접하게 [연관되어] 있다.",
+                "example_en": "The results of this study are closely related to people's sleeping habits."
+            },
+            {
+                "word": "중복되다",
+                "meaning": "to overlap, to duplicate",
+                "example_ko": "두 수업의 일정이 서로 [중복되어] 하나를 취소해야 했다.",
+                "example_en": "The schedules of the two classes overlapped, so I had to cancel one."
+            },
+            {
+                "word": "총괄하다",
+                "meaning": "to oversee, to manage generally",
+                "example_ko": "박 부장은 이번 새로운 프로젝트의 진행을 모두 [총괄하고] 있다.",
+                "example_en": "Department Head Park is overseeing the overall progress of this new project."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-15",
+        "published_at": "2026-12-15 15:31",
+        "title": "신현송 한은 총재 \"석유 최고가격제 점진적 제거…내년 수요측 물가 압력 커질 것\"",
+        "body": "신현송 한국은행 총재가 물가안정목표 점검 설명회에 참석해 향후 경제와 물가 전망에 대한 견해를 밝혔다. 신 총재는 정부의 석유 최고가격제가 현재 점진적으로 제거되고 있는 과정이라고 설명했다. 한국은행은 지난 11월 경제 전망을 발표할 당시에도 이 제도가 자연스럽게 사라진다는 전제 아래 분석을 진행했다고 전했다. 신 총재는 내년 물가 전망에 있어 석유 최고가격제의 영향력이 크지 않을 것이며, 전망치를 크게 바꾸지도 않을 것이라고 덧붙였다. 대신 한국은행은 내년도 수요 측면에서의 물가 상승 압력이 상당히 커질 것으로 내다보고 있다. 신 총재는 반도체 산업에서 발생한 막대한 수익이 국민경제 전반으로 환원되면서 소비 수요를 자극할 수 있다고 분석했다. 또한 내년도 정부 예산안의 상당 부분이 이전지출 성격을 띠고 있어 시장 수요를 뒷받침할 것이라고 평가했다. 실제로 예산안의 절반에서 3분의 2 정도가 이러한 지출에 해당하여 내수 진작에 기여할 것으로 보인다. 이에 따라 중앙은행은 민간 수요 증가가 향후 물가 흐름에 미칠 파급 효과를 면밀히 점검할 방침이다.",
+        "translation": "신현송 한국은행 총재가 물가안정목표 점검 설명회에 참석해 향후 경제와 물가 전망에 대한 견해를 밝혔다.\nBank of Korea Governor Shin Hyun-song attended a briefing to review the inflation target performance and expressed his views on future economic and price forecasts.\n\n신 총재는 정부의 석유 최고가격제가 현재 점진적으로 제거되고 있는 과정이라고 설명했다.\nGovernor Shin explained that the government's maximum oil price ceiling system is currently in the process of being gradually removed.\n\n한국은행은 지난 11월 경제 전망을 발표할 당시에도 이 제도가 자연스럽게 사라진다는 전제 아래 분석을 진행했다고 전했다.\nHe stated that the Bank of Korea had conducted its analysis under the premise that this system would naturally disappear when releasing its economic outlook last November.\n\n신 총재는 내년 물가 전망에 있어 석유 최고가격제의 영향력이 크지 않을 것이며, 전망치를 크게 바꾸지도 않을 것이라고 덧붙였다.\nGovernor Shin added that the maximum oil price ceiling would not have a significant role in next year's inflation forecast and would not greatly alter their projections.\n\n대신 한국은행은 내년도 수요 측면에서의 물가 상승 압력이 상당히 커질 것으로 내다보고 있다.\nInstead, the Bank of Korea expects upward price pressure on the demand side to grow substantially next year.\n\n신 총재는 반도체 산업에서 발생한 막대한 수익이 국민경제 전반으로 환원되면서 소비 수요를 자극할 수 있다고 분석했다.\nGovernor Shin analyzed that enormous profits generated in the semiconductor industry could stimulate consumer demand as they are returned to the national economy as a whole.\n\n또한 내년도 정부 예산안의 상당 부분이 이전지출 성격을 띠고 있어 시장 수요를 뒷받침할 것이라고 평가했다.\nHe also evaluated that a considerable portion of next year's government budget has the character of transfer expenditures, which will support market demand.\n\n실제로 예산안의 절반에서 3분의 2 정도가 이러한 지출에 해당하여 내수 진작에 기여할 것으로 보인다.\nIn fact, about half to two-thirds of the budget falls under such spending, which is expected to contribute to boosting domestic demand.\n\n이에 따라 중앙은행은 민간 수요 증가가 향후 물가 흐름에 미칠 파급 효과를 면밀히 점검할 방침이다.\nAccordingly, the central bank plans to closely monitor the ripple effects that an increase in private demand will have on future inflation trends.",
+        "vocab": [
+            {
+                "word": "점진적",
+                "meaning": "gradual, step-by-step",
+                "example_ko": "정부는 물가 안정을 위해 [점진적인] 개혁 정책을 추진하기로 했다.",
+                "example_en": "The government decided to promote gradual reform policies to stabilize prices."
+            },
+            {
+                "word": "전제",
+                "meaning": "premise, prerequisite",
+                "example_ko": "상호 신뢰를 [전제]로 두 나라의 협상이 원활하게 진행되었다.",
+                "example_en": "With mutual trust as a premise, negotiations between the two countries proceeded smoothly."
+            },
+            {
+                "word": "환원하다",
+                "meaning": "to return, to give back (to society or economy)",
+                "example_ko": "기업은 얻은 이익의 일부를 장학금으로 사회에 [환원하기로] 결정했다.",
+                "example_en": "The company decided to return part of its profits to society in the form of scholarships."
+            },
+            {
+                "word": "뒷받침하다",
+                "meaning": "to support, to back up",
+                "example_ko": "그의 뛰어난 실력은 오랜 시간 쏟은 노력이 [뒷받침하고] 있다.",
+                "example_en": "Effort invested over a long time backs up his outstanding ability."
+            },
+            {
+                "word": "자극하다",
+                "meaning": "to stimulate, to prompt",
+                "example_ko": "새로운 광고가 젊은 층의 소비 심리를 강하게 [자극했다].",
+                "example_en": "The new advertisement strongly stimulated the consumer sentiment of young people."
+            },
+            {
+                "word": "견해",
+                "meaning": "opinion, view",
+                "example_ko": "이번 정책에 대해 시민들 사이에서 다양한 [견해]가 나오고 있다.",
+                "example_en": "Various views are emerging among citizens regarding this policy."
+            },
+            {
+                "word": "면밀히",
+                "meaning": "closely, thoroughly",
+                "example_ko": "의사는 수술을 진행하기 전에 환자의 상태를 [면밀히] 검토했다.",
+                "example_en": "The doctor closely examined the patient's condition before proceeding with surgery."
+            },
+            {
+                "word": "좌우하다",
+                "meaning": "to influence, to dominate, to determine",
+                "example_ko": "긍정적인 마음가짐은 인생의 행복을 크게 [좌우한다].",
+                "example_en": "A positive mindset greatly determines happiness in life."
+            },
+            {
+                "word": "파급",
+                "meaning": "spread, ripple effect",
+                "example_ko": "신제품의 등장은 전체 시장에 커다란 [파급] 효과를 가져왔다.",
+                "example_en": "The emergence of the new product brought a massive ripple effect to the entire market."
+            },
+            {
+                "word": "진작",
+                "meaning": "boost, encouragement, stimulation",
+                "example_ko": "지자체는 지역 상권을 살리기 위해 소비 [진작] 행사를 열었다.",
+                "example_en": "The local government held a consumption boosting event to revitalize the local commercial district."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-15",
+        "published_at": "2026-12-15 15:31",
+        "title": "서울 영등포 청과시장 인근 도로 다중 추돌…1명 심정지·3명 부상",
+        "body": "서울 영등포구의 한 번화한 도로에서 시내버스와 승용차 등이 잇따라 부딪치는 다중 추돌 사고가 발생했다. 이번 사고는 오늘 오후 1시 16분쯤 서울 영등포 청과시장 인근 도로를 지나던 차량들 사이에서 일어났다. 경찰과 소방당국의 초기 파악에 따르면 시내버스 1대와 차량 6대, 오토바이 등이 연쇄적으로 충돌했다. 이 사고로 차량 운전자 중 1명이 심정지 상태로 발견되어 구조대의 응급 처치를 받으며 병원으로 옮겨졌다. 또한 현장에 있던 다른 탑승자 3명도 부상을 입고 인근 병원으로 분산 이송되어 집중 치료를 받고 있다. 다중 충돌의 여파로 도로변에 서 있던 신호등 2대가 심하게 부서져 도로 위로 쓰러지기도 했다. 사고 직후 현장 수습으로 인해 주변 도로가 극심하게 혼잡해지자 관할 영등포구청은 우회도로 이용을 안내했다. 구청 측은 재난 안내 문자를 통해 통행 불편을 알리고 운전자들에게 안전 운행을 각별히 당부했다. 현재 경찰과 소방당국은 현장 감식과 차량 블랙박스 분석 등을 통해 정확한 사고 경위를 파악하고 있다.",
+        "translation": "서울 영등포구의 한 번화한 도로에서 시내버스와 승용차 등이 잇따라 부딪치는 다중 추돌 사고가 발생했다.\nA multi-vehicle rear-end collision occurred on a busy road in Yeongdeungpo-gu, Seoul, where a city bus and passenger cars crashed into one another.\n\n이번 사고는 오늘 오후 1시 16분쯤 서울 영등포 청과시장 인근 도로를 지나던 차량들 사이에서 일어났다.\nThis accident occurred at around 1:16 p.m. today among vehicles passing along a road near the Yeongdeungpo Green Grocer Market in Seoul.\n\n경찰과 소방당국의 초기 파악에 따르면 시내버스 1대와 차량 6대, 오토바이 등이 연쇄적으로 충돌했다.\nAccording to early assessments by police and fire authorities, one city bus, six vehicles, and a motorcycle collided in a chain reaction.\n\n이 사고로 차량 운전자 중 1명이 심정지 상태로 발견되어 구조대의 응급 처치를 받으며 병원으로 옮겨졌다.\nDue to this accident, one of the vehicle drivers was found in cardiac arrest and rushed to a hospital while receiving emergency care from rescue workers.\n\n또한 현장에 있던 다른 탑승자 3명도 부상을 입고 인근 병원으로 분산 이송되어 집중 치료를 받고 있다.\nIn addition, three other occupants at the scene were injured and transported to nearby hospitals for intensive medical treatment.\n\n다중 충돌의 여파로 도로변에 서 있던 신호등 2대가 심하게 부서져 도로 위로 쓰러지기도 했다.\nAs an aftermath of the multi-vehicle crash, two roadside traffic lights were severely damaged and collapsed onto the roadway.\n\n사고 직후 현장 수습으로 인해 주변 도로가 극심하게 혼잡해지자 관할 영등포구청은 우회도로 이용을 안내했다.\nWhen nearby roads became heavily congested due to on-site cleanup right after the accident, the Yeongdeungpo-gu Office advised drivers to use detours.\n\n구청 측은 재난 안내 문자를 통해 통행 불편을 알리고 운전자들에게 안전 운행을 각별히 당부했다.\nThe district office notified citizens of traffic inconvenience via disaster alert text messages and particularly urged drivers to navigate safely.\n\n현재 경찰과 소방당국은 현장 감식과 차량 블랙박스 분석 등을 통해 정확한 사고 경위를 파악하고 있다.\nCurrently, police and fire authorities are investigating the exact circumstances of the accident through on-site forensic analysis and vehicle dashcam footage.",
+        "vocab": [
+            {
+                "word": "추돌하다",
+                "meaning": "to collide from behind, to rear-end",
+                "example_ko": "고속도로에서 달리던 승용차가 앞차를 [추돌하는] 사고가 발생했다.",
+                "example_en": "An accident occurred where a passenger car running on the highway rear-ended the car ahead."
+            },
+            {
+                "word": "심정지",
+                "meaning": "cardiac arrest",
+                "example_ko": "구급대원은 [심정지] 상태인 환자에게 심폐소생술을 빠르게 실시했다.",
+                "example_en": "The paramedic quickly performed CPR on the patient who was in cardiac arrest."
+            },
+            {
+                "word": "연쇄적",
+                "meaning": "consecutive, chain-reaction",
+                "example_ko": "작은 실수가 [연쇄적인] 문제로 이어져 결국 시험을 망쳤다.",
+                "example_en": "A small mistake led to a chain of problems and ultimately ruined the exam."
+            },
+            {
+                "word": "이송되다",
+                "meaning": "to be transferred, to be transported",
+                "example_ko": "사고로 다친 승객들은 구급차를 타고 인근 병원으로 [이송되었다].",
+                "example_en": "Passengers injured in the accident were transported by ambulance to a nearby hospital."
+            },
+            {
+                "word": "파손되다",
+                "meaning": "to be damaged, to be broken",
+                "example_ko": "택배 상자가 떨어지면서 안에 들어 있던 유리컵이 [파손되었다].",
+                "example_en": "As the delivery box dropped, the glass cup inside was damaged."
+            },
+            {
+                "word": "혼잡하다",
+                "meaning": "to be crowded, to be congested",
+                "example_ko": "퇴근 시간대의 지하철역은 사람들로 매우 [혼잡하다].",
+                "example_en": "Subway stations are very congested with people during evening rush hour."
+            },
+            {
+                "word": "우회도로",
+                "meaning": "detour, bypass road",
+                "example_ko": "고속도로 공사 구간을 피하기 위해 [우회도로]를 이용했다.",
+                "example_en": "I used a detour to avoid the highway construction section."
+            },
+            {
+                "word": "수습하다",
+                "meaning": "to clean up, to settle, to resolve",
+                "example_ko": "직원들은 지혜를 모아 위기 상황을 빠르게 [수습했다].",
+                "example_en": "The employees pooled their wisdom and quickly resolved the crisis situation."
+            },
+            {
+                "word": "각별히",
+                "meaning": "specially, particularly",
+                "example_ko": "환절기에는 감기에 걸리지 않도록 건강에 [각별히] 신경을 써야 한다.",
+                "example_en": "During seasonal transitions, you should pay particular attention to your health so you do not catch a cold."
+            },
+            {
+                "word": "경위",
+                "meaning": "details, circumstances, story",
+                "example_ko": "선생님은 학생들에게 다툼이 일어난 자세한 [경위를] 물어보았다.",
+                "example_en": "The teacher asked the students for the detailed circumstances of how the fight broke out."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-15",
+        "published_at": "2026-12-15 15:31",
+        "title": "엔비디아, 대중국 저사양 AI 칩 공급마저 전격 중단 통보",
+        "body": "미국 반도체 대기업 엔비디아가 중국 시장을 겨냥해 제작한 저사양 인공지능 칩의 공급을 전격 중단했다. 로이터 통신은 소식통을 인용해 엔비디아가 중국 고객사들에 제품 출하를 중단한다고 공식 통보했다고 보도했다. 출하가 중단된 제품은 L20과 RTX 프로 5000, 6000D 등 중국 수출용으로 맞춰진 4개 모델이다. 엔비디아는 내년 1분기에 출시할 예정이던 신제품 RTX 프로 5500의 이달 소규모 공급 계획도 모두 취소했다. 앞서 중국의 대표적인 IT 기업인 바이트댄스와 알리바바 등은 이 제품을 300만 장 넘게 대량 주문한 바 있다. 해당 주문 규모는 공식 정가 기준으로 무려 350억 달러, 우리 돈으로 약 46조 원에 달하는 수준이다. 이들 반도체는 미국 정부가 2022년 고성능 칩 수출을 금지한 이후 엔비디아가 규제를 피하기 위해 성능을 낮춰 만든 것이다. 그러나 최근 미국 정치권에서 첨단 기술의 대중국 유출 의혹을 제기하며 엔비디아를 향한 압박을 강화해 왔다. 젠슨 황 최고경영자와 회사가 초당적 견제를 받게 되자 결국 저사양 반도체의 공급마저 차단한 것으로 풀이된다.",
+        "translation": "미국 반도체 대기업 엔비디아가 중국 시장을 겨냥해 제작한 저사양 인공지능 칩의 공급을 전격 중단했다.\nAmerican semiconductor giant Nvidia abruptly halted supplies of low-spec artificial intelligence chips crafted for the Chinese market.\n\n로이터 통신은 소식통을 인용해 엔비디아가 중국 고객사들에 제품 출하를 중단한다고 공식 통보했다고 보도했다.\nReuters reported, citing sources, that Nvidia officially notified its Chinese clients that product shipments would be suspended.\n\n출하가 중단된 제품은 L20과 RTX 프로 5000, 6000D 등 중국 수출용으로 맞춰진 4개 모델이다.\nThe products whose shipments were halted are four models tailored for export to China, including the L20, RTX Pro 5000, and 6000D.\n\n엔비디아는 내년 1분기에 출시할 예정이던 신제품 RTX 프로 5500의 이달 소규모 공급 계획도 모두 취소했다.\nNvidia also canceled all plans for small-scale shipments this month of its new RTX Pro 5500, which had been scheduled for commercial launch in the first quarter of next year.\n\n앞서 중국의 대표적인 IT 기업인 바이트댄스와 알리바바 등은 이 제품을 300만 장 넘게 대량 주문한 바 있다.\nPreviously, leading Chinese tech firms such as ByteDance and Alibaba had placed massive orders exceeding 3 million units of this product.\n\n해당 주문 규모는 공식 정가 기준으로 무려 350억 달러, 우리 돈으로 약 46조 원에 달하는 수준이다.\nThe scale of these orders reached as much as 35 billion dollars at official list prices, equivalent to about 46 trillion Korean won.\n\n이들 반도체는 미국 정부가 2022년 고성능 칩 수출을 금지한 이후 엔비디아가 규제를 피하기 위해 성능을 낮춰 만든 것이다.\nThese chips were created by Nvidia with reduced performance to bypass regulations after the U.S. government banned exports of high-performance chips in 2022.\n\n그러나 최근 미국 정치권에서 첨단 기술의 대중국 유출 의혹을 제기하며 엔비디아를 향한 압박을 강화해 왔다.\nHowever, the U.S. political sphere has recently intensified pressure on Nvidia by raising suspicions of advanced technology leaks to China.\n\n젠슨 황 최고경영자와 회사가 초당적 견제를 받게 되자 결국 저사양 반도체의 공급마저 차단한 것으로 풀이된다.\nAs CEO Jensen Huang and his company faced bipartisan scrutiny, this move is interpreted as ultimately cutting off even the supply of low-specification chips.",
+        "vocab": [
+            {
+                "word": "전격",
+                "meaning": "sudden, surprise, lightning-fast",
+                "example_ko": "두 회사는 시장 경쟁력을 높이기 위해 [전격] 합병을 발표했다.",
+                "example_en": "The two companies announced a surprise merger to enhance market competitiveness."
+            },
+            {
+                "word": "사양",
+                "meaning": "specifications, specs",
+                "example_ko": "새로 출시된 노트북은 기존 제품보다 [사양]이 크게 개선되었다.",
+                "example_en": "The newly released laptop has significantly improved specifications compared to existing products."
+            },
+            {
+                "word": "출하",
+                "meaning": "shipment, forwarding goods",
+                "example_ko": "공장에서는 주문받은 전자 부품의 해외 [출하] 준비를 마쳤다.",
+                "example_en": "The factory completed preparations for the overseas shipment of ordered electronic components."
+            },
+            {
+                "word": "겨냥하다",
+                "meaning": "to target, to aim at",
+                "example_ko": "이번 스마트폰 광고는 젊은 소비자를 집중적으로 [겨냥하고] 있다.",
+                "example_en": "This smartphone advertisement is focused on targeting young consumers."
+            },
+            {
+                "word": "취소하다",
+                "meaning": "to cancel",
+                "example_ko": "비가 너무 많이 와서 주말 야외 공연을 [취소했다].",
+                "example_en": "Because it rained so heavily, they canceled the weekend outdoor performance."
+            },
+            {
+                "word": "대량",
+                "meaning": "large quantity, bulk",
+                "example_ko": "명절을 앞두고 마트에서 신선 식품을 [대량]으로 구입했다.",
+                "example_en": "Ahead of the holidays, I bought fresh food in bulk at the mart."
+            },
+            {
+                "word": "규제",
+                "meaning": "regulation, restriction",
+                "example_ko": "정부는 부동산 가격 안정을 위해 금융 [규제]를 강화했다.",
+                "example_en": "The government strengthened financial regulations to stabilize real estate prices."
+            },
+            {
+                "word": "유출",
+                "meaning": "leakage, spill, drain",
+                "example_ko": "개인정보의 외부 [유출]을 방지하기 위해 보안 시스템을 새로 설치했다.",
+                "example_en": "They installed a new security system to prevent external leaks of personal information."
+            },
+            {
+                "word": "초당적",
+                "meaning": "bipartisan, nonpartisan",
+                "example_ko": "여당과 야당은 국가적 재난 극복을 위해 [초당적인] 협력을 약속했다.",
+                "example_en": "The ruling and opposition parties promised bipartisan cooperation to overcome the national disaster."
+            },
+            {
+                "word": "견제",
+                "meaning": "check, containment, restraint",
+                "example_ko": "민주주의 국가에서는 권력의 집중을 막기 위한 상호 [견제]가 중요하다.",
+                "example_en": "In democratic nations, mutual checks and balances are important to prevent concentration of power."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-14",
         "published_at": "2026-12-14 18:27",
         "title": "한준호 행정안전부 장관 임명에 진보 진영에서도 비판 제기",

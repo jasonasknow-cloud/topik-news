@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-17",
+        "published_at": "2026-12-17 04:25",
+        "title": "권익위 \"한준호 장관, 중수청 수사 보고 없으면 회피 의무 없어\"",
+        "body": "국민권익위원회가 한준호 행정안전부 장관의 본인 관련 수사에 대한 신고 및 직무회피 의무 여부를 판단했다. 권익위는 한 장관이 중대범죄수사청으로부터 해당 사건을 보고받거나 지시하지 않는다면 신고나 회피 의무가 발생하지 않는다는 결론을 내렸다. 국회 정무위원회 소속 국민의힘 박준태 의원실의 질의에 권익위는 서면으로 이러한 입장을 전달했다. 앞서 한 장관은 인사청문 과정에서 학력 누락과 언론 보도 무마 청탁 의혹 등으로 중수청에 고발된 상태였다. 중수청법상 행안부 장관은 중수청장과 소속 직원을 지휘하고 감독할 권한을 지닌다. 이에 따라 직무관련자가 된 장관이 수사에 관여할 경우 14일 이내에 신고하고 직무회피를 신청해야 한다는 지적이 제기되었다. 그러나 권익위는 장관이 사건과 관련된 직무를 일절 수행하지 않는다면 이러한 의무가 부과되지 않는다고 해석했다. 한편 한 장관은 앞선 인사청문회에서 이해충돌 논란이 일자 기본 정보조차 보고받지 않겠다고 밝힌 바 있다.",
+        "translation": "국민권익위원회가 한준호 행정안전부 장관의 본인 관련 수사에 대한 신고 및 직무회피 의무 여부를 판단했다.\nThe Anti-Corruption and Civil Rights Commission has ruled on whether Minister of the Interior and Safety Han Jun-ho has an obligation to report and recuse himself regarding an investigation related to him.\n\n권익위는 한 장관이 중대범죄수사청으로부터 해당 사건을 보고받거나 지시하지 않는다면 신고나 회피 의무가 발생하지 않는다는 결론을 내렸다.\nThe commission concluded that the obligation to report or recuse does not arise as long as Minister Han does not receive reports on or give directives regarding the case from the Major Crimes Investigation Agency.\n\n국회 정무위원회 소속 국민의힘 박준태 의원실의 질의에 권익위는 서면으로 이러한 입장을 전달했다.\nThe commission delivered this stance in a written response to an inquiry from the office of Rep. Park Jun-tae of the People Power Party on the National Assembly's National Policy Committee.\n\n앞서 한 장관은 인사청문 과정에서 학력 누락과 언론 보도 무마 청탁 의혹 등으로 중수청에 고발된 상태였다.\nPreviously, Minister Han had been reported to the agency over allegations of omitting educational background details during the confirmation hearing process and soliciting the suppression of news reports.\n\n중수청법상 행안부 장관은 중수청장과 소속 직원을 지휘하고 감독할 권한을 지닌다.\nUnder the agency's governing act, the minister has the authority to direct and supervise the agency head and its staff.\n\n이에 따라 직무관련자가 된 장관이 수사에 관여할 경우 14일 이내에 신고하고 직무회피를 신청해야 한다는 지적이 제기되었다.\nAccordingly, concerns were raised that if the minister becomes a party of official interest and intervenes in the investigation, he must report it and request recusal within 14 days.\n\n그러나 권익위는 장관이 사건과 관련된 직무를 일절 수행하지 않는다면 이러한 의무가 부과되지 않는다고 해석했다.\nHowever, the commission interpreted that such an obligation is not imposed if the minister does not perform any official duties related to the case at all.\n\n한편 한 장관은 앞선 인사청문회에서 이해충돌 논란이 일자 기본 정보조차 보고받지 않겠다고 밝힌 바 있다.\nMeanwhile, Minister Han previously stated during his confirmation hearing that he would not receive even basic information following controversies over conflict of interest.",
+        "vocab": [
+            {
+                "word": "직무",
+                "meaning": "duty, official responsibilities",
+                "example_ko": "공무원은 자신의 [직무]를 성실하게 수행해야 합니다.",
+                "example_en": "Public officials must faithfully carry out their duties."
+            },
+            {
+                "word": "회피하다",
+                "meaning": "to avoid, to evade, to recuse",
+                "example_ko": "그는 곤란한 질문을 받자 답변을 [회피했다].",
+                "example_en": "He avoided answering when asked a difficult question."
+            },
+            {
+                "word": "관여하다",
+                "meaning": "to get involved, to participate in",
+                "example_ko": "그 일에는 더 이상 깊이 [관여하지] 않는 편이 좋습니다.",
+                "example_en": "It is better not to get deeply involved in that matter any further."
+            },
+            {
+                "word": "지휘하다",
+                "meaning": "to command, to direct",
+                "example_ko": "감독관이 현장 직원들을 안전하게 [지휘한다].",
+                "example_en": "The supervisor safely directs the on-site workers."
+            },
+            {
+                "word": "고발되다",
+                "meaning": "to be reported, to be accused",
+                "example_ko": "불법 행위를 저지른 업체가 경찰에 [고발되었다].",
+                "example_en": "The company that committed illegal acts was reported to the police."
+            },
+            {
+                "word": "수행하다",
+                "meaning": "to carry out, to perform",
+                "example_ko": "그녀는 새로운 과제를 성공적으로 [수행하고] 있다.",
+                "example_en": "She is successfully performing her new assignment."
+            },
+            {
+                "word": "누락",
+                "meaning": "omission",
+                "example_ko": "서류 제출 시 정보의 [누락]이 없는지 확인하세요.",
+                "example_en": "Please check that there are no omissions of information when submitting the documents."
+            },
+            {
+                "word": "부과되다",
+                "meaning": "to be imposed, to be levied",
+                "example_ko": "마감 기한을 넘기면 추가 요금이 [부과된다].",
+                "example_en": "An additional fee is imposed if you miss the deadline."
+            },
+            {
+                "word": "이해충돌",
+                "meaning": "conflict of interest",
+                "example_ko": "공직자는 업무 중 [이해충돌]이 생기지 않도록 주의해야 합니다.",
+                "example_en": "Public officials must be careful to avoid conflicts of interest during their work."
+            },
+            {
+                "word": "질의",
+                "meaning": "inquiry, questioning",
+                "example_ko": "발표가 끝난 후 청중의 [질의]가 이어졌습니다.",
+                "example_en": "After the presentation ended, questions from the audience followed."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-17",
+        "published_at": "2026-12-17 04:25",
+        "title": "서울시 내년 예산 55조 8천억여 원 확정…당초안보다 천억 원 증액",
+        "body": "서울시의 내년도 살림살이 규모가 시의회 의결을 거쳐 최종 확정되었다. 서울시의회는 본회의를 열고 서울시가 제출한 예산안보다 1,047억 원 늘어난 55조 8,492억 원 규모의 수정 예산안을 통과시켰다. 한편 서울시교육청의 내년도 예산은 당초 제출안에서 108억 원 감액된 11조 7,906억 원으로 결정되었다. 시의회는 이번 예산안 심사에서 천만 시민 각자의 삶을 세심하게 고려했다고 밝혔다. 임만균 서울시의회 의장은 예산이 시민 일상에 실질적으로 닿고 서울의 미래를 준비하는 데 바르게 쓰이도록 감시하겠다고 강조했다. 오세훈 서울시장 또한 시민의 소중한 혈세가 단 한 푼도 낭비되지 않도록 철저히 관리하겠다고 답했다. 이어 편성된 정책들이 시민의 일상에서 체감될 수 있도록 집행 전 과정을 꼼꼼히 살피겠다고 덧붙였다. 이번 예산 확정으로 서울시는 내년도 주요 시정 사업을 본격적으로 추진할 수 있게 되었다.",
+        "translation": "서울시의 내년도 살림살이 규모가 시의회 의결을 거쳐 최종 확정되었다.\nThe scale of Seoul's finances for next year has been finalized following a resolution by the city council.\n\n서울시의회는 본회의를 열고 서울시가 제출한 예산안보다 1,047억 원 늘어난 55조 8,492억 원 규모의 수정 예산안을 통과시켰다.\nThe Seoul Metropolitan Council held a plenary session and passed a revised budget plan of 55.8492 trillion won, an increase of 104.7 billion won from the proposal submitted by the Seoul Metropolitan Government.\n\n한편 서울시교육청의 내년도 예산은 당초 제출안에서 108억 원 감액된 11조 7,906억 원으로 결정되었다.\nMeanwhile, the Seoul Metropolitan Office of Education's budget for next year was set at 11.7906 trillion won, down 10.8 billion won from the initial submission.\n\n시의회는 이번 예산안 심사에서 천만 시민 각자의 삶을 세심하게 고려했다고 밝혔다.\nThe city council stated that it carefully considered the lives of each of the ten million citizens during this budget review.\n\n임만균 서울시의회 의장은 예산이 시민 일상에 실질적으로 닿고 서울의 미래를 준비하는 데 바르게 쓰이도록 감시하겠다고 강조했다.\nCouncil Chairman Lim Man-gyun emphasized that he would oversee the budget to ensure it substantially reaches citizens' daily lives and is properly spent to prepare for Seoul's future.\n\n오세훈 서울시장 또한 시민의 소중한 혈세가 단 한 푼도 낭비되지 않도록 철저히 관리하겠다고 답했다.\nSeoul Mayor Oh Se-hoon also responded that he would thoroughly manage the budget so that not a single penny of citizens' precious tax money is wasted.\n\n이어 편성된 정책들이 시민의 일상에서 체감될 수 있도록 집행 전 과정을 꼼꼼히 살피겠다고 덧붙였다.\nHe added that he would meticulously examine the entire execution process so that organized policies can be tangibly felt in citizens' daily lives.\n\n이번 예산 확정으로 서울시는 내년도 주요 시정 사업을 본격적으로 추진할 수 있게 되었다.\nWith this budget confirmation, Seoul is able to push forward in earnest with major municipal projects for the upcoming year.",
+        "vocab": [
+            {
+                "word": "살림살이",
+                "meaning": "household finances, housekeeping, budget management",
+                "example_ko": "물가가 오르면서 서민들의 [살림살이]가 더욱 팍팍해졌습니다.",
+                "example_en": "As prices rose, the financial situation of ordinary citizens became even tighter."
+            },
+            {
+                "word": "확정되다",
+                "meaning": "to be finalized, to be settled",
+                "example_ko": "다음 달부터 시작될 새로운 교육 일정이 드디어 [확정되었다].",
+                "example_en": "The new training schedule starting next month has finally been finalized."
+            },
+            {
+                "word": "의결하다",
+                "meaning": "to resolve, to decide by vote",
+                "example_ko": "위원회는 만장일치로 새 안건을 [의결했다].",
+                "example_en": "The committee unanimously resolved the new agenda item."
+            },
+            {
+                "word": "증액하다",
+                "meaning": "to increase an amount",
+                "example_ko": "회사는 연구 개발을 위한 지원금을 대폭 [증액했다].",
+                "example_en": "The company significantly increased funding for research and development."
+            },
+            {
+                "word": "감액되다",
+                "meaning": "to be reduced in amount",
+                "example_ko": "사업 계획이 축소되면서 관련 예산이 일부 [감액되었다].",
+                "example_en": "As the project plan was scaled down, the related budget was partially reduced."
+            },
+            {
+                "word": "혈세",
+                "meaning": "taxpayers' hard-earned money",
+                "example_ko": "공공 기관은 국민의 [혈세]를 아껴 써야 합니다.",
+                "example_en": "Public institutions must spend taxpayers' hard-earned money frugally."
+            },
+            {
+                "word": "낭비되다",
+                "meaning": "to be wasted",
+                "example_ko": "불필요한 지출로 소중한 자원이 [낭비되지] 않도록 해야 합니다.",
+                "example_en": "We must ensure that precious resources are not wasted on unnecessary expenses."
+            },
+            {
+                "word": "체감되다",
+                "meaning": "to be felt directly, to be perceived",
+                "example_ko": "날씨가 쌀쌀해지면서 겨울이 성큼 다가왔음이 [체감된다].",
+                "example_en": "As the weather gets chilly, it is felt directly that winter has arrived."
+            },
+            {
+                "word": "집행",
+                "meaning": "execution, enforcement",
+                "example_ko": "예산의 투명한 [집행]은 정부 신뢰의 기본입니다.",
+                "example_en": "Transparent execution of the budget is the foundation of public trust in the government."
+            },
+            {
+                "word": "추진하다",
+                "meaning": "to push ahead with, to promote",
+                "example_ko": "정부는 청년 일자리 확대를 위한 정책을 적극 [추진하고] 있습니다.",
+                "example_en": "The government is actively pushing ahead with policies to expand youth employment."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-17",
+        "published_at": "2026-12-17 04:25",
+        "title": "만취 운전자 반대 차로로 역주행해 4중 추돌…4명 부상",
+        "body": "만취 상태로 승용차를 몰다 역주행 사고를 낸 40대 남성이 경찰에 덜미를 잡혔다. 경기 김포경찰서는 특정범죄가중처벌법상 위험운전치상 혐의로 운전자 A씨를 입건할 방침이다. A씨는 어젯밤 11시 30분쯤 김포시 장기역사거리에서 음주운전을 하다 차량 석 대를 잇따라 들이받은 혐의를 받고 있다. 조사 결과 A씨는 교차로를 지나던 중 반대편 차로로 역주행해 신호 대기 중이던 차량을 1차로 들이받았다. 이후 충격으로 멈추지 못하고 인근에 있던 다른 차량 두 대를 연달아 추돌한 것으로 드러났다. 사고 당시 A씨의 혈중알코올농도는 면허 취소 수치에 해당하는 0.122%의 만취 상태였다. 이 사고로 상대 차량 운전자 등 총 네 명이 다쳐 병원으로 옮겨졌으나 다행히 생명에는 지장이 없는 상태다. 경찰은 일단 A씨를 귀가시켰으며 피해자 진술서와 진단서 등을 확보해 정확한 사고 경위를 조사할 계획이다.",
+        "translation": "만취 상태로 승용차를 몰다 역주행 사고를 낸 40대 남성이 경찰에 덜미를 잡혔다.\nA man in his 40s who caused a wrong-way crash while driving heavily intoxicated was caught by the police.\n\n경기 김포경찰서는 특정범죄가중처벌법상 위험운전치상 혐의로 운전자 A씨를 입건할 방침이다.\nThe Gimpo Police Station in Gyeonggi Province plans to book driver A on charges of causing injury through dangerous driving under the Act on the Aggravated Punishment of Specific Crimes.\n\nA씨는 어젯밤 11시 30분쯤 김포시 장기역사거리에서 음주운전을 하다 차량 석 대를 잇따라 들이받은 혐의를 받고 있다.\nA is accused of crashing into three vehicles in succession while drunk driving near the Janggi Station intersection in Gimpo at around 11:30 p.m. last night.\n\n조사 결과 A씨는 교차로를 지나던 중 반대편 차로로 역주행해 신호 대기 중이던 차량을 1차로 들이받았다.\nAccording to the investigation, A drove the wrong way into the oncoming lane while passing through an intersection and first crashed into a vehicle waiting for a traffic signal.\n\n이후 충격으로 멈추지 못하고 인근에 있던 다른 차량 두 대를 연달아 추돌한 것으로 드러났다.\nIt was revealed that he failed to stop from the impact and successively rear-ended two other nearby vehicles.\n\n사고 당시 A씨의 혈중알코올농도는 면허 취소 수치에 해당하는 0.122%의 만취 상태였다.\nAt the time of the accident, A was heavily intoxicated with a blood alcohol concentration of 0.122%, well within the threshold for license revocation.\n\n이 사고로 상대 차량 운전자 등 총 네 명이 다쳐 병원으로 옮겨졌으나 다행히 생명에는 지장이 없는 상태다.\nFour people in total, including drivers of the victim vehicles, sustained injuries and were taken to the hospital, but fortunately their lives are not in danger.\n\n경찰은 일단 A씨를 귀가시켰으며 피해자 진술서와 진단서 등을 확보해 정확한 사고 경위를 조사할 계획이다.\nThe police sent A home for the time being and plan to investigate the exact circumstances of the accident after securing victims' statements and medical certificates.",
+        "vocab": [
+            {
+                "word": "만취",
+                "meaning": "heavy intoxication, drunkenness",
+                "example_ko": "그는 어제 회식에서 [만취] 상태가 될 때까지 술을 마셨다.",
+                "example_en": "He drank yesterday at the team dinner until he was heavily intoxicated."
+            },
+            {
+                "word": "역주행하다",
+                "meaning": "to drive the wrong way",
+                "example_ko": "일방통행 도로에서 [역주행하는] 차량 때문에 큰 사고가 날 뻔했다.",
+                "example_en": "A serious accident almost occurred because of a vehicle driving the wrong way on a one-way street."
+            },
+            {
+                "word": "덜미를 잡히다",
+                "meaning": "to be caught red-handed, to be nabbed",
+                "example_ko": "지속해서 사기 행각을 벌이던 범인이 결국 경찰에 [덜미를 잡혔다].",
+                "example_en": "The criminal who had repeatedly carried out frauds was finally nabbed by the police."
+            },
+            {
+                "word": "방침",
+                "meaning": "policy, course of action",
+                "example_ko": "학교는 학생들의 안전을 최우선으로 하겠다는 [방침]을 정했습니다.",
+                "example_en": "The school established a policy to prioritize student safety above all else."
+            },
+            {
+                "word": "추돌하다",
+                "meaning": "to rear-end, to collide into",
+                "example_ko": "눈길에 미끄러진 승용차가 앞차를 뒤에서 [추돌했다].",
+                "example_en": "A car that slipped on the snowy road rear-ended the car in front."
+            },
+            {
+                "word": "교차로",
+                "meaning": "intersection, crossroads",
+                "example_ko": "복잡한 [교차로]에서는 보행자와 신호를 항상 조심해야 합니다.",
+                "example_en": "At a busy intersection, you must always watch out for pedestrians and traffic lights."
+            },
+            {
+                "word": "대기하다",
+                "meaning": "to wait, to stand by",
+                "example_ko": "승객들은 정류장에서 버스를 타기 위해 줄을 서서 [대기하고] 있다.",
+                "example_en": "Passengers are waiting in line at the stop to board the bus."
+            },
+            {
+                "word": "연달아",
+                "meaning": "consecutively, in a row",
+                "example_ko": "우리 팀은 중요한 경기에서 [연달아] 승리를 거두었습니다.",
+                "example_en": "Our team won consecutively in important matches."
+            },
+            {
+                "word": "지장",
+                "meaning": "hindrance, disruption, obstacle",
+                "example_ko": "감기 때문에 일상생활에 큰 [지장]을 받고 있습니다.",
+                "example_en": "My daily life is facing great disruption because of a cold."
+            },
+            {
+                "word": "경위",
+                "meaning": "details, circumstances of an event",
+                "example_ko": "담당자는 사건이 발생하게 된 [경위]를 차근차근 설명했다.",
+                "example_en": "The person in charge explained step-by-step the circumstances behind the incident."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-17",
+        "published_at": "2026-12-17 04:25",
+        "title": "프랑스, 15세 미만 청소년 SNS 금지법 내년 4월 시행 추진",
+        "body": "프랑스 정부가 15세 미만 청소년의 소셜미디어 이용을 제한하는 법안을 내년 4월부터 본격 시행할 계획이다. 프랑스 대통령실은 내년 4월 1일 시행을 목표로 관련 입법 절차를 서두르고 있다고 공식 발표했다. 에마뉘엘 마크롱 대통령은 청소년의 SNS 중독을 막는 정책을 주요 과제로 삼고 퇴임 전 완료를 바라고 있다. 앞서 프랑스 의회는 유사한 법안을 통과시켰으나 헌법위원회가 위헌 판단을 내려 한 차례 제동이 걸린 바 있다. 이에 프랑스 정부는 지적된 조항을 보완하여 새로운 법안 초안을 마련했다. 새 법안은 무한 스크롤이나 자동 영상 재생 등 중독을 유발하는 기능이 하나라도 있는 플랫폼을 규제 대상으로 규정한다. 또한 13세 미만 아동의 SNS 이용은 전면 금지하며 13세에서 15세 사이 청소년은 부모 동의가 있어야 이용할 수 있다. 이번 법안은 향후 유럽연합 차원의 아동 보호법이 발효되면 자국법 효력을 중단하는 일몰 조항도 포함하고 있다.",
+        "translation": "프랑스 정부가 15세 미만 청소년의 소셜미디어 이용을 제한하는 법안을 내년 4월부터 본격 시행할 계획이다.\nThe French government plans to enforce in earnest starting next April a bill restricting social media use by teenagers under the age of 15.\n\n프랑스 대통령실은 내년 4월 1일 시행을 목표로 관련 입법 절차를 서두르고 있다고 공식 발표했다.\nThe French presidential office officially announced that it is expediting related legislative procedures with the goal of implementation on April 1 next year.\n\n에마뉘엘 마크롱 대통령은 청소년의 SNS 중독을 막는 정책을 주요 과제로 삼고 퇴임 전 완료를 바라고 있다.\nPresident Emmanuel Macron has made policy preventing teenagers' social media addiction a key task and hopes for its completion before leaving office.\n\n앞서 프랑스 의회는 유사한 법안을 통과시켰으나 헌법위원회가 위헌 판단을 내려 한 차례 제동이 걸린 바 있다.\nPreviously, the French parliament passed a similar bill, but it was once halted after the Constitutional Council ruled it unconstitutional.\n\n이에 프랑스 정부는 지적된 조항을 보완하여 새로운 법안 초안을 마련했다.\nIn response, the French government prepared a new draft bill by amending the contested provisions.\n\n새 법안은 무한 스크롤이나 자동 영상 재생 등 중독을 유발하는 기능이 하나라도 있는 플랫폼을 규제 대상으로 규정한다.\nThe new bill designates platforms featuring even a single addiction-inducing feature, such as infinite scrolling or automatic video playback, as subject to regulation.\n\n또한 13세 미만 아동의 SNS 이용은 전면 금지하며 13세에서 15세 사이 청소년은 부모 동의가 있어야 이용할 수 있다.\nFurthermore, social media use by children under 13 will be entirely banned, while youth aged 13 to 15 will be allowed to use it only with parental consent.\n\n이번 법안은 향후 유럽연합 차원의 아동 보호법이 발효되면 자국법 효력을 중단하는 일몰 조항도 포함하고 있다.\nThis bill also includes a sunset clause suspending the domestic law's effect once a European Union-wide child protection act comes into force.",
+        "vocab": [
+            {
+                "word": "제한하다",
+                "meaning": "to restrict, to limit",
+                "example_ko": "도서관에서는 다른 사람들을 위해 통화 시간을 [제한하고] 있습니다.",
+                "example_en": "The library restricts phone call duration for the sake of others."
+            },
+            {
+                "word": "입법",
+                "meaning": "legislation, lawmaking",
+                "example_ko": "국회는 국민의 생활 안정을 위한 [입법] 활동에 힘쓰고 있습니다.",
+                "example_en": "The National Assembly is striving in legislative activities for the stability of citizens' livelihoods."
+            },
+            {
+                "word": "제동이 걸리다",
+                "meaning": "to be halted, to run into a snag",
+                "example_ko": "예기치 않은 반대로 인해 개발 사업에 잠시 [제동이 걸렸다].",
+                "example_en": "The development project was temporarily halted due to unexpected opposition."
+            },
+            {
+                "word": "보완하다",
+                "meaning": "to complement, to supplement, to remedy",
+                "example_ko": "우리는 부족한 점을 서로 [보완하며] 함께 프로젝트를 완성했다.",
+                "example_en": "We completed the project together, complementing each other's shortcomings."
+            },
+            {
+                "word": "초안",
+                "meaning": "draft",
+                "example_ko": "회의 전에 보고서의 [초안]을 먼저 검토해 주시기 바랍니다.",
+                "example_en": "Please review the draft of the report first before the meeting."
+            },
+            {
+                "word": "유발하다",
+                "meaning": "to induce, to trigger, to cause",
+                "example_ko": "스트레스는 두통과 소화불량을 [유발할] 수 있습니다.",
+                "example_en": "Stress can induce headaches and indigestion."
+            },
+            {
+                "word": "규제",
+                "meaning": "regulation, restriction",
+                "example_ko": "환경 보호를 위해 일회용품 사용에 대한 [규제]가 강화되고 있다.",
+                "example_en": "Regulations on the use of disposable items are being tightened for environmental protection."
+            },
+            {
+                "word": "전면",
+                "meaning": "full-scale, complete, all-out",
+                "example_ko": "공사 기간 동안 차량 통행이 [전면] 금지됩니다.",
+                "example_en": "Vehicle traffic is completely prohibited during the construction period."
+            },
+            {
+                "word": "발효되다",
+                "meaning": "to take effect, to come into force",
+                "example_ko": "양국 간에 체결된 새로운 무역 협정이 다음 달부터 [발효된다].",
+                "example_en": "The new trade agreement signed between the two countries takes effect next month."
+            },
+            {
+                "word": "효력",
+                "meaning": "effect, validity, legal force",
+                "example_ko": "서명이 빠진 계약서는 법적 [효력]을 갖지 못합니다.",
+                "example_en": "A contract lacking a signature does not have legal validity."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-16",
         "published_at": "2026-12-16 18:29",
         "title": "대통령 국정 지지율 취임 후 첫 20%대 기록…여권 수습 고심",

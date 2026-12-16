@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-16",
+        "published_at": "2026-12-16 13:16",
+        "title": "이재명 대통령, 국회에 장관 및 국정원장 후보자 청문보고서 재송부 요청",
+        "body": "이재명 대통령이 임웅순 외교부 장관 후보자와 강금실 국가정보원장 후보자, 홍익표 통일부 장관 후보자에 대한 인사청문경과보고서 재송부를 국회에 공식 요청했다. 청와대는 임 후보자의 보고서는 16일까지, 강 후보자와 홍 후보자의 보고서는 18일까지 보내 줄 것을 국회에 요청했다고 공지했다. 이에 앞서 국회에서는 세 후보자에 대한 인사청문경과보고서 채택 시한이 지난 15일로 만료되었다. 야당인 국민의힘은 대법원장 탄핵소추안 발의와 행정안전부 장관 임명 강행 등에 반발하여 청문보고서 채택을 전면 거부해 왔다. 현행 인사청문회법에 따르면 국회가 법정 시한 내에 청문보고서를 정부로 보내지 않을 경우, 대통령은 10일 이내의 범위를 정해 재송부를 요청할 수 있다. 만약 국회가 대통령이 지정한 재송부 기한까지 보고서를 제출하지 않으면, 대통령은 국회의 채택 절차 없이도 후보자를 장관으로 임명할 수 있다. 이에 따라 청와대의 이번 재송부 요청은 후보자 임명을 마무리하기 위한 법적 수순에 들어간 것으로 풀이된다. 여야 간의 대립이 지속되는 상황에서 후보자들에 대한 임명이 실제로 단행될지 정치권의 이목이 쏠리고 있다.",
+        "translation": "이재명 대통령이 임웅순 외교부 장관 후보자와 강금실 국가정보원장 후보자, 홍익표 통일부 장관 후보자에 대한 인사청문경과보고서 재송부를 국회에 공식 요청했다.\nPresident Lee Jae-myung officially requested the National Assembly to resend the confirmation hearing reports for Foreign Minister nominee Lim Woong-soon, National Intelligence Service Director nominee Kang Kum-sil, and Unification Minister nominee Hong Ihk-pyo.\n\n청와대는 임 후보자의 보고서는 16일까지, 강 후보자와 홍 후보자의 보고서는 18일까지 보내 줄 것을 국회에 요청했다고 공지했다.\nThe presidential office announced that it requested the National Assembly to send the report for nominee Lim by the 16th and the reports for nominees Kang and Hong by the 18th.\n\n이에 앞서 국회에서는 세 후보자에 대한 인사청문경과보고서 채택 시한이 지난 15일로 만료되었다.\nPrior to this, the deadline for the National Assembly to adopt the confirmation hearing reports for the three nominees expired on the 15th.\n\n야당인 국민의힘은 대법원장 탄핵소추안 발의와 행정안전부 장관 임명 강행 등에 반발하여 청문보고서 채택을 전면 거부해 왔다.\nThe opposition People Power Party has completely refused to adopt the hearing reports, protesting against the motion to impeach the Chief Justice of the Supreme Court and the push to appoint the Minister of the Interior and Safety.\n\n현행 인사청문회법에 따르면 국회가 법정 시한 내에 청문보고서를 정부로 보내지 않을 경우, 대통령은 10일 이내의 범위를 정해 재송부를 요청할 수 있다.\nAccording to the current Personnel Hearing Act, if the National Assembly fails to send the hearing reports to the government within the statutory deadline, the president may specify a period of up to 10 days and request their resubmission.\n\n만약 국회가 대통령이 지정한 재송부 기한까지 보고서를 제출하지 않으면, 대통령은 국회의 채택 절차 없이도 후보자를 장관으로 임명할 수 있다.\nIf the National Assembly does not submit the reports by the resubmission deadline designated by the president, the president can appoint the nominees without the Assembly's adoption process.\n\n이에 따라 청와대의 이번 재송부 요청은 후보자 임명을 마무리하기 위한 법적 수순에 들어간 것으로 풀이된다.\nAccordingly, the presidential office's latest resubmission request is interpreted as taking the legal steps to finalize the appointments of the nominees.\n\n여야 간의 대립이 지속되는 상황에서 후보자들에 대한 임명이 실제로 단행될지 정치권의 이목이 쏠리고 있다.\nAmid the ongoing confrontation between the ruling and opposition parties, the political sphere's attention is focused on whether the appointments of the nominees will actually be carried out.",
+        "vocab": [
+            {
+                "word": "공식",
+                "meaning": "official, formal",
+                "example_ko": "회사의 [공식] 입장은 내일 발표될 예정이다.",
+                "example_en": "The company's official position is scheduled to be announced tomorrow."
+            },
+            {
+                "word": "공지하다",
+                "meaning": "to announce, to notify",
+                "example_ko": "학교는 시험 일정을 학생들에게 미리 [공지했다].",
+                "example_en": "The school notified the students of the exam schedule in advance."
+            },
+            {
+                "word": "만료되다",
+                "meaning": "to expire",
+                "example_ko": "여권의 유효기간이 곧 [만료된다].",
+                "example_en": "The validity period of the passport will expire soon."
+            },
+            {
+                "word": "반발하다",
+                "meaning": "to resist, to oppose",
+                "example_ko": "주민들은 쓰레기 매립지 건설에 거세게 [반발했다].",
+                "example_en": "The residents strongly opposed the construction of the landfill."
+            },
+            {
+                "word": "거부하다",
+                "meaning": "to reject, to refuse",
+                "example_ko": "그는 건강이 좋지 않아 제안을 [거부했다].",
+                "example_en": "He refused the offer because of poor health."
+            },
+            {
+                "word": "법정",
+                "meaning": "statutory, legally designated",
+                "example_ko": "근로자는 [법정] 근로시간을 준수해야 한다.",
+                "example_en": "Workers must comply with the statutory working hours."
+            },
+            {
+                "word": "범위",
+                "meaning": "scope, range",
+                "example_ko": "이번 시험 [범위]는 교과서 1과부터 5과까지이다.",
+                "example_en": "The scope of this exam is from lesson 1 to lesson 5 of the textbook."
+            },
+            {
+                "word": "지정하다",
+                "meaning": "to designate, to specify",
+                "example_ko": "정부는 이곳을 보호구역으로 [지정했다].",
+                "example_en": "The government designated this area as a protected zone."
+            },
+            {
+                "word": "수순",
+                "meaning": "procedure, step",
+                "example_ko": "문제를 해결하기 위해 정해진 [수순]을 밟아야 한다.",
+                "example_en": "To solve the problem, one must follow the established procedure."
+            },
+            {
+                "word": "이목",
+                "meaning": "attention, public eye",
+                "example_ko": "그의 갑작스러운 발표에 사람들의 [이목]이 집중되었다.",
+                "example_en": "People's attention was focused on his sudden announcement."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-16",
+        "published_at": "2026-12-16 13:16",
+        "title": "인도네시아, 연말연시 대형 화물차 운행 제한…현지 기업 물류 부담 가중",
+        "body": "인도네시아 정부가 연말연시를 맞아 대형 화물차의 운행을 대폭 제한하면서 현지에 진출한 기업들의 부담이 커지고 있다. 인도네시아 교통부는 연말과 신년 연휴 기간의 도로 혼잡을 줄이고 교통사고를 예방하기 위해 특별 운행 제한 조치를 시행한다고 밝혔다. 이번 운행 제한은 오는 18일부터 다음 달 5일까지 총 19일간 인도네시아 전역의 주요 도로에서 집중적으로 실시된다. 제한 대상에는 3축 이상의 대형 화물차와 트레일러 연결 차량, 그리고 광물이나 건축자재를 운반하는 화물 차량 등이 포함된다. 다만 국민 생활과 직결된 유류나 주요 식료품 등 일상적인 필수품을 운송하는 차량은 이번 제한 대상에서 제외되었다. 인도네시아는 해마다 명절이나 연말에 화물차 운행을 규제해 왔으나, 이번에는 예년보다 한층 강화된 규제 기준을 제시했다. 특히 이전에는 야간 운행이 허용되었던 일반 도로에서도 24시간 내내 연속으로 운행이 금지되어 기업들의 우려가 커지고 있다. 이에 따라 인도네시아 현지에 생산 공장을 두고 제품을 수출하거나 공급하는 한국 제조기업들의 물류 차질이 불가피할 것으로 전망된다.",
+        "translation": "인도네시아 정부가 연말연시를 맞아 대형 화물차의 운행을 대폭 제한하면서 현지에 진출한 기업들의 부담이 커지고 있다.\nAs the Indonesian government sharply restricts the operation of large freight trucks for the year-end and New Year period, the burden on companies operating locally is growing.\n\n인도네시아 교통부는 연말과 신년 연휴 기간의 도로 혼잡을 줄이고 교통사고를 예방하기 위해 특별 운행 제한 조치를 시행한다고 밝혔다.\nIndonesia's Ministry of Transportation announced that it is implementing special driving restriction measures to reduce road congestion and prevent traffic accidents during the year-end and New Year holidays.\n\n이번 운행 제한은 오는 18일부터 다음 달 5일까지 총 19일간 인도네시아 전역의 주요 도로에서 집중적으로 실시된다.\nThis driving restriction will be implemented intensively on major roads across Indonesia for a total of 19 days from the 18th of this month to the 5th of next month.\n\n제한 대상에는 3축 이상의 대형 화물차와 트레일러 연결 차량, 그리고 광물이나 건축자재를 운반하는 화물 차량 등이 포함된다.\nThe restriction applies to large trucks with three or more axles, trailer-connected vehicles, and cargo vehicles transporting minerals or construction materials.\n\n다만 국민 생활과 직결된 유류나 주요 식료품 등 일상적인 필수품을 운송하는 차량은 이번 제한 대상에서 제외되었다.\nHowever, vehicles transporting daily necessities directly tied to public livelihood, such as oil and essential groceries, were excluded from this restriction.\n\n인도네시아는 해마다 명절이나 연말에 화물차 운행을 규제해 왔으나, 이번에는 예년보다 한층 강화된 규제 기준을 제시했다.\nIndonesia has restricted truck operations annually during major holidays and at the end of the year, but this time it introduced regulatory standards that are even stricter than in previous years.\n\n특히 이전에는 야간 운행이 허용되었던 일반 도로에서도 24시간 내내 연속으로 운행이 금지되어 기업들의 우려가 커지고 있다.\nIn particular, driving has been banned continuously for 24 hours even on general roads where night driving was previously permitted, raising concerns among businesses.\n\n이에 따라 인도네시아 현지에 생산 공장을 두고 제품을 수출하거나 공급하는 한국 제조기업들의 물류 차질이 불가피할 것으로 전망된다.\nAs a result, logistics disruptions are expected to be inevitable for South Korean manufacturing companies that operate production plants in Indonesia and export or supply products.",
+        "vocab": [
+            {
+                "word": "대폭",
+                "meaning": "drastically, sharply",
+                "example_ko": "회사는 직원의 복지 혜택을 [대폭] 늘리기로 했다.",
+                "example_en": "The company decided to drastically increase employee welfare benefits."
+            },
+            {
+                "word": "진출하다",
+                "meaning": "to advance into, to enter",
+                "example_ko": "많은 한국 기업들이 동남아 시장에 [진출하고] 있다.",
+                "example_en": "Many Korean companies are entering the Southeast Asian market."
+            },
+            {
+                "word": "예방하다",
+                "meaning": "to prevent",
+                "example_ko": "손을 자주 씻으면 감기를 [예방할] 수 있다.",
+                "example_en": "Washing your hands frequently can prevent colds."
+            },
+            {
+                "word": "전역",
+                "meaning": "entire area, throughout the region",
+                "example_ko": "전국 [전역]에 많은 비가 내릴 것으로 보인다.",
+                "example_en": "Heavy rain is expected throughout the entire country."
+            },
+            {
+                "word": "운반하다",
+                "meaning": "to transport, to carry",
+                "example_ko": "무거운 짐을 트럭으로 안전하게 [운반했다].",
+                "example_en": "We safely transported the heavy cargo by truck."
+            },
+            {
+                "word": "직결되다",
+                "meaning": "to be directly connected, to be directly linked",
+                "example_ko": "물가 상승은 서민들의 생활과 [직결된다].",
+                "example_en": "Rising prices are directly linked to the lives of ordinary citizens."
+            },
+            {
+                "word": "제외되다",
+                "meaning": "to be excluded",
+                "example_ko": "초등학생은 이번 관람료 할인 대상에서 [제외되었다].",
+                "example_en": "Elementary school students were excluded from this admission discount."
+            },
+            {
+                "word": "규제하다",
+                "meaning": "to regulate, to restrict",
+                "example_ko": "정부는 환경오염을 막기 위해 플라스틱 사용을 [규제하고] 있다.",
+                "example_en": "The government is regulating plastic use to prevent environmental pollution."
+            },
+            {
+                "word": "불가피하다",
+                "meaning": "to be inevitable, to be unavoidable",
+                "example_ko": "비행기 결항으로 여행 일정의 변경이 [불가피했다].",
+                "example_en": "A change in the travel schedule was inevitable due to the flight cancellation."
+            },
+            {
+                "word": "차질",
+                "meaning": "disruption, setback",
+                "example_ko": "갑작스러운 눈 때문에 배송 일정에 [차질]이 생겼다.",
+                "example_en": "A disruption occurred in the delivery schedule due to sudden snow."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-16",
+        "published_at": "2026-12-16 13:16",
+        "title": "정부, 6·25 전사자 발굴 유해 합동 봉안식 거행…\"국가 헌신에 세심한 예우 다할 것\"",
+        "body": "정부가 6·25 전쟁에서 나라를 지키다 숨진 호국영웅들의 넋을 기리는 발굴 유해 합동 봉안식을 엄숙하게 거행했다. 한성숙 국무총리는 16일 국립서울현충원에서 열린 봉안식에 참석하여 추모의 뜻을 담은 추모사를 낭독했다. 한 총리는 오늘날 국민들이 누리는 자유와 평화는 조국을 위해 목숨을 바친 용사들의 거룩한 희생 위에 세워진 것이라고 강조했다. 또한 국가를 위해 헌신한 유공자들과 그 가족들이 합당한 보상과 예우를 받을 수 있도록 보훈 정책을 세심하게 챙기겠다고 약속했다. 전쟁이 멈춘 지 70여 년이 흘렀으나 여전히 12만여 명의 전사자가 산과 들에 묻혀 가족의 품으로 돌아오지 못하고 있다. 정부는 올해 약 10만 명의 군 장병을 유해 발굴 작업에 투입하여 214구의 유해를 찾아내는 성과를 거두었다. 한 총리는 봉안식이 끝난 뒤에도 아직 신원이 확인되지 않은 영웅들의 이름을 찾는 노력을 멈추지 않겠다고 덧붙였다. 이를 위해 참전용사들의 생생한 증언과 전투 기록을 수집하고, 유가족들의 유전자 시료를 더욱 폭넓게 확보해 신원을 맞춰 나갈 계획이다.",
+        "translation": "정부가 6·25 전쟁에서 나라를 지키다 숨진 호국영웅들의 넋을 기리는 발굴 유해 합동 봉안식을 엄숙하게 거행했다.\nThe government solemnly held a joint enshrinement ceremony for excavated remains to honor the souls of patriotic heroes who died defending the country in the Korean War.\n\n한성숙 국무총리는 16일 국립서울현충원에서 열린 봉안식에 참석하여 추모의 뜻을 담은 추모사를 낭독했다.\nPrime Minister Han Seong-sook attended the enshrinement ceremony held at Seoul National Cemetery on the 16th and read a memorial address expressing remembrance.\n\n한 총리는 오늘날 국민들이 누리는 자유와 평화는 조국을 위해 목숨을 바친 용사들의 거룩한 희생 위에 세워진 것이라고 강조했다.\nPrime Minister Han emphasized that the freedom and peace enjoyed by the people today were built upon the noble sacrifices of soldiers who laid down their lives for their homeland.\n\n또한 국가를 위해 헌신한 유공자들과 그 가족들이 합당한 보상과 예우를 받을 수 있도록 보훈 정책을 세심하게 챙기겠다고 약속했다.\nShe also promised to attentively oversee veterans' policies so that individuals of meritorious service to the nation and their families can receive reasonable compensation and honors.\n\n전쟁이 멈춘 지 70여 년이 흘렀으나 여전히 12만여 명의 전사자가 산과 들에 묻혀 가족의 품으로 돌아오지 못하고 있다.\nAlthough more than 70 years have passed since the war ceased, approximately 120,000 fallen soldiers still remain buried in mountains and fields, unable to return to the arms of their families.\n\n정부는 올해 약 10만 명의 군 장병을 유해 발굴 작업에 투입하여 214구의 유해를 찾아내는 성과를 거두었다.\nThis year, the government deployed approximately 100,000 military service members to remain-excavation operations, achieving the result of uncovering 214 sets of remains.\n\n한 총리는 봉안식이 끝난 뒤에도 아직 신원이 확인되지 않은 영웅들의 이름을 찾는 노력을 멈추지 않겠다고 덧붙였다.\nPrime Minister Han added that even after the enshrinement ceremony concludes, efforts to find the names of heroes whose identities have not yet been confirmed will not stop.\n\n이를 위해 참전용사들의 생생한 증언과 전투 기록을 수집하고, 유가족들의 유전자 시료를 더욱 폭넓게 확보해 신원을 맞춰 나갈 계획이다.\nTo achieve this, the government plans to collect vivid testimonies and battle records from war veterans and secure DNA samples more extensively from bereaved families to match identities.",
+        "vocab": [
+            {
+                "word": "넋",
+                "meaning": "soul, spirit",
+                "example_ko": "사람들은 묵념을 올리며 순국선열의 [넋]을 위로했다.",
+                "example_en": "People comforted the souls of the patriotic martyrs by paying a silent tribute."
+            },
+            {
+                "word": "기리다",
+                "meaning": "to commemorate, to honor the memory of",
+                "example_ko": "우리는 나라를 위해 싸운 위인들의 뜻을 깊이 [기려야] 한다.",
+                "example_en": "We must deeply honor the intentions of the great figures who fought for the country."
+            },
+            {
+                "word": "엄숙하다",
+                "meaning": "to be solemn, to be grave",
+                "example_ko": "기념식은 매우 조용하고 [엄숙한] 분위기 속에서 진행되었다.",
+                "example_en": "The commemoration ceremony was conducted in a very quiet and solemn atmosphere."
+            },
+            {
+                "word": "거행하다",
+                "meaning": "to hold, to conduct a ceremony",
+                "example_ko": "학교 강당에서 졸업식이 성대하게 [거행되었다].",
+                "example_en": "The graduation ceremony was grandly held in the school auditorium."
+            },
+            {
+                "word": "거룩하다",
+                "meaning": "to be holy, to be sacred, to be noble",
+                "example_ko": "이웃을 구하고 숨진 청년의 [거룩한] 행동이 큰 감동을 주었다.",
+                "example_en": "The noble deed of the young man who died after saving his neighbor brought great emotion."
+            },
+            {
+                "word": "헌신하다",
+                "meaning": "to devote oneself, to dedicate oneself",
+                "example_ko": "그는 평생을 아픈 환자들을 치료하는 데 [헌신했다].",
+                "example_en": "He dedicated his entire life to treating sick patients."
+            },
+            {
+                "word": "합당하다",
+                "meaning": "to be reasonable, to be suitable, to be appropriate",
+                "example_ko": "노력한 사람에게는 그에 [합당한] 대가가 주어져야 한다.",
+                "example_en": "Appropriate compensation should be given to those who worked hard."
+            },
+            {
+                "word": "투입하다",
+                "meaning": "to deploy, to invest resources",
+                "example_ko": "화재를 진압하기 위해 수많은 소방관이 현장에 [투입되었다].",
+                "example_en": "Numerous firefighters were deployed to the scene to extinguish the fire."
+            },
+            {
+                "word": "신원",
+                "meaning": "identity",
+                "example_ko": "경찰은 발견된 유류품을 통해 피해자의 [신원]을 확인했다.",
+                "example_en": "The police confirmed the victim's identity through the discovered belongings."
+            },
+            {
+                "word": "확보하다",
+                "meaning": "to secure, to obtain",
+                "example_ko": "사업을 성공시키려면 충분한 예산을 [확보하는] 것이 중요하다.",
+                "example_en": "To make the project successful, it is important to secure a sufficient budget."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-16",
+        "published_at": "2026-12-16 13:16",
+        "title": "아마존 창업자 전 부인 매켄지 스콧, 美 식량구호단체에 1조 원대 통 큰 기부",
+        "body": "세계 최대 전자상거래 기업 아마존의 창업자 제프 베이조스와 이혼한 매켄지 스콧이 대규모 자선 기부를 이어가고 있다. 현지 언론에 따르면 스콧은 미국의 대표적인 식량 구호단체인 피딩 아메리카에 10억 7,500만 달러, 우리 돈으로 약 1조 4,400억 원을 기부했다. 피딩 아메리카의 최고경영자는 이번 기부금이 굶주림 없는 미국을 만들고 도움이 절실한 이웃을 지원하는 해법을 찾는 데 소중하게 쓰일 것이라고 밝혔다. 피딩 아메리카는 1960년대에 설립된 비영리 단체로, 미국 전역에서 푸드뱅크와 무료 급식소를 운영하며 취약계층을 돕고 있다. 이번에 전달된 기부금 중 10억 달러는 각 지역의 푸드뱅크에 골고루 배분되며, 나머지는 전국 본부 조직의 운영비로 쓰일 예정이다. 지난 2019년 이혼 합의금으로 아마존 지분을 넘겨받은 스콧은 지난 몇 년간 공격적인 기부 행보를 보이며 세계적인 주목을 받아 왔다. 실제로 스콧이 지난해까지 다양한 교육 기관과 비영리단체 등에 전달한 누적 기부액은 274억 달러, 한화 약 36조 7천억 원에 달한다. 스콧은 과거 자신의 재산을 사회에 환원하겠다고 약속하며 자신의 금고가 완전히 텅 빌 때까지 기부를 멈추지 않겠다는 뜻을 밝힌 바 있다.",
+        "translation": "세계 최대 전자상거래 기업 아마존의 창업자 제프 베이조스와 이혼한 매켄지 스콧이 대규모 자선 기부를 이어가고 있다.\nMacKenzie Scott, who divorced Jeff Bezos, founder of the world's largest e-commerce company Amazon, is continuing large-scale charitable donations.\n\n현지 언론에 따르면 스콧은 미국의 대표적인 식량 구호단체인 피딩 아메리카에 10억 7,500만 달러, 우리 돈으로 약 1조 4,400억 원을 기부했다.\nAccording to local media, Scott donated 1.075 billion dollars, approximately 1.44 trillion Korean won, to Feeding America, a leading food relief organization in the United States.\n\n피딩 아메리카의 최고경영자는 이번 기부금이 굶주림 없는 미국을 만들고 도움이 절실한 이웃을 지원하는 해법을 찾는 데 소중하게 쓰일 것이라고 밝혔다.\nThe chief executive officer of Feeding America stated that this donation will be valuably used to build a hunger-free America and find solutions to support neighbors in desperate need of help.\n\n피딩 아메리카는 1960년대에 설립된 비영리 단체로, 미국 전역에서 푸드뱅크와 무료 급식소를 운영하며 취약계층을 돕고 있다.\nFeeding America is a non-profit organization established in the 1960s that supports vulnerable populations by operating food banks and soup kitchens across the United States.\n\n이번에 전달된 기부금 중 10억 달러는 각 지역의 푸드뱅크에 골고루 배분되며, 나머지는 전국 본부 조직의 운영비로 쓰일 예정이다.\nOut of the donation delivered this time, one billion dollars will be evenly distributed to local food banks, while the remainder is slated to be used for the operating expenses of the national headquarters organization.\n\n지난 2019년 이혼 합의금으로 아마존 지분을 넘겨받은 스콧은 지난 몇 년간 공격적인 기부 행보를 보이며 세계적인 주목을 받아 왔다.\nHaving received a stake in Amazon as a divorce settlement in 2019, Scott has attracted global attention over the past few years by showing aggressive philanthropic moves.\n\n실제로 스콧이 지난해까지 다양한 교육 기관과 비영리단체 등에 전달한 누적 기부액은 274억 달러, 한화 약 36조 7천억 원에 달한다.\nIn fact, the cumulative donations Scott delivered to various educational institutions and non-profit organizations through last year reached 27.4 billion dollars, or approximately 36.7 trillion Korean won.\n\n스콧은 과거 자신의 재산을 사회에 환원하겠다고 약속하며 자신의 금고가 완전히 텅 빌 때까지 기부를 멈추지 않겠다는 뜻을 밝힌 바 있다.\nIn the past, Scott pledged to return her wealth to society and expressed her intention not to stop donating until her safe is completely empty.",
+        "vocab": [
+            {
+                "word": "자선",
+                "meaning": "charity, philanthropy",
+                "example_ko": "많은 유명 인사들이 연말을 맞아 [자선] 행사에 동참했다.",
+                "example_en": "Many celebrities joined the charity event for the year-end."
+            },
+            {
+                "word": "절실하다",
+                "meaning": "to be desperate, to be acute, to be urgent",
+                "example_ko": "가뭄이 극심하여 농가에 비가 [절실한] 상황이다.",
+                "example_en": "The drought is so severe that rain is urgently needed for farming households."
+            },
+            {
+                "word": "취약계층",
+                "meaning": "vulnerable social group, underprivileged class",
+                "example_ko": "정부는 겨울철 [취약계층]을 위한 난방비 지원을 늘렸다.",
+                "example_en": "The government increased heating cost support for vulnerable social groups during winter."
+            },
+            {
+                "word": "배분되다",
+                "meaning": "to be distributed, to be allocated",
+                "example_ko": "모금된 성금은 전국의 어려운 이웃들에게 공정하게 [배분되었다].",
+                "example_en": "The collected donations were fairly distributed to neighbors in need across the country."
+            },
+            {
+                "word": "지분",
+                "meaning": "stake, equity share",
+                "example_ko": "그는 회사의 성장에 기여한 공로로 [지분]의 일부를 받았다.",
+                "example_en": "He received a portion of the equity shares in recognition of his contribution to the company's growth."
+            },
+            {
+                "word": "행보",
+                "meaning": "moves, activities, footsteps",
+                "example_ko": "청년 창업가는 혁신적인 제품을 개발하며 거침없는 [행보를] 보였다.",
+                "example_en": "The young entrepreneur showed unstoppable moves by developing innovative products."
+            },
+            {
+                "word": "누적",
+                "meaning": "accumulation",
+                "example_ko": "끊임없는 연습이 [누적되어] 마침내 대회에서 우승을 차지했다.",
+                "example_en": "Endless practice accumulated, and he finally won the competition."
+            },
+            {
+                "word": "환원하다",
+                "meaning": "to return, to give back to society",
+                "example_ko": "기업은 이익의 일부를 사회에 장학금으로 [환원해야] 한다.",
+                "example_en": "Companies should give back part of their profits to society as scholarships."
+            },
+            {
+                "word": "금고",
+                "meaning": "safe, vault",
+                "example_ko": "귀중한 문서와 보석은 비밀번호가 걸린 [금고에] 보관되어 있다.",
+                "example_en": "Valuable documents and jewelry are stored in a password-protected safe."
+            },
+            {
+                "word": "텅 비다",
+                "meaning": "to be completely empty, to become completely vacant",
+                "example_ko": "가족들이 모두 여행을 떠나자 집안이 [텅 비었다].",
+                "example_en": "When all the family members left for a trip, the house was completely empty."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-16",
         "published_at": "2026-12-16 00:21",
         "title": "영남대 총학생회 대법원장 탄핵 규탄 집회…한동훈 의원 현장서 봉변",
         "body": "조희대 대법원장에 대한 탄핵소추안이 국회를 통과한 이후 대학가를 중심으로 반발 움직임이 확산하고 있다. 경북 경산에 위치한 영남대학교 총학생회는 학생들과 함께 거리로 나와 대법원장 탄핵을 규탄하는 집회를 개최했다. 학생들은 도로를 메운 채 법치주의 확립을 외치며 탄핵소추의 부당성을 주장했다. 총학생회 측은 이번 탄핵이 삼권분립 원칙에 어긋나며 사법부의 독립을 심각하게 위협한다고 강조했다. 또한 탄핵은 헌정질서를 지키기 위한 최후의 수단이어야 하며 정치적 우위를 차지하기 위한 도구가 되어서는 안 된다고 밝혔다. 한편 이날 집회 현장에 무소속 한동훈 의원이 예고 없이 방문하면서 큰 소동이 벌어졌다. 일부 시민들이 한 의원의 방문에 거세게 항의하는 과정에서 70대 여성이 물건이 든 천 가방을 휘둘렀다. 한 의원은 눈 부위를 맞아 주저앉았으나 다행히 큰 부상을 입지는 않은 것으로 알려졌다. 한 의원은 소통망을 통해 힘들어도 함께 가겠다는 입장을 밝혔으며, 경찰은 가방을 휘두른 여성을 상대로 정확한 경위를 조사하고 있다.",

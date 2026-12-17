@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-18",
+        "published_at": "2026-12-18 00:45",
+        "title": "대법원장 탄핵 소추 둘러싸고 부산 대학가에서 찬반 논쟁 격화",
+        "body": "국회에서 조희대 대법원장에 대한 탄핵소추안이 가결된 이후 대학가에서도 찬반 논쟁이 가열되고 있다. 부산대학교 재학생과 동문 일부는 부산대 정문 앞에서 기자회견을 열고 대법원장의 파면을 강력히 촉구했다. 이들은 대법원장이 내란 사태에 침묵하고 동조함으로써 과거 청산을 방해했다고 비판했다. 또한 지난 대선에 개입하여 사법부의 정치적 중립성을 훼손했다고 주장했다. 반면에 부산 지역 10개 대학 총학생회는 탄핵소추안 가결에 반대하는 시국선언문을 잇달아 발표했다. 총학생회 측은 이번 탄핵 소추가 사법부의 독립성을 흔들고 헌법이 정한 삼권분립 원칙을 훼손할 수 있다고 우려했다. 이처럼 사법부 수장을 둘러싼 정치권의 갈등이 대학가로 번지면서 청년층 내부에서도 치열한 공방이 이어지는 모습이다. 전문가들은 사법부에 대한 신뢰 회복과 민주적 절차의 존중이 무엇보다 중요한 시점이라고 지적한다.",
+        "translation": "국회에서 조희대 대법원장에 대한 탄핵소추안이 가결된 이후 대학가에서도 찬반 논쟁이 가열되고 있다.\nFollowing the passage of the impeachment motion against Supreme Court Chief Justice Cho Hee-dae in the National Assembly, debates over its pros and cons are heating up in university communities as well.\n\n부산대학교 재학생과 동문 일부는 부산대 정문 앞에서 기자회견을 열고 대법원장의 파면을 강력히 촉구했다.\nSome current students and alumni of Pusan National University held a press conference in front of the main gate and strongly urged the dismissal of the Chief Justice.\n\n이들은 대법원장이 내란 사태에 침묵하고 동조함으로써 과거 청산을 방해했다고 비판했다.\nThey criticized the Chief Justice, saying he hindered the resolution of past misdeeds by remaining silent on and siding with the insurrection.\n\n또한 지난 대선에 개입하여 사법부의 정치적 중립성을 훼손했다고 주장했다.\nThey also claimed that he undermined the political neutrality of the judiciary by interfering in the last presidential election.\n\n반면에 부산 지역 10개 대학 총학생회는 탄핵소추안 가결에 반대하는 시국선언문을 잇달아 발표했다.\nOn the other hand, student councils from 10 universities in the Busan area successively issued declarations on the state of affairs opposing the passage of the impeachment motion.\n\n총학생회 측은 이번 탄핵 소추가 사법부의 독립성을 흔들고 헌법이 정한 삼권분립 원칙을 훼손할 수 있다고 우려했다.\nThe student councils expressed concern that this impeachment prosecution could shake the independence of the judiciary and damage the principle of the separation of powers established by the Constitution.\n\n이처럼 사법부 수장을 둘러싼 정치권의 갈등이 대학가로 번지면서 청년층 내부에서도 치열한 공방이 이어지는 모습이다.\nAs the political conflict surrounding the head of the judiciary spreads to college campuses, fierce debates are continuing among the younger generation.\n\n전문가들은 사법부에 대한 신뢰 회복과 민주적 절차의 존중이 무엇보다 중요한 시점이라고 지적한다.\nExperts point out that this is a critical time when restoring trust in the judiciary and respecting democratic procedures are more important than anything else.",
+        "vocab": [
+            {
+                "word": "탄핵",
+                "meaning": "impeachment",
+                "example_ko": "국회는 부정을 저지른 공직자에 대해 [탄핵]을 논의하기 시작했다.",
+                "example_en": "The National Assembly began discussing the impeachment of an official who committed corruption."
+            },
+            {
+                "word": "가결되다",
+                "meaning": "to be passed, to be approved",
+                "example_ko": "새로운 예산안이 국회 본회의에서 원안대로 [가결되었다].",
+                "example_en": "The new budget bill was approved in its original form at the National Assembly plenary session."
+            },
+            {
+                "word": "파면",
+                "meaning": "dismissal, removal from office",
+                "example_ko": "법관의 중대한 잘못이 밝혀져 [파면] 조치가 내려졌다.",
+                "example_en": "The judge's serious misconduct was revealed, and a measure of dismissal was handed down."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, to demand",
+                "example_ko": "시민들은 정부에 물가 안정을 위한 대책을 [촉구했다].",
+                "example_en": "Citizens urged the government to take measures to stabilize prices."
+            },
+            {
+                "word": "동조하다",
+                "meaning": "to agree with, to align with",
+                "example_ko": "많은 직원이 그의 의견에 [동조하며] 고개를 끄덕였다.",
+                "example_en": "Many employees nodded, agreeing with his opinion."
+            },
+            {
+                "word": "사법부",
+                "meaning": "judiciary",
+                "example_ko": "[사법부]는 법률에 따라 공정하게 재판을 진행해야 한다.",
+                "example_en": "The judiciary must conduct trials fairly in accordance with the law."
+            },
+            {
+                "word": "중립성",
+                "meaning": "neutrality",
+                "example_ko": "언론은 어떤 정치 세력에도 치우치지 않고 [중립성]을 지켜야 한다.",
+                "example_en": "The media must maintain neutrality without leaning toward any political faction."
+            },
+            {
+                "word": "훼손하다",
+                "meaning": "to damage, to undermine",
+                "example_ko": "거짓 소문은 다른 사람의 명예를 크게 [훼손할] 수 있다.",
+                "example_en": "False rumors can significantly damage another person's reputation."
+            },
+            {
+                "word": "삼권분립",
+                "meaning": "separation of powers",
+                "example_ko": "민주주의 국가에서는 권력 집중을 막기 위해 [삼권분립]을 철저히 지킨다.",
+                "example_en": "In democratic nations, the separation of powers is strictly observed to prevent the concentration of power."
+            },
+            {
+                "word": "공방",
+                "meaning": "argument, offensive and defensive battle",
+                "example_ko": "여당과 야당은 새로운 법안을 두고 치열한 [공방]을 벌였다.",
+                "example_en": "The ruling and opposition parties engaged in a fierce battle of arguments over the new bill."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-18",
+        "published_at": "2026-12-18 00:45",
+        "title": "유럽중앙은행, 올해 세 번째 금리 인상 단행…물가 안정 장기화 전망",
+        "body": "유럽중앙은행(ECB)이 기준금리를 0.25%포인트 인상하며 올해 들어 세 번째 긴축 조치를 단행했다. 이번 결정에 따라 유로존의 정책 예금금리는 연 2.75%로 올랐다. 유럽중앙은행은 최근 에너지 가격의 충격이 예상보다 길어지면서 물가 상승 압력이 여전히 크다고 설명했다. 지난 10월 유로존 소비자물가 상승률은 4.0%까지 치솟았으며 최근 3.7%로 소폭 둔화했으나 목표치인 2.0%를 크게 웃돌고 있다. 이에 따라 중앙은행은 올해와 내년 물가상승률 전망치를 모두 3.1%로 높여 잡았다. 또한 근원 소비자물가 역시 높은 수준을 유지할 것으로 보여 인플레이션이 쉽게 잡히지 않을 것으로 내다봤다. 크리스틴 라가르드 총재는 기자회견에서 물가가 목표치인 2.0%에 도달하는 시기가 2029년까지 늦춰질 수 있다고 밝혔다. 전문가들은 에너지 비용 상승의 파급 효과가 식료품과 서비스 가격으로 번지면서 고물가와 금리 부담이 유럽 경제에 상당 기간 이어질 것으로 전망하고 있다.",
+        "translation": "유럽중앙은행(ECB)이 기준금리를 0.25%포인트 인상하며 올해 들어 세 번째 긴축 조치를 단행했다.\nThe European Central Bank (ECB) raised its benchmark interest rate by 0.25 percentage points, taking its third tightening measure of this year.\n\n이번 결정에 따라 유로존의 정책 예금금리는 연 2.75%로 올랐다.\nFollowing this decision, the eurozone's policy deposit rate rose to 2.75% per year.\n\n유럽중앙은행은 최근 에너지 가격의 충격이 예상보다 길어지면서 물가 상승 압력이 여전히 크다고 설명했다.\nThe European Central Bank explained that inflationary pressure remains significant as the recent energy price shock lasts longer than expected.\n\n지난 10월 유로존 소비자물가 상승률은 4.0%까지 치솟았으며 최근 3.7%로 소폭 둔화했으나 목표치인 2.0%를 크게 웃돌고 있다.\nThe eurozone's consumer inflation rate surged to 4.0% last October, and although it slightly eased to 3.7% recently, it significantly exceeds the 2.0% target.\n\n이에 따라 중앙은행은 올해와 내년 물가상승률 전망치를 모두 3.1%로 높여 잡았다.\nAccordingly, the central bank revised upward its inflation forecasts for both this year and next year to 3.1%.\n\n또한 근원 소비자물가 역시 높은 수준을 유지할 것으로 보여 인플레이션이 쉽게 잡히지 않을 것으로 내다봤다.\nFurthermore, it predicted that inflation would not be easily contained, as core consumer prices are also expected to remain at high levels.\n\n크리스틴 라가르드 총재는 기자회견에서 물가가 목표치인 2.0%에 도달하는 시기가 2029년까지 늦춰질 수 있다고 밝혔다.\nPresident Christine Lagarde stated at a press conference that the timing for inflation to reach the 2.0% target could be delayed until 2029.\n\n전문가들은 에너지 비용 상승의 파급 효과가 식료품과 서비스 가격으로 번지면서 고물가와 금리 부담이 유럽 경제에 상당 기간 이어질 것으로 전망하고 있다.\nExperts predict that high prices and interest rate burdens will persist in the European economy for a considerable period as the ripple effects of rising energy costs spread to grocery and service prices.",
+        "vocab": [
+            {
+                "word": "단행하다",
+                "meaning": "to carry out, to implement decisively",
+                "example_ko": "정부는 경제 위기를 극복하기 위해 파격적인 구조 조정을 [단행했다].",
+                "example_en": "The government carried out sweeping restructuring to overcome the economic crisis."
+            },
+            {
+                "word": "긴축",
+                "meaning": "tightening, austerity",
+                "example_ko": "중앙은행의 통화 [긴축] 정책으로 인해 대출 금리가 상승했다.",
+                "example_en": "Loan interest rates increased due to the central bank's monetary tightening policy."
+            },
+            {
+                "word": "둔화하다",
+                "meaning": "to slow down",
+                "example_ko": "수출 감소로 인해 이번 분기 경제 성장세가 크게 [둔화했다].",
+                "example_en": "Economic growth slowed significantly this quarter due to declining exports."
+            },
+            {
+                "word": "웃돌다",
+                "meaning": "to exceed, to be higher than",
+                "example_ko": "올해 기업 매출이 전문가들의 예상치를 훨씬 [웃돌았다].",
+                "example_en": "The company's sales this year far exceeded experts' expectations."
+            },
+            {
+                "word": "전망치",
+                "meaning": "forecast figure, projected estimate",
+                "example_ko": "연구소는 올해 물가 상승률 [전망치를] 기존보다 상향 조정했다.",
+                "example_en": "The research institute revised its inflation forecast upward from the previous estimate."
+            },
+            {
+                "word": "근원",
+                "meaning": "core, origin, source",
+                "example_ko": "변동성이 큰 항목을 뺀 [근원] 물가가 여전히 높은 편이다.",
+                "example_en": "Core inflation, which excludes volatile items, is still on the higher side."
+            },
+            {
+                "word": "내다보다",
+                "meaning": "to predict, to foresee",
+                "example_ko": "많은 학자가 내년에도 반도체 시장이 호황을 누릴 것으로 [내다봤다].",
+                "example_en": "Many scholars predicted that the semiconductor market would enjoy a boom next year as well."
+            },
+            {
+                "word": "파급",
+                "meaning": "spread, ripple effect",
+                "example_ko": "원자재 가격의 인상은 전반적인 물가 상승으로 [파급]될 위험이 있다.",
+                "example_en": "The hike in raw material prices risks spreading into an overall increase in prices."
+            },
+            {
+                "word": "도달하다",
+                "meaning": "to reach, to arrive at",
+                "example_ko": "마라톤 선수는 오랜 훈련 끝에 마침내 결승점에 [도달했다].",
+                "example_en": "The marathon runner finally reached the finish line after prolonged training."
+            },
+            {
+                "word": "상당하다",
+                "meaning": "to be considerable, to be substantial",
+                "example_ko": "물가 상승으로 인해 일반 가계가 느끼는 경제적 부담이 [상당하다].",
+                "example_en": "The economic burden felt by ordinary households due to inflation is considerable."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-18",
+        "published_at": "2026-12-18 00:45",
+        "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+        "body": "공소청 사건심의위원회가 '홈플러스 사태'와 관련해 MBK파트너스 김병주 회장을 재판에 넘길 것을 권고했다. 서울광역공소청 사건심의위는 신청인과 주임검사의 진술을 종합적으로 검토한 뒤 김 회장에 대해 '공소제기' 의견으로 의결했다. 김 회장 등 경영진은 홈플러스의 신용등급이 떨어질 가능성을 미리 알고 있으면서도 이를 투자자들에게 숨겼다는 혐의를 받고 있다. 이들은 신용 악화 사실을 숨긴 채 820억 원 규모의 전자단기사채를 발행해 투자자들에게 큰 손해를 끼쳤다는 비판을 받는다. 공소청법에 따르면 담당 검사는 심의위원회의 권고 의견을 존중해야 하지만 법적인 강제 구속력은 없다. 그러나 피해 규모가 크고 사회적 논란이 확산한 만큼 검찰의 최종 기소 여부에 관심이 집중되고 있다. 피해 투자자들은 대규모 손실을 유발한 경영진에 대해 엄중한 법적 책임을 물어야 한다고 목소리를 높이고 있다. 이번 심의위 결정이 향후 검찰 수사와 기소 판단에 어떤 영향을 미칠지 주목된다.",
+        "translation": "공소청 사건심의위원회가 '홈플러스 사태'와 관련해 MBK파트너스 김병주 회장을 재판에 넘길 것을 권고했다.\nThe Prosecution Office Case Deliberation Committee recommended that MBK Partners Chairman Kim Byung-joo be put on trial in connection with the 'Homeplus incident.'\n\n서울광역공소청 사건심의위는 신청인과 주임검사의 진술을 종합적으로 검토한 뒤 김 회장에 대해 '공소제기' 의견으로 의결했다.\nThe Seoul Metropolitan Prosecution Office Case Deliberation Committee decided on an opinion of 'filing an indictment' against Chairman Kim after comprehensively reviewing the statements of the applicant and the chief prosecutor.\n\n김 회장 등 경영진은 홈플러스의 신용등급이 떨어질 가능성을 미리 알고 있으면서도 이를 투자자들에게 숨겼다는 혐의를 받고 있다.\nChairman Kim and other executives are accused of concealing from investors the possibility that Homeplus's credit rating would drop, despite being aware of it in advance.\n\n이들은 신용 악화 사실을 숨긴 채 820억 원 규모의 전자단기사채를 발행해 투자자들에게 큰 손해를 끼쳤다는 비판을 받는다.\nThey face criticism for causing significant financial harm to investors by issuing 820 billion won worth of electronic short-term bonds while concealing the deteriorating credit status.\n\n공소청법에 따르면 담당 검사는 심의위원회의 권고 의견을 존중해야 하지만 법적인 강제 구속력은 없다.\nAccording to the Prosecution Office Act, the prosecutor in charge must respect the advisory opinions of the deliberation committee, but they have no legally binding effect.\n\n그러나 피해 규모가 크고 사회적 논란이 확산한 만큼 검찰의 최종 기소 여부에 관심이 집중되고 있다.\nHowever, because the scale of damage is extensive and public controversy has widened, attention is heavily focused on whether prosecutors will ultimately indict him.\n\n피해 투자자들은 대규모 손실을 유발한 경영진에 대해 엄중한 법적 책임을 물어야 한다고 목소리를 높이고 있다.\nThe victimized investors are raising their voices, demanding that strict legal accountability be imposed on the management that caused massive losses.\n\n이번 심의위 결정이 향후 검찰 수사와 기소 판단에 어떤 영향을 미칠지 주목된다.\nAttention is being drawn to what impact this committee decision will have on future prosecution investigations and indictment rulings.",
+        "vocab": [
+            {
+                "word": "권고하다",
+                "meaning": "to recommend, to advise",
+                "example_ko": "의사는 과로한 환자에게 며칠 동안 충분히 쉴 것을 [권고했다].",
+                "example_en": "The doctor recommended that the overworked patient rest sufficiently for a few days."
+            },
+            {
+                "word": "진술",
+                "meaning": "statement, testimony",
+                "example_ko": "목격자는 경찰서에 출석해 사고 당시 상황에 대해 상세히 [진술했다].",
+                "example_en": "The witness appeared at the police station and testified in detail about the circumstances at the time of the accident."
+            },
+            {
+                "word": "공소",
+                "meaning": "indictment, public prosecution",
+                "example_ko": "검찰은 증거가 충분하다고 판단하여 피의자에 대해 [공소를] 제기했다.",
+                "example_en": "Judging that there was sufficient evidence, the prosecution filed an indictment against the suspect."
+            },
+            {
+                "word": "의결하다",
+                "meaning": "to pass a resolution, to decide by vote",
+                "example_ko": "이사회는 새로운 대표이사를 선임하는 안건을 만장일치로 [의결했다].",
+                "example_en": "The board of directors unanimously passed a resolution to appoint a new CEO."
+            },
+            {
+                "word": "혐의",
+                "meaning": "suspicion, charge, allegation",
+                "example_ko": "회사의 공금을 가로챈 [혐의로] 부장이 경찰 조사를 받게 되었다.",
+                "example_en": "The manager came under police investigation on allegations of embezzling company funds."
+            },
+            {
+                "word": "발행하다",
+                "meaning": "to issue, to publish",
+                "example_ko": "자금이 부족해진 회사는 시설 투자를 위해 새로운 채권을 [발행했다].",
+                "example_en": "Running low on funds, the company issued new bonds for facility investment."
+            },
+            {
+                "word": "구속력",
+                "meaning": "binding force, legal binding power",
+                "example_ko": "이 합의안은 권고 수준일 뿐 법적인 [구속력을] 가지지는 않는다.",
+                "example_en": "This agreement is merely at an advisory level and does not carry legally binding force."
+            },
+            {
+                "word": "기소",
+                "meaning": "prosecution, indictment",
+                "example_ko": "증거가 부족하여 검찰은 피의자를 [기소하지] 않고 풀어주었다.",
+                "example_en": "Lacking evidence, the prosecution released the suspect without indicting him."
+            },
+            {
+                "word": "유발하다",
+                "meaning": "to cause, to trigger",
+                "example_ko": "스트레스와 수면 부족은 잦은 두통을 [유발할] 수 있다.",
+                "example_en": "Stress and lack of sleep can cause frequent headaches."
+            },
+            {
+                "word": "엄중하다",
+                "meaning": "to be strict, to be severe, to be grave",
+                "example_ko": "국민의 생명을 위협하는 범죄에 대해서는 [엄중한] 처벌이 내려져야 한다.",
+                "example_en": "Severe punishment must be handed down for crimes that endanger the lives of citizens."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-18",
+        "published_at": "2026-12-18 00:45",
+        "title": "미국 상무장관, 대중국 반도체 기술 통제 대폭 강화 선언",
+        "body": "하워드 러트닉 미국 상무장관이 첨단 반도체 기술의 대중국 유출을 막기 위해 통제 조치를 전례 없이 강화하겠다고 선언했다. 러트닉 장관은 연방 상원 은행위원회 청문회에 출석해 국가안보를 둘러싼 수출통제 부실 비판을 적극 반박했다. 그는 미국의 핵심 기술이 경쟁국으로 빠져나가지 않도록 규정과 법 집행을 이전 행정부보다 훨씬 엄격하게 적용하고 있다고 강조했다. 실제로 수출통제 위반에 따른 벌금 부과액은 2024년 1,600만 달러에서 최근 3억 2,400만 달러로 20배 이상 급증했다. 또한 상무부 산하 산업안보국을 통해 미국 기술을 밀반출하는 행위에 대해 강력한 법적 책임을 묻겠다고 경고했다. 이번 청문회는 엔비디아의 첨단 인공지능 칩이 중국으로 흘러 들어갔다는 의혹이 제기되면서 규제 실태를 점검하기 위해 열렸다. 러트닉 장관은 기술 유출을 막는 동시에 미국 내 반도체 공급망을 재구축하는 일이 가장 중요한 국가적 과제라고 역설했다. 다만 미중 관계가 첨단기술 경쟁에서 비롯된 갈등으로 과도하게 번지지 않도록 신중히 관리하겠다는 입장도 함께 덧붙였다.",
+        "translation": "하워드 러트닉 미국 상무장관이 첨단 반도체 기술의 대중국 유출을 막기 위해 통제 조치를 전례 없이 강화하겠다고 선언했다.\nU.S. Commerce Secretary Howard Lutnick declared that control measures would be strengthened like never before to prevent the leakage of advanced semiconductor technology to China.\n\n러트닉 장관은 연방 상원 은행위원회 청문회에 출석해 국가안보를 둘러싼 수출통제 부실 비판을 적극 반박했다.\nSecretary Lutnick appeared at a hearing of the Senate Banking Committee and actively rebutted criticisms of lax export controls concerning national security.\n\n그는 미국의 핵심 기술이 경쟁국으로 빠져나가지 않도록 규정과 법 집행을 이전 행정부보다 훨씬 엄격하게 적용하고 있다고 강조했다.\nHe emphasized that regulations and law enforcement are being applied far more strictly than in the previous administration to prevent core U.S. technology from leaking to rival nations.\n\n실제로 수출통제 위반에 따른 벌금 부과액은 2024년 1,600만 달러에서 최근 3억 2,400만 달러로 20배 이상 급증했다.\nIn fact, fines imposed for export control violations surged more than twentyfold from $16 million in 2024 to $324 million recently.\n\n또한 상무부 산하 산업안보국을 통해 미국 기술을 밀반출하는 행위에 대해 강력한 법적 책임을 묻겠다고 경고했다.\nHe also warned that strong legal accountability would be enforced through the Commerce Department's Bureau of Industry and Security against acts of smuggling U.S. technology out of the country.\n\n이번 청문회는 엔비디아의 첨단 인공지능 칩이 중국으로 흘러 들어갔다는 의혹이 제기되면서 규제 실태를 점검하기 위해 열렸다.\nThis hearing was convened to inspect regulatory enforcement after suspicions were raised that Nvidia's advanced AI chips had flowed into China.\n\n러트닉 장관은 기술 유출을 막는 동시에 미국 내 반도체 공급망을 재구축하는 일이 가장 중요한 국가적 과제라고 역설했다.\nSecretary Lutnick stressed that rebuilding the semiconductor supply chain within the United States while preventing technology leaks is the most critical national task.\n\n다만 미중 관계가 첨단기술 경쟁에서 비롯된 갈등으로 과도하게 번지지 않도록 신중히 관리하겠다는 입장도 함께 덧붙였다.\nHowever, he also added that the relationship between the U.S. and China will be managed carefully so that conflicts arising from high-tech competition do not escalate excessively.",
+        "vocab": [
+            {
+                "word": "유출",
+                "meaning": "leak, spill, outflow",
+                "example_ko": "회사의 중요한 영업 비밀이 외부로 [유출되는] 사고가 일어났다.",
+                "example_en": "An incident occurred where important trade secrets of the company were leaked to the outside."
+            },
+            {
+                "word": "청문회",
+                "meaning": "hearing (legislative or public)",
+                "example_ko": "국회는 장관 후보자의 자격을 검증하기 위해 [청문회를] 개최했다.",
+                "example_en": "The National Assembly held a hearing to inspect the qualifications of the ministerial candidate."
+            },
+            {
+                "word": "부실",
+                "meaning": "poor, inadequate, shoddy",
+                "example_ko": "[부실한] 안전 점검 때문에 결국 큰 사고가 일어나고 말았다.",
+                "example_en": "A major accident ultimately occurred because of inadequate safety inspections."
+            },
+            {
+                "word": "반박하다",
+                "meaning": "to refute, to rebut",
+                "example_ko": "그는 상대방의 주장이 사실과 다르다며 조목조목 [반박했다].",
+                "example_en": "He refuted the opponent's claim point by point, arguing that it differed from the facts."
+            },
+            {
+                "word": "집행",
+                "meaning": "enforcement, execution",
+                "example_ko": "정부는 법과 원칙에 따라 공정하게 법을 [집행해야] 한다.",
+                "example_en": "The government must enforce the law fairly in accordance with law and principle."
+            },
+            {
+                "word": "부과액",
+                "meaning": "levied amount, imposed sum (fine, tax)",
+                "example_ko": "환경 규정을 위반한 공장에 상당한 액수의 과태료 [부과액이] 책정되었다.",
+                "example_en": "A considerable amount of fines was assessed against the factory that violated environmental regulations."
+            },
+            {
+                "word": "밀반출",
+                "meaning": "smuggling out, illicit export",
+                "example_ko": "국보급 문화재를 해외로 [밀반출하려던] 일당이 세관에 붙잡혔다.",
+                "example_en": "A gang attempting to smuggle national-treasure level cultural assets abroad was caught by customs."
+            },
+            {
+                "word": "공급망",
+                "meaning": "supply chain",
+                "example_ko": "자연재해로 인해 전 세계 부품 [공급망이] 큰 혼란을 겪고 있다.",
+                "example_en": "The global parts supply chain is experiencing major turmoil due to natural disasters."
+            },
+            {
+                "word": "역설하다",
+                "meaning": "to emphasize, to stress",
+                "example_ko": "강사는 학생들에게 꾸준한 독서의 중요성을 거듭 [역설했다].",
+                "example_en": "The lecturer repeatedly stressed to the students the importance of consistent reading."
+            },
+            {
+                "word": "비롯되다",
+                "meaning": "to originate from, to begin from",
+                "example_ko": "두 사람 사이의 작은 오해에서 [비롯된] 말다툼이 큰 싸움으로 번졌다.",
+                "example_en": "An argument originating from a small misunderstanding between the two people escalated into a big fight."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-17",
         "published_at": "2026-12-17 10:45",
         "title": "민주당 한병도 원내대표, 여당 보이콧에 \"나라 잘못되라고 기우제 지내나\"",

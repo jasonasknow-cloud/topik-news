@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-19",
+        "published_at": "2026-12-19 23:57",
+        "title": "이재명 대통령 \"한미동맹 발전과 한반도 평화 위해 피스메이커 역할 뒷받침할 것\"",
+        "body": "이재명 대통령은 미국 마러라고에서 열린 한미정상회담과 관련하여 트럼프 미국 대통령에게 감사의 뜻을 전했다. 이 대통령은 자신의 사회관계망서비스를 통해 트럼프 대통령과 한미동맹의 발전과 한반도 평화 정착 방안을 깊이 논의했다고 밝혔다. 그는 지속가능한 한반도 평화가 자리 잡을 수 있도록 피스메이커 역할을 적극적으로 뒷받침하겠다고 강조했다. 또한 양국이 두텁게 쌓아온 우정과 신뢰를 바탕으로 역사적 합의를 차근차근 이행해 나가겠다고 덧붙였다. 이를 통해 양국이 한미동맹의 새로운 황금기를 함께 열어가겠다는 포부도 분명히 했다. 이 대통령은 지난해 경주에서 합의했던 핵심 사안들의 실질적인 진전도 거듭 당부했다. 구체적으로는 핵추진잠수함 연료 조달과 민간 원자력 농축 및 재처리, 조선 분야 협력이 언급되었다. 아울러 양국 국민이 피부로 느낄 수 있는 결실을 만들기 위해 호혜적인 경제 협력에 힘을 모으기로 합의했다. 이 대통령은 가까운 시일 내에 한국에서 트럼프 대통령을 다시 만나기를 기대한다는 메시지로 글을 마무리했다.",
+        "translation": "이재명 대통령은 미국 마러라고에서 열린 한미정상회담과 관련하여 트럼프 미국 대통령에게 감사의 뜻을 전했다.\nPresident Lee Jae-myung expressed gratitude to U.S. President Donald Trump regarding the South Korea-U.S. summit held at Mar-a-Lago in the United States.\n\n이 대통령은 자신의 사회관계망서비스를 통해 트럼프 대통령과 한미동맹의 발전과 한반도 평화 정착 방안을 깊이 논의했다고 밝혔다.\nPresident Lee stated through his social media account that he deeply discussed ways to develop the South Korea-U.S. alliance and establish peace on the Korean Peninsula with President Trump.\n\n그는 지속가능한 한반도 평화가 자리 잡을 수 있도록 피스메이커 역할을 적극적으로 뒷받침하겠다고 강조했다.\nHe emphasized that he would actively support the role of peacemaker so that sustainable peace on the Korean Peninsula can take root.\n\n또한 양국이 두텁게 쌓아온 우정과 신뢰를 바탕으로 역사적 합의를 차근차근 이행해 나가겠다고 덧붙였다.\nHe also added that they would step by step implement historical agreements based on the deep friendship and trust accumulated between the two nations.\n\n이를 통해 양국이 한미동맹의 새로운 황금기를 함께 열어가겠다는 포부도 분명히 했다.\nThrough this, he also made clear his aspiration that both countries would open a new golden age of the South Korea-U.S. alliance together.\n\n이 대통령은 지난해 경주에서 합의했던 핵심 사안들의 실질적인 진전도 거듭 당부했다.\nPresident Lee repeatedly requested substantial progress on key issues agreed upon in Gyeongju last year.\n\n구체적으로는 핵추진잠수함 연료 조달과 민간 원자력 농축 및 재처리, 조선 분야 협력이 언급되었다.\nSpecifically, procurement of fuel for nuclear-powered submarines, civil nuclear enrichment and reprocessing, and cooperation in the shipbuilding sector were mentioned.\n\n아울러 양국 국민이 피부로 느낄 수 있는 결실을 만들기 위해 호혜적인 경제 협력에 힘을 모으기로 합의했다.\nIn addition, they agreed to join forces on mutually beneficial economic cooperation to produce tangible results that citizens of both countries can experience.\n\n이 대통령은 가까운 시일 내에 한국에서 트럼프 대통령을 다시 만나기를 기대한다는 메시지로 글을 마무리했다.\nPresident Lee concluded the post with a message saying he looks forward to meeting President Trump again in South Korea in the near future.",
+        "vocab": [
+            {
+                "word": "정상회담",
+                "meaning": "summit talks",
+                "example_ko": "이번 [정상회담]에서 두 나라의 경제 협력 방안이 논의되었다.",
+                "example_en": "Measures for economic cooperation between the two countries were discussed at this summit."
+            },
+            {
+                "word": "정착",
+                "meaning": "settlement, taking root",
+                "example_ko": "새로운 제도가 사회에 성공적으로 [정착]했다.",
+                "example_en": "The new system successfully took root in society."
+            },
+            {
+                "word": "뒷받침하다",
+                "meaning": "to support, to back up",
+                "example_ko": "그의 주장을 [뒷받침하는] 명확한 증거가 아직 없다.",
+                "example_en": "There is still no clear evidence supporting his claim."
+            },
+            {
+                "word": "신뢰",
+                "meaning": "trust, confidence",
+                "example_ko": "친구 사이에 가장 중요한 것은 깊은 [신뢰]이다.",
+                "example_en": "The most important thing between friends is deep trust."
+            },
+            {
+                "word": "차근차근",
+                "meaning": "step by step, calmly and orderly",
+                "example_ko": "어려운 문제일수록 [차근차근] 해결해 나가야 한다.",
+                "example_en": "When problems are difficult, one should resolve them step by step."
+            },
+            {
+                "word": "이행하다",
+                "meaning": "to implement, to fulfill",
+                "example_ko": "우리는 계약서에 적힌 약속을 반드시 [이행해야] 한다.",
+                "example_en": "We must fulfill the promises written in the contract."
+            },
+            {
+                "word": "조달",
+                "meaning": "procurement, supply",
+                "example_ko": "회사는 공장 운영에 필요한 원자재의 [조달]을 서둘렀다.",
+                "example_en": "The company hastened the procurement of raw materials needed for plant operations."
+            },
+            {
+                "word": "진전",
+                "meaning": "progress, advance",
+                "example_ko": "양측의 대화가 이어졌지만 별다른 [진전]을 보이지 못했다.",
+                "example_en": "Dialogue between the two sides continued, but it showed no notable progress."
+            },
+            {
+                "word": "호혜적",
+                "meaning": "reciprocal, mutually beneficial",
+                "example_ko": "두 회사는 서로에게 도움이 되는 [호혜적] 관계를 맺었다.",
+                "example_en": "The two companies established a mutually beneficial relationship that helps each other."
+            },
+            {
+                "word": "체감하다",
+                "meaning": "to feel directly, to experience personally",
+                "example_ko": "추운 날씨에 바람까지 불어 추위를 더 강하게 [체감했다].",
+                "example_en": "With wind blowing in the cold weather, I felt the cold even more strongly."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-19",
+        "published_at": "2026-12-19 23:57",
+        "title": "아르헨티나 실업률 8.3%로 급등…밀레이 정부 긴축정책에 기업 폐업 속출",
+        "body": "아르헨티나의 실업률이 하비에르 밀레이 정부의 강력한 긴축정책 여파로 5년 만에 최고치를 기록했다. 아르헨티나 국립통계청에 따르면 올해 3분기 실업률은 8.3%로 지난 분기보다 0.4%포인트 상승했다. 3분기 실업자 수는 122만여 명에 달하며, 지난해 같은 기간과 비교하면 1.7%포인트나 치솟은 수준이다. 특히 직장에 다니면서도 생계유지를 위해 추가 일자리를 찾는 취업자의 비율이 16.2%에 달했다. 이러한 고용 위기의 주된 원인으로는 정부의 지출 삭감에 따른 내수 위축과 생산 기반 약화가 꼽힌다. 정부가 재정적자를 줄이기 위해 긴축을 이어가자 소비와 투자가 줄어들고 상업과 제조업 등에서 일자리가 급감했다. 실제로 밀레이 대통령 취임 이후 현지에서 문을 닫은 기업은 3만 4천여 개에 이르는 것으로 나타났다. 기업 감소세는 31개월째 계속되고 있으며, 이는 지난 2001년 경제위기 이후 최장 기록에 해당한다. 유엔산업개발기구의 분석에서도 아르헨티나의 제조업 생산 하락 폭은 세계 주요국 중 다섯 번째로 컸다.",
+        "translation": "아르헨티나의 실업률이 하비에르 밀레이 정부의 강력한 긴축정책 여파로 5년 만에 최고치를 기록했다.\nArgentina's unemployment rate reached its highest level in five years in the aftermath of the Javier Milei government's strong austerity policy.\n\n아르헨티나 국립통계청에 따르면 올해 3분기 실업률은 8.3%로 지난 분기보다 0.4%포인트 상승했다.\nAccording to Argentina's National Institute of Statistics and Censuses, the third-quarter unemployment rate this year stood at 8.3%, up 0.4 percentage points from the previous quarter.\n\n3분기 실업자 수는 122만여 명에 달하며, 지난해 같은 기간과 비교하면 1.7%포인트나 치솟은 수준이다.\nThe number of unemployed people in the third quarter reached around 1.22 million, soaring by 1.7 percentage points compared to the same period last year.\n\n특히 직장에 다니면서도 생계유지를 위해 추가 일자리를 찾는 취업자의 비율이 16.2%에 달했다.\nIn particular, the proportion of employed people seeking additional jobs to maintain their livelihood while working reached 16.2%.\n\n이러한 고용 위기의 주된 원인으로는 정부의 지출 삭감에 따른 내수 위축과 생산 기반 약화가 꼽힌다.\nThe contraction of domestic demand and the weakening of production foundations resulting from government spending cuts are cited as main causes of this employment crisis.\n\n정부가 재정적자를 줄이기 위해 긴축을 이어가자 소비와 투자가 줄어들고 상업과 제조업 등에서 일자리가 급감했다.\nAs the government continued austerity to reduce the fiscal deficit, consumption and investment declined, and jobs in commerce and manufacturing plummeted.\n\n실제로 밀레이 대통령 취임 이후 현지에서 문을 닫은 기업은 3만 4천여 개에 이르는 것으로 나타났다.\nIn fact, it turned out that around 34,000 businesses have closed down locally since President Milei took office.\n\n기업 감소세는 31개월째 계속되고 있으며, 이는 지난 2001년 경제위기 이후 최장 기록에 해당한다.\nThe decline in businesses has continued for 31 consecutive months, corresponding to the longest record since the 2001 economic crisis.\n\n유엔산업개발기구의 분석에서도 아르헨티나의 제조업 생산 하락 폭은 세계 주요국 중 다섯 번째로 컸다.\nIn an analysis by the United Nations Industrial Development Organization as well, the decline in Argentina's manufacturing output was the fifth largest among major nations in the world.",
+        "vocab": [
+            {
+                "word": "긴축정책",
+                "meaning": "austerity policy",
+                "example_ko": "정부의 [긴축정책]으로 공공 예산이 크게 줄었다.",
+                "example_en": "Public budgets decreased significantly due to the government's austerity policy."
+            },
+            {
+                "word": "여파",
+                "meaning": "aftermath, fallout",
+                "example_ko": "태풍의 [여파]로 비행기 운항이 중단되었다.",
+                "example_en": "Flight operations were suspended in the aftermath of the typhoon."
+            },
+            {
+                "word": "치솟다",
+                "meaning": "to soar, to skyrocket",
+                "example_ko": "겨울철이 되자 난방용 기름값이 크게 [치솟았다].",
+                "example_en": "Heating oil prices skyrocketed significantly as winter arrived."
+            },
+            {
+                "word": "생계",
+                "meaning": "livelihood, living",
+                "example_ko": "그는 매일 아침 일찍 출근하여 가족의 [생계를] 책임진다.",
+                "example_en": "He goes to work early every morning to take responsibility for his family's livelihood."
+            },
+            {
+                "word": "내수",
+                "meaning": "domestic demand",
+                "example_ko": "정부는 침체된 [내수를] 살리기 위해 소비 쿠폰을 지급했다.",
+                "example_en": "The government distributed consumption coupons to revive sluggish domestic demand."
+            },
+            {
+                "word": "삭감",
+                "meaning": "reduction, cut",
+                "example_ko": "회사 사정이 어려워져 연구 개발 예산의 [삭감이] 결정되었다.",
+                "example_en": "A cut in the research and development budget was decided as company circumstances worsened."
+            },
+            {
+                "word": "재정적자",
+                "meaning": "fiscal deficit, budget deficit",
+                "example_ko": "무리한 지출로 인해 국가의 [재정적자가] 심각해졌다.",
+                "example_en": "The country's fiscal deficit became serious due to excessive spending."
+            },
+            {
+                "word": "급감하다",
+                "meaning": "to drop sharply, to plummet",
+                "example_ko": "비가 많이 내리자 관광객 수가 [급감했다].",
+                "example_en": "As heavy rain fell, the number of tourists dropped sharply."
+            },
+            {
+                "word": "취임",
+                "meaning": "inauguration, taking office",
+                "example_ko": "그는 새 사장으로 [취임한] 뒤 여러 개혁을 시도했다.",
+                "example_en": "After taking office as the new president, he attempted several reforms."
+            },
+            {
+                "word": "누적",
+                "meaning": "accumulation",
+                "example_ko": "피로의 [누적으로] 인해 주말 동안 충분한 휴식이 필요하다.",
+                "example_en": "Due to the accumulation of fatigue, adequate rest is needed over the weekend."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-19",
+        "published_at": "2026-12-19 23:57",
+        "title": "대전 한 숙박시설서 화재 발생…연기 흡입 등 7명 병원 이송",
+        "body": "대전 대덕구의 한 숙박시설에서 불이 나 투숙객 7명이 병원으로 옮겨져 치료를 받고 있다. 불은 지하 1층, 지상 6층 규모의 건물에서 발생했으며 아침 시간대라 많은 투숙객이 위험에 처했다. 소방당국은 화재 신고를 접수한 직후 대응 1단계를 발령하고 신속하게 구조와 진화 작업에 나섰다. 건물 내부를 가득 채운 짙은 연기 탓에 일부 투숙객은 객실 문을 열지 못한 채 방 안에서 구조를 기다렸다. 현장에 출동한 대원들은 투숙객을 포함한 총 36명을 무사히 대피시키거나 안전하게 구조했다. 화재는 50여 분 만에 진화되었으나 30대 여성 한 명이 심정지 상태로 발견되어 병원으로 이송되었다. 다행히 해당 여성은 심정지 상태에서 벗어났지만 아직 의식을 완전히 회복하지는 못한 상태이다. 다른 6명의 부상자 역시 짙은 연기를 마셔 인근 병원에서 중경상 치료를 받고 있다. 소방당국과 경찰은 2층 객실 부근에서 불이 시작되었다는 진술을 바탕으로 합동 감식을 진행할 예정이다.",
+        "translation": "대전 대덕구의 한 숙박시설에서 불이 나 투숙객 7명이 병원으로 옮겨져 치료를 받고 있다.\nA fire broke out at an accommodation facility in Daedeok-gu, Daejeon, and seven guests have been transported to hospitals for treatment.\n\n불은 지하 1층, 지상 6층 규모의 건물에서 발생했으며 아침 시간대라 많은 투숙객이 위험에 처했다.\nThe fire broke out in a building with one basement floor and six floors above ground, placing many guests in danger as it was morning time.\n\n소방당국은 화재 신고를 접수한 직후 대응 1단계를 발령하고 신속하게 구조와 진화 작업에 나섰다.\nImmediately after receiving the fire report, fire authorities issued the Level 1 response stage and promptly embarked on rescue and firefighting operations.\n\n건물 내부를 가득 채운 짙은 연기 탓에 일부 투숙객은 객실 문을 열지 못한 채 방 안에서 구조를 기다렸다.\nBecause of dense smoke filling the interior of the building, some guests waited for rescue inside their rooms without being able to open their room doors.\n\n현장에 출동한 대원들은 투숙객을 포함한 총 36명을 무사히 대피시키거나 안전하게 구조했다.\nFirefighters dispatched to the scene safely evacuated or rescued a total of 36 people, including guests.\n\n화재는 50여 분 만에 진화되었으나 30대 여성 한 명이 심정지 상태로 발견되어 병원으로 이송되었다.\nThe fire was extinguished in about 50 minutes, but a woman in her 30s was found in a state of cardiac arrest and transported to a hospital.\n\n다행히 해당 여성은 심정지 상태에서 벗어났지만 아직 의식을 완전히 회복하지는 못한 상태이다.\nFortunately, the woman got out of cardiac arrest, but she has not yet fully regained consciousness.\n\n다른 6명의 부상자 역시 짙은 연기를 마셔 인근 병원에서 중경상 치료를 받고 있다.\nSix other injured people also inhaled dense smoke and are receiving treatment for serious or minor injuries at nearby hospitals.\n\n소방당국과 경찰은 2층 객실 부근에서 불이 시작되었다는 진술을 바탕으로 합동 감식을 진행할 예정이다.\nFire authorities and police plan to conduct a joint forensic inspection based on statements that the fire started near a second-floor room.",
+        "vocab": [
+            {
+                "word": "숙박시설",
+                "meaning": "lodging facility, accommodation",
+                "example_ko": "휴가철을 맞아 바닷가 근처의 [숙박시설이] 모두 예약되었다.",
+                "example_en": "All lodging facilities near the beach were booked up for the vacation season."
+            },
+            {
+                "word": "투숙객",
+                "meaning": "guest, lodger",
+                "example_ko": "호텔 직원이 [투숙객들에게] 아침 식사 시간을 안내했다.",
+                "example_en": "The hotel staff informed the guests of the breakfast hours."
+            },
+            {
+                "word": "발령하다",
+                "meaning": "to issue, to order",
+                "example_ko": "기상청은 수도권 지역에 대설주의보를 [발령했다].",
+                "example_en": "The Korea Meteorological Administration issued a heavy snow advisory for the capital area."
+            },
+            {
+                "word": "신속하다",
+                "meaning": "to be prompt, to be quick",
+                "example_ko": "위급한 상황에서는 [신속한] 판단과 행동이 필요하다.",
+                "example_en": "In urgent situations, prompt judgment and action are necessary."
+            },
+            {
+                "word": "진화",
+                "meaning": "extinguishment of fire, putting out fire",
+                "example_ko": "소방관들의 빠른 대처 덕분에 화재의 [진화가] 빠르게 끝났다.",
+                "example_en": "Thanks to the firefighters' swift response, the extinguishment of the fire finished quickly."
+            },
+            {
+                "word": "대피시키다",
+                "meaning": "to evacuate",
+                "example_ko": "관리인은 비상벨이 울리자마자 건물 안 사람들을 [대피시켰다].",
+                "example_en": "As soon as the emergency alarm sounded, the manager evacuated the people inside the building."
+            },
+            {
+                "word": "심정지",
+                "meaning": "cardiac arrest",
+                "example_ko": "구급대원이 [심정지] 환자에게 심폐소생술을 실시했다.",
+                "example_en": "The paramedic performed CPR on the cardiac arrest patient."
+            },
+            {
+                "word": "회복하다",
+                "meaning": "to recover, to regain",
+                "example_ko": "환자는 수술을 마친 후 빠르게 건강을 [회복했다].",
+                "example_en": "After finishing the surgery, the patient quickly recovered his health."
+            },
+            {
+                "word": "진술",
+                "meaning": "statement, testimony",
+                "example_ko": "목격자는 사고 당시의 상황을 경찰에게 솔직하게 [진술했다].",
+                "example_en": "The witness frankly stated the situation at the time of the accident to the police."
+            },
+            {
+                "word": "합동",
+                "meaning": "joint, combined",
+                "example_ko": "두 기관은 화재 원인을 밝히기 위해 [합동] 조사를 벌였다.",
+                "example_en": "The two agencies carried out a joint investigation to determine the cause of the fire."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-19",
+        "published_at": "2026-12-19 23:57",
+        "title": "독일 베를린 성탄마켓 노린 테러 모의 용의자 체포…IS 추종 혐의",
+        "body": "독일 베를린의 크리스마스 마켓을 겨냥해 테러를 모의한 혐의로 이슬람 극단주의 단체 추종자가 체포되었다. 독일 경찰은 베를린 북서부 등의 크리스마스 마켓을 방문한 23세 시리아 출신 남성을 주거지에서 검거했다. 수사당국은 위험 인물로 지정된 용의자의 주택을 수색하여 스마트폰 등 전자기기를 증거물로 압수했다. 해당 용의자는 과거 축제장 인근 테러 사건 이후 크리스마스 마켓 출입 금지 처분을 받은 상태였다. 베를린 경찰법에 따르면 테러 등 중대 범죄를 예방하기 위해 용의자를 최장 7일간 구금할 수 있다. 독일 전역에서는 연말마다 3천 곳이 넘는 크리스마스 마켓이 열리며 수많은 시민과 관광객이 찾는다. 최근 테러 위협이 지속되자 독일 당국은 주요 마켓 주변의 보안 검색과 순찰을 대폭 강화했다. 그럼에도 불구하고 극단주의 세력의 테러 우려로 인해 축제를 일찍 닫는 사례도 잇따르고 있다. 독일 총리는 크리스마스 마켓이 자국 문화의 중요한 일부라며 안전한 행사 운영을 위해 모든 노력을 다하겠다고 밝혔다.",
+        "translation": "독일 베를린의 크리스마스 마켓을 겨냥해 테러를 모의한 혐의로 이슬람 극단주의 단체 추종자가 체포되었다.\nA follower of an Islamic extremist group was arrested on charges of plotting terror targeting Christmas markets in Berlin, Germany.\n\n독일 경찰은 베를린 북서부 등의 크리스마스 마켓을 방문한 23세 시리아 출신 남성을 주거지에서 검거했다.\nGerman police arrested a 23-year-old Syrian man who visited Christmas markets in northwestern Berlin and elsewhere at his residence.\n\n수사당국은 위험 인물로 지정된 용의자의 주택을 수색하여 스마트폰 등 전자기기를 증거물로 압수했다.\nInvestigative authorities searched the residence of the suspect, designated as a dangerous person, and seized electronic devices such as smartphones as evidence.\n\n해당 용의자는 과거 축제장 인근 테러 사건 이후 크리스마스 마켓 출입 금지 처분을 받은 상태였다.\nThe suspect was under an order banning entry into Christmas markets following a past vehicular terror incident near a festival site.\n\n베를린 경찰법에 따르면 테러 등 중대 범죄를 예방하기 위해 용의자를 최장 7일간 구금할 수 있다.\nAccording to Berlin police law, a suspect can be detained for up to seven days to prevent major crimes such as terrorism.\n\n독일 전역에서는 연말마다 3천 곳이 넘는 크리스마스 마켓이 열리며 수많은 시민과 관광객이 찾는다.\nAcross Germany, more than 3,000 Christmas markets are held every year-end, visited by countless citizens and tourists.\n\n최근 테러 위협이 지속되자 독일 당국은 주요 마켓 주변의 보안 검색과 순찰을 대폭 강화했다.\nAs terror threats continued recently, German authorities significantly strengthened security screenings and patrols around major markets.\n\n그럼에도 불구하고 극단주의 세력의 테러 우려로 인해 축제를 일찍 닫는 사례도 잇따르고 있다.\nNevertheless, cases of closing festivals early due to fears of terror by extremist groups are occurring one after another.\n\n독일 총리는 크리스마스 마켓이 자국 문화의 중요한 일부라며 안전한 행사 운영을 위해 모든 노력을 다하겠다고 밝혔다.\nThe German chancellor stated that Christmas markets are an important part of the nation's culture and that they are making every effort for safe event operation.",
+        "vocab": [
+            {
+                "word": "겨냥하다",
+                "meaning": "to target, to aim at",
+                "example_ko": "그 회사는 젊은 층을 [겨냥한] 새로운 상품을 출시했다.",
+                "example_en": "The company launched a new product targeting young people."
+            },
+            {
+                "word": "모의하다",
+                "meaning": "to plot, to conspire",
+                "example_ko": "범인들은 은행 강도를 [모의하다가] 경찰에 덜미를 잡혔다.",
+                "example_en": "The criminals were caught by the police while plotting a bank robbery."
+            },
+            {
+                "word": "추종자",
+                "meaning": "follower, adherent",
+                "example_ko": "그 철학자는 전 세계에 수많은 [추종자를] 거느리고 있다.",
+                "example_en": "That philosopher has countless followers around the world."
+            },
+            {
+                "word": "압수하다",
+                "meaning": "to seize, to confiscate",
+                "example_ko": "경찰은 불법 도박 현장에서 관련 장부와 컴퓨터를 [압수했다].",
+                "example_en": "The police seized related ledgers and computers at the illegal gambling site."
+            },
+            {
+                "word": "처분",
+                "meaning": "measure, disposition",
+                "example_ko": "회사는 규칙을 위반한 직원에게 엄격한 [처분을] 내렸다.",
+                "example_en": "The company handed down a strict measure against the employee who violated the rules."
+            },
+            {
+                "word": "구금하다",
+                "meaning": "to detain, to hold in custody",
+                "example_ko": "법원은 증거를 숨길 우려가 있는 피의자를 [구금했다].",
+                "example_en": "The court detained the suspect who was feared to conceal evidence."
+            },
+            {
+                "word": "보안",
+                "meaning": "security",
+                "example_ko": "공항에서는 철저한 [보안] 검사를 통해 승객의 안전을 지킨다.",
+                "example_en": "Airports protect passenger safety through thorough security checks."
+            },
+            {
+                "word": "대폭",
+                "meaning": "drastically, significantly",
+                "example_ko": "회사는 생산성을 높이기 위해 불필요한 절차를 [대폭] 줄였다.",
+                "example_en": "The company drastically reduced unnecessary procedures to enhance productivity."
+            },
+            {
+                "word": "순찰",
+                "meaning": "patrol",
+                "example_ko": "경찰관들이 야간에 골목길을 돌며 [순찰을] 돌고 있다.",
+                "example_en": "Police officers are making patrols around alleyways during the night."
+            },
+            {
+                "word": "잇따르다",
+                "meaning": "to happen successively, to follow one after another",
+                "example_ko": "연말이 되자 따뜻한 기부 소식이 [잇따랐다].",
+                "example_en": "As the year drew to a close, warm donation news followed one after another."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-19",
         "published_at": "2026-12-19 09:15",
         "title": "이재명 대통령, 공공기관 지방 이전 \"국가 미래 위해 불가피\"",
         "body": "이재명 대통령이 한국은행 등 공공기관의 지방 이전을 둘러싼 반발에 대해 국토 균형 발전을 위한 필수적인 조치라는 입장을 밝혔다. 한미 정상회담을 위해 미국을 방문 중인 이 대통령은 19일 자신의 소셜미디어를 통해 관련 기사를 공유하며 입장을 전했다. 해당 기사는 한국은행의 중간관리자들이 기관의 지방 이전에 반발하는 내용의 성명을 발표했다는 소식을 담고 있었다. 이에 대해 이 대통령은 금리 결정 등 한국은행의 정책적 독립성은 앞으로도 철저히 보장하겠다고 명확히 했다. 그러나 그는 정책적 독립성이 공공기관 지방 이전이라는 국가적 과제의 예외를 인정하는 근거가 될 수는 없다고 일축했다. 아울러 행정기관과 공공기관의 지방 이전은 국토 균형 발전과 같은 국가의 백년지대계를 위해 불가피한 결정이라고 강조했다. 이 대통령은 어느 공공기관에 속한 공직자라도 거주지를 옮겨 지방으로 이전하는 것을 원하지는 않을 것이라며 현실을 짚었다. 이어 직원들의 입장에서 아쉽고 불편한 점이 많겠지만 국민 전체를 위한 국가 정책에 적극 협조해 주기를 바란다고 당부했다.",

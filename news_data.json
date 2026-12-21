@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-21",
+        "published_at": "2026-12-21 09:22",
+        "title": "이 대통령, 5박 9일 미·페루 순방 마치고 귀국…산적한 국내 현안 해결 고심",
+        "body": "이재명 대통령이 5박 9일간의 미국과 페루 순방 일정을 모두 마치고 21일 오전 서울공항을 통해 귀국했다. 이번 순방에서 이 대통령은 미국 마이애미에서 열린 주요 20개국(G20) 정상회의에 참석해 다자 외교를 펼쳤다. 이 대통령은 캐나다와 영국의 정상들과 양자 회담을 가졌으며 일본, 이탈리아, 멕시코 정상들과도 폭넓게 교류했다. 아울러 회의 참석을 계기로 시진핑 중국 국가주석과 16분 동안 별도의 단독 회동을 진행하기도 했다. 이후 페루를 공식 방문한 이 대통령은 정상회담을 비롯해 한국산 상륙지원함 인도식 등의 공식 일정을 소화했다. 이어 도널드 트럼프 미국 대통령의 초청을 받아 마러라고 리조트에서 네 번째 한미정상회담을 마쳤다. 이날 공항에는 여당인 더불어민주당 지도부와 청와대 주요 참모들이 나와 순방을 마친 대통령 부부를 맞이했다. 다만 최근 임명된 한준호 행정안전부 장관은 참석하지 않았고 차관이 대신 영접에 나섰다. 순방을 마친 이 대통령은 연말까지 국내에 머물며 산적한 정치적 현안을 해결하는 데 집중할 계획이다. 특히 조희대 대법원장 탄핵 추진과 장관 임명 문제 등으로 나빠진 여론을 수습하기 위해 깊이 고심할 것으로 보인다.",
+        "translation": "이재명 대통령이 5박 9일간의 미국과 페루 순방 일정을 모두 마치고 21일 오전 서울공항을 통해 귀국했다.\nPresident Lee Jae-myung returned home via Seoul Airport on the morning of the 21st after completing his nine-day, five-night trip to the United States and Peru.\n\n이번 순방에서 이 대통령은 미국 마이애미에서 열린 주요 20개국(G20) 정상회의에 참석해 다자 외교를 펼쳤다.\nDuring this tour, President Lee engaged in multilateral diplomacy by attending the Group of 20 (G20) summit held in Miami, USA.\n\n이 대통령은 캐나다와 영국의 정상들과 양자 회담을 가졌으며 일본, 이탈리아, 멕시코 정상들과도 폭넓게 교류했다.\nPresident Lee held bilateral meetings with the leaders of Canada and the United Kingdom, and broadly interacted with the leaders of Japan, Italy, and Mexico.\n\n아울러 회의 참석을 계기로 시진핑 중국 국가주석과 16분 동안 별도의 단독 회동을 진행하기도 했다.\nIn addition, using the summit as an opportunity, he held a separate 16-minute bilateral meeting with Chinese President Xi Jinping.\n\n이후 페루를 공식 방문한 이 대통령은 정상회담을 비롯해 한국산 상륙지원함 인도식 등의 공식 일정을 소화했다.\nAfterward, during his official visit to Peru, President Lee completed his official schedule, which included a summit meeting and a handover ceremony for a Korean-built landing support ship.\n\n이어 도널드 트럼프 미국 대통령의 초청을 받아 마러라고 리조트에서 네 번째 한미정상회담을 마쳤다.\nHe then accepted an invitation from U.S. President Donald Trump and completed their fourth South Korea-U.S. summit at the Mar-a-Lago resort.\n\n이날 공항에는 여당인 더불어민주당 지도부와 청와대 주요 참모들이 나와 순방을 마친 대통령 부부를 맞이했다.\nAt the airport that day, leadership from the ruling Democratic Party and key presidential aides came out to greet the presidential couple returning from their tour.\n\n다만 최근 임명된 한준호 행정안전부 장관은 참석하지 않았고 차관이 대신 영접에 나섰다.\nHowever, newly appointed Minister of the Interior and Safety Han Jun-ho did not attend, and the vice minister welcomed them instead.\n\n순방을 마친 이 대통령은 연말까지 국내에 머물며 산적한 정치적 현안을 해결하는 데 집중할 계획이다.\nHaving concluded his tour, President Lee plans to stay in the country through the end of the year and focus on resolving piled-up domestic political issues.\n\n특히 조희대 대법원장 탄핵 추진과 장관 임명 문제 등으로 나빠진 여론을 수습하기 위해 깊이 고심할 것으로 보인다.\nIn particular, he is expected to deliberate deeply on how to manage deteriorating public opinion caused by the push to impeach Chief Justice Cho Hee-dae and ministerial appointment controversies.",
+        "vocab": [
+            {
+                "word": "순방하다",
+                "meaning": "to make an official tour or visit",
+                "example_ko": "대통령은 여러 나라를 [순방하며] 우호 관계를 다졌다.",
+                "example_en": "The president strengthened friendly relations while touring several nations."
+            },
+            {
+                "word": "다자",
+                "meaning": "multilateral",
+                "example_ko": "여러 국가가 참여하는 [다자] 회담이 성공적으로 끝났다.",
+                "example_en": "The multilateral meeting involving several countries ended successfully."
+            },
+            {
+                "word": "교류하다",
+                "meaning": "to interact; to exchange",
+                "example_ko": "두 나라는 문화와 예술 분야에서 활발히 [교류하고] 있다.",
+                "example_en": "The two countries are actively interacting in the fields of culture and art."
+            },
+            {
+                "word": "회동",
+                "meaning": "a gathering; a meeting",
+                "example_ko": "두 정치인은 비공개 [회동을] 갖고 정국을 논의했다.",
+                "example_en": "The two politicians held a private meeting and discussed the political situation."
+            },
+            {
+                "word": "소화하다",
+                "meaning": "to carry out or complete (a schedule or task)",
+                "example_ko": "그는 바쁜 일정 속에서도 모든 약속을 무리 없이 [소화했다].",
+                "example_en": "Despite a busy schedule, he completed all his appointments without difficulty."
+            },
+            {
+                "word": "참모",
+                "meaning": "an aide; an advisor",
+                "example_ko": "대통령은 주요 정책을 결정하기 전에 [참모들의] 의견을 듣는다.",
+                "example_en": "The president listens to the opinions of aides before deciding on major policies."
+            },
+            {
+                "word": "영접",
+                "meaning": "a formal reception; welcoming a guest",
+                "example_ko": "공항에서 귀빈을 맞이하기 위해 정성껏 [영접을] 준비했다.",
+                "example_en": "They carefully prepared a formal reception to welcome the distinguished guest at the airport."
+            },
+            {
+                "word": "산적하다",
+                "meaning": "to pile up; to be accumulated",
+                "example_ko": "휴가가 끝난 후 사무실에 밀린 일이 [산적해] 있었다.",
+                "example_en": "After the vacation ended, backlog tasks were piled up in the office."
+            },
+            {
+                "word": "현안",
+                "meaning": "a pending issue",
+                "example_ko": "두 부서는 당면한 [현안을] 해결하기 위해 머리를 맞댔다.",
+                "example_en": "The two departments put their heads together to resolve the immediate pending issue."
+            },
+            {
+                "word": "수습하다",
+                "meaning": "to bring under control; to settle; to resolve",
+                "example_ko": "회사는 이번 사고를 신속하게 [수습하기] 위해 대책반을 구성했다.",
+                "example_en": "The company formed a response team to quickly bring this accident under control."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-21",
+        "published_at": "2026-12-21 09:22",
+        "title": "코스피, 1.2%대 상승 출발하며 5,212선 돌파…반도체 대형주 강세",
+        "body": "국내 주식시장에서 코스피가 1% 넘게 오르며 기분 좋은 상승세로 출발했다. 21일 코스피는 지난 거래일보다 1.21% 오른 5,212.94에 장을 열었다. 개장 직후 주가는 소폭 등락을 보였으나 오전 9시 10분 기준으로 여전히 5,200선을 웃돌았다. 시장의 상승세는 국내 대표 반도체 기업들이 주도하고 있는 것으로 나타났다. 반도체 대형주인 삼성전자가 1.1% 올랐고, SK하이닉스 역시 0.5% 상승하며 지수를 끌어올렸다. 코스피뿐만 아니라 중소형주 중심의 코스닥 지수도 동반 상승하는 흐름을 나타냈다. 이날 코스닥 지수는 전 거래일 대비 1.33% 오른 756.89로 거래를 시작했다. 양대 증시가 일제히 오름세를 기록하면서 투자자들의 투자 심리도 다소 회복되는 모습이다. 한편 서울 외환시장에서 원·달러 환율은 1,340원 초반대를 기록하며 비교적 안정된 움직임을 보였다.",
+        "translation": "국내 주식시장에서 코스피가 1% 넘게 오르며 기분 좋은 상승세로 출발했다.\nIn the domestic stock market, the KOSPI started with an upbeat upward momentum, rising by more than 1%.\n\n21일 코스피는 지난 거래일보다 1.21% 오른 5,212.94에 장을 열었다.\nOn the 21st, the KOSPI opened at 5,212.94, up 1.21% from the previous trading day.\n\n개장 직후 주가는 소폭 등락을 보였으나 오전 9시 10분 기준으로 여전히 5,200선을 웃돌았다.\nRight after the opening, stock prices fluctuated slightly, but as of 9:10 a.m., they remained comfortably above the 5,200 mark.\n\n시장의 상승세는 국내 대표 반도체 기업들이 주도하고 있는 것으로 나타났다.\nIt appeared that the market's upward momentum was being led by major domestic semiconductor corporations.\n\n반도체 대형주인 삼성전자가 1.1% 올랐고, SK하이닉스 역시 0.5% 상승하며 지수를 끌어올렸다.\nLarge-cap chipmaker Samsung Electronics rose 1.1%, and SK Hynix also gained 0.5%, driving up the index.\n\n코스피뿐만 아니라 중소형주 중심의 코스닥 지수도 동반 상승하는 흐름을 나타냈다.\nNot only the KOSPI, but also the tech-heavy KOSDAQ index showed a simultaneous upward trend.\n\n이날 코스닥 지수는 전 거래일 대비 1.33% 오른 756.89로 거래를 시작했다.\nOn this day, the KOSDAQ index began trading at 756.89, up 1.33% compared to the previous trading day.\n\n양대 증시가 일제히 오름세를 기록하면서 투자자들의 투자 심리도 다소 회복되는 모습이다.\nAs both major stock markets simultaneously recorded gains, investor sentiment also appeared to recover somewhat.\n\n한편 서울 외환시장에서 원·달러 환율은 1,340원 초반대를 기록하며 비교적 안정된 움직임을 보였다.\nMeanwhile, in the Seoul foreign exchange market, the won-dollar exchange rate showed relatively stable movement, hovering in the low 1,340-won range.",
+        "vocab": [
+            {
+                "word": "상승세",
+                "meaning": "an upward trend; rising momentum",
+                "example_ko": "최근 물가가 가파른 [상승세를] 보이고 있다.",
+                "example_en": "Recently, consumer prices have been showing a steep upward trend."
+            },
+            {
+                "word": "개장하다",
+                "meaning": "to open (a market, business, or venue)",
+                "example_ko": "시장이 [개장하자] 많은 투자자가 거래에 참여했다.",
+                "example_en": "As soon as the market opened, many investors participated in trading."
+            },
+            {
+                "word": "등락",
+                "meaning": "fluctuation; rise and fall",
+                "example_ko": "주가는 하루 종일 심한 [등락을] 거듭했다.",
+                "example_en": "Stock prices experienced severe fluctuations throughout the day."
+            },
+            {
+                "word": "주도하다",
+                "meaning": "to lead; to take the initiative",
+                "example_ko": "우리 팀은 이번 환경 보호 캠페인을 [주도했다].",
+                "example_en": "Our team led this environmental protection campaign."
+            },
+            {
+                "word": "견인하다",
+                "meaning": "to drive; to lead; to pull forward",
+                "example_ko": "수출 증가는 국가 경제 성장을 [견인하고] 있다.",
+                "example_en": "The increase in exports is driving national economic growth."
+            },
+            {
+                "word": "동반",
+                "meaning": "accompanying; simultaneous",
+                "example_ko": "수출과 수입이 [동반] 상승하는 모습을 보였다.",
+                "example_en": "Exports and imports showed a simultaneous rise."
+            },
+            {
+                "word": "오름세",
+                "meaning": "an upward tendency; a rising trend",
+                "example_ko": "부동산 가격이 지속적인 [오름세를] 나타내고 있다.",
+                "example_en": "Real estate prices are showing a continuous upward tendency."
+            },
+            {
+                "word": "투자 심리",
+                "meaning": "investor sentiment",
+                "example_ko": "금리가 내려가면서 사람들의 [투자 심리가] 살아났다.",
+                "example_en": "As interest rates dropped, people's investor sentiment revived."
+            },
+            {
+                "word": "외환시장",
+                "meaning": "foreign exchange market",
+                "example_ko": "환율 변동으로 인해 [외환시장의] 불안감이 커졌다.",
+                "example_en": "Anxiety in the foreign exchange market grew due to exchange rate volatility."
+            },
+            {
+                "word": "환율",
+                "meaning": "exchange rate",
+                "example_ko": "최근 달러 대비 원화 [환율이] 크게 올랐다.",
+                "example_en": "Recently, the won-dollar exchange rate has risen significantly."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-21",
+        "published_at": "2026-12-21 09:22",
+        "title": "저출생 여파에 병역자원 급감…당정, 기술집약 부사관 단기복무 직무 신설",
+        "body": "정부와 여당이 급격한 인구 감소에 대응하기 위해 군 복무 제도의 개편을 본격적으로 추진한다. 당정은 최근 협의회를 열고 선택적 모병제의 구체적인 추진 방향에 대해 논의했다. 이번 논의는 지속적인 저출생 현상으로 인해 군에 입대할 청년 병역자원이 빠르게 줄어들고 있기 때문이다. 당정은 이러한 시대적 흐름에 발맞추어 군 복무 제도의 체질을 바꿀 필요가 있다는 점에 깊이 공감했다. 이에 따라 첨단 기술을 다루는 기술집약 부사관 등 전문적인 복무 방식을 크게 확대하기로 결정했다. 군은 앞으로 첨단 무기와 드론 등을 운용하고 정비하는 교육을 장병들에게 체계적으로 지원할 방침이다. 또한 청년들의 지원 장벽을 낮추기 위해 부사관의 의무복무 기간을 3년으로 단축하기로 뜻을 모았다. 지원자들의 경제적 유인을 높이기 위해 단기복무 장려금은 1,200만 원까지 인상된다. 아울러 당정은 부사관들이 전역한 뒤 사회에 안정적으로 정착할 수 있도록 취업 지원금을 지급하는 방안도 적극 검토하고 있다.",
+        "translation": "정부와 여당이 급격한 인구 감소에 대응하기 위해 군 복무 제도의 개편을 본격적으로 추진한다.\nThe government and the ruling party are pushing forward in earnest with reforms to the military service system to respond to rapid population decline.\n\n당정은 최근 협의회를 열고 선택적 모병제의 구체적인 추진 방향에 대해 논의했다.\nThe ruling party and government recently held a consultation meeting to discuss the specific direction of promoting an elective volunteer military system.\n\n이번 논의는 지속적인 저출생 현상으로 인해 군에 입대할 청년 병역자원이 빠르게 줄어들고 있기 때문이다.\nThis discussion took place because the pool of young military service resources available for enlistment is shrinking rapidly due to the persistent low birth rate.\n\n당정은 이러한 시대적 흐름에 발맞추어 군 복무 제도의 체질을 바꿀 필요가 있다는 점에 깊이 공감했다.\nThe ruling party and government deeply agreed on the necessity of transforming the fundamental structure of the military service system in step with this trend of the times.\n\n이에 따라 첨단 기술을 다루는 기술집약 부사관 등 전문적인 복무 방식을 크게 확대하기로 결정했다.\nAccordingly, they decided to significantly expand specialized service tracks, such as technology-intensive non-commissioned officers handling advanced tech.\n\n군은 앞으로 첨단 무기와 드론 등을 운용하고 정비하는 교육을 장병들에게 체계적으로 지원할 방침이다.\nGoing forward, the military plans to systematically support service members with education on operating and maintaining high-tech weaponry and drones.\n\n또한 청년들의 지원 장벽을 낮추기 위해 부사관의 의무복무 기간을 3년으로 단축하기로 뜻을 모았다.\nAdditionally, they agreed to shorten the mandatory service period for non-commissioned officers to three years to lower entry barriers for young people.\n\n지원자들의 경제적 유인을 높이기 위해 단기복무 장려금은 1,200만 원까지 인상된다.\nTo enhance economic incentives for applicants, the short-service incentive bonus will be raised to 12 million won.\n\n아울러 당정은 부사관들이 전역한 뒤 사회에 안정적으로 정착할 수 있도록 취업 지원금을 지급하는 방안도 적극 검토하고 있다.\nFurthermore, the party and government are actively reviewing measures to provide employment support grants so that non-commissioned officers can settle stably into society after being discharged.",
+        "vocab": [
+            {
+                "word": "저출생",
+                "meaning": "low birth rate",
+                "example_ko": "심각한 [저출생] 문제를 해결하기 위해 정부가 지원을 늘렸다.",
+                "example_en": "The government increased support to solve the serious low birth rate problem."
+            },
+            {
+                "word": "병역자원",
+                "meaning": "military service resources; manpower pool for conscription",
+                "example_ko": "청년 인구가 줄어들면서 미래의 [병역자원이] 부족해지고 있다.",
+                "example_en": "As the youth population decreases, future military manpower resources are becoming scarce."
+            },
+            {
+                "word": "개편하다",
+                "meaning": "to reorganize; to reform",
+                "example_ko": "회사는 효율적인 업무를 위해 조직을 [개편했다].",
+                "example_en": "The company reorganized its structure for more efficient work."
+            },
+            {
+                "word": "모병제",
+                "meaning": "volunteer military system",
+                "example_ko": "우리나라도 군대를 [모병제로] 바꾸자는 주장이 나오고 있다.",
+                "example_en": "Arguments are emerging that our country should also change the military to a volunteer system."
+            },
+            {
+                "word": "체질",
+                "meaning": "fundamental constitution; structure; nature",
+                "example_ko": "건강을 유지하려면 식습관을 고쳐 몸의 [체질을] 바꿔야 한다.",
+                "example_en": "To maintain health, one must change dietary habits to improve bodily constitution."
+            },
+            {
+                "word": "기술집약",
+                "meaning": "technology-intensive",
+                "example_ko": "정부는 부가가치가 높은 [기술집약] 산업을 적극 육성하고 있다.",
+                "example_en": "The government is actively fostering high-value technology-intensive industries."
+            },
+            {
+                "word": "체계적",
+                "meaning": "systematic",
+                "example_ko": "기초부터 [체계적으로] 한국어를 배우는 것이 중요하다.",
+                "example_en": "It is important to learn Korean systematically starting from the basics."
+            },
+            {
+                "word": "단축하다",
+                "meaning": "to shorten; to reduce",
+                "example_ko": "새로운 기차 노선 덕분에 이동 시간을 30분이나 [단축했다].",
+                "example_en": "Thanks to the new train route, we shortened travel time by as much as 30 minutes."
+            },
+            {
+                "word": "장려금",
+                "meaning": "incentive grant; subsidy; bonus",
+                "example_ko": "성실히 근무한 직원들에게 특별 [장려금을] 지급했다.",
+                "example_en": "Special incentive bonuses were paid to employees who worked diligently."
+            },
+            {
+                "word": "전역하다",
+                "meaning": "to be discharged from military service",
+                "example_ko": "형은 18개월간의 성실한 군 복무를 마치고 다음 달에 [전역한다].",
+                "example_en": "My older brother will be discharged next month after completing 18 months of diligent military service."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-21",
+        "published_at": "2026-12-21 09:22",
+        "title": "'어벤져스: 둠스데이', 개봉 첫 주말 할리우드 신기록…글로벌 흥행 돌풍",
+        "body": "마블의 새로운 블록버스터 영화 '어벤져스: 둠스데이'가 개봉 첫 주말 북미에서 신기록을 세우며 전 세계 영화계를 놀라게 했다. 외신 보도에 따르면 이 영화는 개봉 첫 주말 동안 북미 지역에서만 3억 6,500만 달러, 우리 돈 약 4,910억 원의 흥행 수입을 올렸다. 이는 종전 최고 기록이었던 '스파이더맨: 브랜드 뉴 데이'의 성적을 넘어서며 할리우드 역대 최고 개봉 주말 기록을 갈아치운 것이다. 특히 개봉 첫날 하루에만 1억 8,000만 달러를 벌어들이며 북미 영화 역사상 최초로 개봉 첫 금요일 1억 달러 돌파라는 대기록을 작성했다. 전 세계 극장가에서도 폭발적인 반응을 얻어 주말 동안 총 9억 7,500만 달러를 벌어들였다. 이 기록은 지난 2019년에 개봉한 '어벤져스: 엔드게임'의 뒤를 잇는 역대 2위의 글로벌 오프닝 성적이다. 과거 아이언맨으로 큰 사랑을 받았던 배우 로버트 다우니 주니어가 악역인 닥터 둠으로 전격 출연해 전 세계 관객들의 시선을 사로잡았다. 반면 영화 전문가들의 평가는 엇갈려 비평가 평점 웹사이트에서 41%라는 마블 영화 최저 수준의 점수를 받았다. 하지만 실제 극장을 찾은 일반 관객의 평점은 83%로 여전히 높아 전문가 평가와는 큰 온도 차를 보였다. 한편 같은 날 경쟁작으로 개봉한 영화 '듄: 파트3'도 북미에서 7,800만 달러, 해외에서 1억 300만 달러의 수입을 올리며 선전했다.",
+        "translation": "마블의 새로운 블록버스터 영화 '어벤져스: 둠스데이'가 개봉 첫 주말 북미에서 신기록을 세우며 전 세계 영화계를 놀라게 했다.\nMarvel's new blockbuster film 'Avengers: Doomsday' astonished the global cinema world by setting a new record in North America during its opening weekend.\n\n외신 보도에 따르면 이 영화는 개봉 첫 주말 동안 북미 지역에서만 3억 6,500만 달러, 우리 돈 약 4,910억 원의 흥행 수입을 올렸다.\nAccording to foreign media reports, the movie grossed 365 million dollars—approximately 491 billion Korean won—in North America alone during its opening weekend.\n\n이는 종전 최고 기록이었던 '스파이더맨: 브랜드 뉴 데이'의 성적을 넘어서며 할리우드 역대 최고 개봉 주말 기록을 갈아치운 것이다.\nThis shattered the all-time Hollywood opening weekend record, surpassing the previous best set by 'Spider-Man: Brand New Day'.\n\n특히 개봉 첫날 하루에만 1억 8,000만 달러를 벌어들이며 북미 영화 역사상 최초로 개봉 첫 금요일 1억 달러 돌파라는 대기록을 작성했다.\nIn particular, by earning 180 million dollars on its opening day alone, it achieved the monumental feat of becoming the first film in North American box office history to top 100 million dollars on its first Friday.\n\n전 세계 극장가에서도 폭발적인 반응을 얻어 주말 동안 총 9억 7,500만 달러를 벌어들였다.\nIt also received an explosive reception in theaters worldwide, bringing in a total of 975 million dollars over the weekend.\n\n이 기록은 지난 2019년에 개봉한 '어벤져스: 엔드게임'의 뒤를 잇는 역대 2위의 글로벌 오프닝 성적이다.\nThis milestone marks the second-highest global opening performance in history, following 'Avengers: Endgame' released in 2019.\n\n과거 아이언맨으로 큰 사랑을 받았던 배우 로버트 다우니 주니어가 악역인 닥터 둠으로 전격 출연해 전 세계 관객들의 시선을 사로잡았다.\nActor Robert Downey Jr., who had been dearly loved as Iron Man in the past, captivated audiences worldwide with his surprise return as the villainous Doctor Doom.\n\n반면 영화 전문가들의 평가는 엇갈려 비평가 평점 웹사이트에서 41%라는 마블 영화 최저 수준의 점수를 받았다.\nOn the other hand, evaluations from film experts were divided, resulting in a score of 41% on a critic review website, among the lowest for Marvel films.\n\n하지만 실제 극장을 찾은 일반 관객의 평점은 83%로 여전히 높아 전문가 평가와는 큰 온도 차를 보였다.\nHowever, the audience score from general moviegoers was still high at 83%, revealing a stark contrast with the critics' appraisal.\n\n한편 같은 날 경쟁작으로 개봉한 영화 '듄: 파트3'도 북미에서 7,800만 달러, 해외에서 1억 300만 달러의 수입을 올리며 선전했다.\nMeanwhile, the rival film 'Dune: Part Three', which opened on the same day, also performed well, bringing in 78 million dollars in North America and 103 million dollars overseas.",
+        "vocab": [
+            {
+                "word": "흥행",
+                "meaning": "box-office success; commercial entertainment success",
+                "example_ko": "새로 나온 영화가 관객들의 입소문을 타며 큰 [흥행을] 거두었다.",
+                "example_en": "The newly released movie achieved major box-office success through word-of-mouth among viewers."
+            },
+            {
+                "word": "경신하다",
+                "meaning": "to break or update (a record)",
+                "example_ko": "그는 마라톤 경기에서 종전 기록을 1분 앞당기며 신기록을 [경신했다].",
+                "example_en": "He broke the new record in the marathon by beating the previous mark by one minute."
+            },
+            {
+                "word": "대기록",
+                "meaning": "a monumental record; a grand milestone",
+                "example_ko": "그 선수는 10년 연속 득점왕이라는 놀라운 [대기록을] 달성했다.",
+                "example_en": "That athlete achieved an astonishing milestone of being the top scorer for ten consecutive years."
+            },
+            {
+                "word": "돌파하다",
+                "meaning": "to exceed; to break through",
+                "example_ko": "이번 전시회는 개막 3일 만에 누적 관람객 백만 명을 [돌파했다].",
+                "example_en": "This exhibition surpassed one million cumulative visitors just three days after opening."
+            },
+            {
+                "word": "극장가",
+                "meaning": "theater district; the cinema world",
+                "example_ko": "크리스마스 연휴를 맞아 시내 [극장가에] 많은 인파가 몰렸다.",
+                "example_en": "A large crowd gathered in the downtown theater district for the Christmas holiday."
+            },
+            {
+                "word": "악역",
+                "meaning": "a villain; a villainous role",
+                "example_ko": "그 배우는 이번 영화에서 소름 돋는 [악역을] 완벽하게 연기했다.",
+                "example_en": "That actor flawlessly portrayed a chilling villain in this movie."
+            },
+            {
+                "word": "전격",
+                "meaning": "lightning-fast; surprise; unannounced",
+                "example_ko": "회사는 경영 위기를 극복하기 위해 구조조정을 [전격] 발표했다.",
+                "example_en": "The company made a surprise announcement of restructuring to overcome the management crisis."
+            },
+            {
+                "word": "엇갈리다",
+                "meaning": "to be mixed; to be divided; to cross paths",
+                "example_ko": "새로운 정책에 대해 전문가들 사이에서 평가가 크게 [엇갈렸다].",
+                "example_en": "Assessments of the new policy were sharply divided among experts."
+            },
+            {
+                "word": "비평가",
+                "meaning": "a critic; a reviewer",
+                "example_ko": "그는 까다롭기로 유명한 영화 [비평가들의] 찬사를 받았다.",
+                "example_en": "He received praise from movie critics who are famous for being exacting."
+            },
+            {
+                "word": "선전하다",
+                "meaning": "to put up a good fight; to perform well (in a competition)",
+                "example_ko": "우리 팀은 강팀을 상대로 끝까지 포기하지 않고 [선전했다].",
+                "example_en": "Our team fought well without giving up until the very end against a strong opponent."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-21",
         "published_at": "2026-12-21 00:16",
         "title": "조희대 대법원장 탄핵소추 규탄…대학가 학생총회 잇따라 소집",
         "body": "조희대 대법원장에 대한 국회의 탄핵소추를 규탄하는 대학가의 집단 대응 움직임이 빠르게 확산하고 있다. 지난 19일 고려대학교가 처음으로 학생총회를 열어 탄핵 규탄 결의문을 채택한 데 이어 주요 대학들이 잇따라 행동에 나섰다. 서울대학교 총학생회는 운영위원회 전원 일치로 학생총회 소집을 공식 결정했다. 오는 22일 열리는 서울대 총회에서는 국회의 탄핵소추 규탄과 헌법재판소의 공정하고 신속한 심리 촉구 등이 주요 안건으로 다뤄진다. 학생총회가 공식적으로 성립하기 위해서는 당일 재학생의 10퍼센트 이상인 1,630여 명이 직접 참석해야 한다. 연세대학교와 중앙대학교 역시 이번 주에 잇따라 학생총회를 소집하고 구체적인 대응 방안을 논의하기로 했다. 이화여대와 한양대, 서강대 등에서도 학생총회 소집을 위한 유효 서명 인원을 채우거나 서명 운동을 활발히 이어가고 있다. 이러한 반발 움직임은 서울을 넘어 부산대학교 등 지역 거점 대학으로도 점차 확대되는 모습이다. 주요 16개 대학 총학생회가 참여하는 공동포럼도 공식 대응을 예고하면서 대학가의 반발 수위는 더욱 높아질 전망이다.",

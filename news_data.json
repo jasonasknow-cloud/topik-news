@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-22",
+        "published_at": "2026-12-22 03:52",
+        "title": "조희대 대법원장 탄핵 규탄 결의안 대학가 확산…국회 앞 대규모 행진 예고",
+        "body": "국회의 조희대 대법원장 탄핵소추를 둘러싸고 대학가의 반발이 확산하고 있다. 중앙대에 이어 부산대학교 학생총회에서도 대법원장 탄핵소추를 규탄하는 결의안이 가결되었다. 부산대 총회에서는 참여 학생 3,529명 중 3,487명이 찬성표를 던져 압도적인 지지로 안건이 통과되었다. 연세대학교 역시 의사정족수를 넘겨 학생총회를 개의하고 탄핵 규탄 안건에 대한 논의에 돌입했다. 이 외에도 서강대, 서울대, 이화여대 등 주요 대학들이 잇따라 학생총회를 열고 대응 방안을 논의할 예정이다. 전국 대학 총학생회 공동행동은 서울 신촌에 모여 서강대교를 건너 국회까지 행진하는 대규모 총궐기대회를 예고했다. 이번 행진에는 30여 개 대학에서 약 5,000명의 학생이 참여할 것으로 예상된다. 대학생들은 국회의 탄핵소추 처리를 강력히 비판하며 공동 시국선언문 발표 등 후속 대응에 나설 방침이다.",
+        "translation": "국회의 조희대 대법원장 탄핵소추를 둘러싸고 대학가의 반발이 확산하고 있다.\nBacklash is spreading across university campuses over the National Assembly's impeachment of Supreme Court Chief Justice Cho Hee-dae.\n\n중앙대에 이어 부산대학교 학생총회에서도 대법원장 탄핵소추를 규탄하는 결의안이 가결되었다.\nFollowing Chung-Ang University, a resolution condemning the impeachment of the Chief Justice was also passed at the Pusan National University student general assembly.\n\n부산대 총회에서는 참여 학생 3,529명 중 3,487명이 찬성표를 던져 압도적인 지지로 안건이 통과되었다.\nAt the Pusan National University assembly, 3,487 out of 3,529 participating students voted in favor, passing the motion with overwhelming support.\n\n연세대학교 역시 의사정족수를 넘겨 학생총회를 개의하고 탄핵 규탄 안건에 대한 논의에 돌입했다.\nYonsei University also surpassed the quorum to open its student general assembly and entered into discussions regarding the impeachment condemnation agenda.\n\n이 외에도 서강대, 서울대, 이화여대 등 주요 대학들이 잇따라 학생총회를 열고 대응 방안을 논의할 예정이다.\nIn addition, major universities such as Sogang University, Seoul National University, and Ewha Womans University are scheduled to hold general assemblies one after another to discuss countermeasures.\n\n전국 대학 총학생회 공동행동은 서울 신촌에 모여 서강대교를 건너 국회까지 행진하는 대규모 총궐기대회를 예고했다.\nThe nationwide joint action of university student councils announced a large-scale general rally to gather in Sinchon, Seoul, cross the Seogang Bridge, and march toward the National Assembly.\n\n이번 행진에는 30여 개 대학에서 약 5,000명의 학생이 참여할 것으로 예상된다.\nApproximately 5,000 students from about 30 universities are expected to participate in this march.\n\n대학생들은 국회의 탄핵소추 처리를 강력히 비판하며 공동 시국선언문 발표 등 후속 대응에 나설 방침이다.\nUniversity students plan to strongly criticize the National Assembly's handling of the impeachment and pursue follow-up responses, including the release of a joint declaration on the state of affairs.",
+        "vocab": [
+            {
+                "word": "탄핵소추",
+                "meaning": "impeachment",
+                "example_ko": "법원에서 [탄핵소추]에 대한 최종 결정을 내렸다.",
+                "example_en": "The court made a final decision on the impeachment."
+            },
+            {
+                "word": "규탄하다",
+                "meaning": "to condemn, to denounce",
+                "example_ko": "시민들이 부당한 결정에 대해 목소리를 높여 [규탄했다].",
+                "example_en": "Citizens raised their voices to condemn the unfair decision."
+            },
+            {
+                "word": "결의안",
+                "meaning": "resolution",
+                "example_ko": "회의에서 새로운 운영 방침에 대한 [결의안]이 통과되었다.",
+                "example_en": "A resolution on the new operating policy was passed at the meeting."
+            },
+            {
+                "word": "가결되다",
+                "meaning": "to be passed, to be approved",
+                "example_ko": "이번 회의에서 새로운 안건이 다수의 찬성으로 [가결되었다].",
+                "example_en": "The new agenda item was approved by a majority vote at this meeting."
+            },
+            {
+                "word": "정족수",
+                "meaning": "quorum",
+                "example_ko": "회의를 시작하기 위한 [정족수]가 채워지지 않아 회의가 연기되었다.",
+                "example_en": "The meeting was postponed because the quorum required to start was not met."
+            },
+            {
+                "word": "돌입하다",
+                "meaning": "to enter into, to embark on",
+                "example_ko": "노사는 다음 주부터 본격적인 협상에 [돌입할] 예정이다.",
+                "example_en": "Labor and management are scheduled to enter into full-scale negotiations starting next week."
+            },
+            {
+                "word": "집결하다",
+                "meaning": "to assemble, to gather",
+                "example_ko": "마라톤 참가자들이 아침 일찍 광장에 [집결했다].",
+                "example_en": "Marathon participants gathered at the square early in the morning."
+            },
+            {
+                "word": "행진하다",
+                "meaning": "to march",
+                "example_ko": "군인들이 질서 있게 거리를 [행진했다].",
+                "example_en": "The soldiers marched through the streets in an orderly manner."
+            },
+            {
+                "word": "총궐기",
+                "meaning": "general uprising, mass rally",
+                "example_ko": "노동자들은 권리를 지키기 위해 [총궐기]에 나섰다.",
+                "example_en": "Workers came forward for a mass rally to defend their rights."
+            },
+            {
+                "word": "방침",
+                "meaning": "policy, plan",
+                "example_ko": "회사는 직원의 복지를 늘리는 [방침]을 세웠다.",
+                "example_en": "The company established a policy to increase employee welfare."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-22",
+        "published_at": "2026-12-22 03:52",
+        "title": "전남대·포스텍 등 전국 대학으로 '탄핵 논의' 학생총회 소집 확산",
+        "body": "수도권 대학에 이어 지방 국립대와 이공계 특성화 대학에서도 학생총회 소집이 잇따르고 있다. 전남대학교 총학생회는 조희대 대법원장 탄핵소추안에 대한 학생 사회의 입장을 정하기 위해 학생총회를 열기로 했다. 전남대 총학생회는 총회 표결을 거쳐 공식 입장을 확정하고 향후 대응 방향을 결정할 계획이다. 포스텍 총학생회 또한 대강당과 온라인을 병행해 학생총회를 개최하고 대법원장 탄핵 관련 안건을 논의한다. 포스텍은 논의 결과에 따른 후속 대응 일체를 전체학생대의원회에 위임하는 안건도 함께 심의하기로 했다. 경북대학교 총학생회 역시 오랜 회의 끝에 캠퍼스 대운동장에서 학생총회를 소집하기로 공식 결정했다. 전북대학교도 전체학생대표자회의 논의를 거쳐 전체 학생총회 개최 여부를 적극 검토 중이다. 학생 대표들은 이번 사태를 엄중하게 바라보고 있으며 학생들의 목소리를 투명하게 모으겠다고 밝혔다.",
+        "translation": "수도권 대학에 이어 지방 국립대와 이공계 특성화 대학에서도 학생총회 소집이 잇따르고 있다.\nFollowing universities in the capital region, calls for student general assemblies are continuing at regional national universities and science and engineering institutions.\n\n전남대학교 총학생회는 조희대 대법원장 탄핵소추안에 대한 학생 사회의 입장을 정하기 위해 학생총회를 열기로 했다.\nThe Chonnam National University student council decided to hold a student general assembly to determine the student body's position on the impeachment motion against Chief Justice Cho Hee-dae.\n\n전남대 총학생회는 총회 표결을 거쳐 공식 입장을 확정하고 향후 대응 방향을 결정할 계획이다.\nThe Chonnam National University student council plans to finalize its official stance through a vote at the assembly and determine the direction of future responses.\n\n포스텍 총학생회 또한 대강당과 온라인을 병행해 학생총회를 개최하고 대법원장 탄핵 관련 안건을 논의한다.\nThe POSTECH student council will also hold a student general assembly simultaneously in the main auditorium and online to discuss agenda items related to the Chief Justice's impeachment.\n\n포스텍은 논의 결과에 따른 후속 대응 일체를 전체학생대의원회에 위임하는 안건도 함께 심의하기로 했다.\nPOSTECH also decided to deliberate on a motion delegating all follow-up actions resulting from the discussions to the central student representative council.\n\n경북대학교 총학생회 역시 오랜 회의 끝에 캠퍼스 대운동장에서 학생총회를 소집하기로 공식 결정했다.\nThe Kyungpook National University student council also officially decided to convene a student general assembly at the campus stadium after a lengthy meeting.\n\n전북대학교도 전체학생대표자회의 논의를 거쳐 전체 학생총회 개최 여부를 적극 검토 중이다.\nJeonbuk National University is also actively considering whether to hold a full student general assembly following discussions at the student representative council.\n\n학생 대표들은 이번 사태를 엄중하게 바라보고 있으며 학생들의 목소리를 투명하게 모으겠다고 밝혔다.\nStudent representatives stated that they view the current situation gravely and will transparently gather the voices of the students.",
+        "vocab": [
+            {
+                "word": "소집하다",
+                "meaning": "to convene, to call together",
+                "example_ko": "대표는 긴급한 사안을 논의하기 위해 회의를 [소집했다].",
+                "example_en": "The representative convened a meeting to discuss urgent matters."
+            },
+            {
+                "word": "안건",
+                "meaning": "agenda item, proposal",
+                "example_ko": "오늘 회의에는 세 가지 중요한 [안건]이 올라왔다.",
+                "example_en": "Three important agenda items were raised at today's meeting."
+            },
+            {
+                "word": "표결",
+                "meaning": "voting, ballot",
+                "example_ko": "위원들은 긴 토론 끝에 [표결]을 진행하기로 했다.",
+                "example_en": "The committee members decided to proceed with a vote after a long discussion."
+            },
+            {
+                "word": "병행하다",
+                "meaning": "to combine, to do concurrently",
+                "example_ko": "그는 학업과 아르바이트를 무리 없이 [병행하고] 있다.",
+                "example_en": "He is combining his studies and part-time job without much trouble."
+            },
+            {
+                "word": "심의하다",
+                "meaning": "to deliberate, to review",
+                "example_ko": "위원회는 새로운 법안의 타당성을 신중하게 [심의했다].",
+                "example_en": "The committee carefully deliberated the feasibility of the new bill."
+            },
+            {
+                "word": "위임하다",
+                "meaning": "to delegate, to entrust",
+                "example_ko": "그는 중요한 결정을 부하 직원에게 [위임했다].",
+                "example_en": "He delegated the important decision to his subordinate."
+            },
+            {
+                "word": "거치다",
+                "meaning": "to go through, to undergo",
+                "example_ko": "이 제품은 엄격한 검사를 [거쳐] 완성되었다.",
+                "example_en": "This product was completed after undergoing rigorous inspection."
+            },
+            {
+                "word": "검토하다",
+                "meaning": "to examine, to review",
+                "example_ko": "서류를 꼼꼼하게 [검토한] 후에 서명해 주시기 바랍니다.",
+                "example_en": "Please examine the documents thoroughly before signing."
+            },
+            {
+                "word": "엄중하다",
+                "meaning": "to be severe, to be grave",
+                "example_ko": "정부는 이번 사건의 책임을 [엄중하게] 물을 것이다.",
+                "example_en": "The government will hold those responsible strictly and severely accountable for this incident."
+            },
+            {
+                "word": "투명하다",
+                "meaning": "to be transparent, clear",
+                "example_ko": "회사의 재정 상황은 모든 사람에게 [투명하게] 공개되어야 한다.",
+                "example_en": "The company's financial status must be transparently disclosed to everyone."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-22",
+        "published_at": "2026-12-22 03:52",
+        "title": "프로야구 두산, 박동원과 50억 원 FA 계약…대규모 전력 투자 단행",
+        "body": "프로야구 두산 베어스가 자유계약선수인 포수 박동원과 4년 최대 50억 원에 계약을 체결했다. 이번 계약은 계약금 26억 원과 연봉 총액 12억 원 등을 포함한 대형 규모의 투자다. 박동원은 통산 190홈런을 기록하며 공수 양면에서 뛰어난 기량을 보여준 베테랑 포수다. 두산 구단은 박동원이 최근 네 시즌 동안 연평균 940이닝 이상을 소화하며 높은 가치를 입증했다고 평가했다. 앞서 두산은 포수 양의지를 최대 55억 원에 잔류시키는 등 주요 자원에 막대한 자금을 투입했다. 또한 외야수 정수빈을 붙잡은 데 이어 트레이드를 통해 배정대를 영입하며 전력 보강을 마쳤다. 구단은 핵심 선수 단속과 적극적인 외부 영입을 병행하여 선수단의 경쟁력을 한층 끌어올렸다. 대규모 자금을 투입한 두산이 내년 시즌에 어떠한 성과를 거둘지 시장의 관심이 집중되고 있다.",
+        "translation": "프로야구 두산 베어스가 자유계약선수인 포수 박동원과 4년 최대 50억 원에 계약을 체결했다.\nProfessional baseball team Doosan Bears signed a four-year contract worth up to 5 billion won with free agent catcher Park Dong-won.\n\n이번 계약은 계약금 26억 원과 연봉 총액 12억 원 등을 포함한 대형 규모의 투자다.\nThis deal is a large-scale investment that includes a 2.6 billion won signing bonus and total annual salaries of 1.2 billion won.\n\n박동원은 통산 190홈런을 기록하며 공수 양면에서 뛰어난 기량을 보여준 베테랑 포수다.\nPark is a veteran catcher who has demonstrated outstanding skills in both offense and defense, recording 190 career home runs.\n\n두산 구단은 박동원이 최근 네 시즌 동안 연평균 940이닝 이상을 소화하며 높은 가치를 입증했다고 평가했다.\nThe Doosan club assessed that Park proved his high value by handling an annual average of more than 940 innings over the past four seasons.\n\n앞서 두산은 포수 양의지를 최대 55억 원에 잔류시키는 등 주요 자원에 막대한 자금을 투입했다.\nPreviously, Doosan invested massive funds into key assets, including retaining catcher Yang Eui-ji for up to 5.5 billion won.\n\n또한 외야수 정수빈을 붙잡은 데 이어 트레이드를 통해 배정대를 영입하며 전력 보강을 마쳤다.\nIn addition, after retaining outfielder Jung Soo-bin, they completed their roster reinforcement by acquiring Bae Jung-dae through a trade.\n\n구단은 핵심 선수 단속과 적극적인 외부 영입을 병행하여 선수단의 경쟁력을 한층 끌어올렸다.\nThe club heightened the team's competitiveness by combining internal player retention with aggressive external recruiting.\n\n대규모 자금을 투입한 두산이 내년 시즌에 어떠한 성과를 거둘지 시장의 관심이 집중되고 있다.\nMarket attention is focused on what kind of results Doosan, having invested large-scale capital, will achieve in the upcoming season.",
+        "vocab": [
+            {
+                "word": "체결하다",
+                "meaning": "to conclude, to sign (a contract)",
+                "example_ko": "두 회사는 어제 새로운 사업 계약을 [체결했다].",
+                "example_en": "The two companies signed a new business contract yesterday."
+            },
+            {
+                "word": "투자",
+                "meaning": "investment",
+                "example_ko": "그는 미래를 위해 새로운 기술 분야에 [투자]를 결심했다.",
+                "example_en": "He decided to make an investment in the new technology field for the future."
+            },
+            {
+                "word": "통산",
+                "meaning": "total, aggregate",
+                "example_ko": "그 선수는 [통산] 100번째 홈런을 기록했다.",
+                "example_en": "The player recorded his 100th career home run in total."
+            },
+            {
+                "word": "기량",
+                "meaning": "skill, ability",
+                "example_ko": "연습을 꾸준히 한 덕분에 그의 [기량이] 크게 늘었다.",
+                "example_en": "Thanks to steady practice, his skills improved significantly."
+            },
+            {
+                "word": "입증하다",
+                "meaning": "to prove, to demonstrate",
+                "example_ko": "그는 이번 시험 결과로 자신의 실력을 충분히 [입증했다].",
+                "example_en": "He sufficiently demonstrated his ability through this exam result."
+            },
+            {
+                "word": "잔류하다",
+                "meaning": "to remain, to stay",
+                "example_ko": "그는 외국으로 떠나지 않고 국내에 [잔류하기로] 결정했다.",
+                "example_en": "He decided to stay in the country instead of leaving abroad."
+            },
+            {
+                "word": "투입하다",
+                "meaning": "to put in, to invest (resources)",
+                "example_ko": "정부는 신도시 건설에 많은 예산을 [투입했다].",
+                "example_en": "The government put a large budget into the construction of the new city."
+            },
+            {
+                "word": "영입하다",
+                "meaning": "to recruit, to bring in",
+                "example_ko": "우리 회사는 해외에서 유능한 인재를 [영입했다].",
+                "example_en": "Our company recruited talented professionals from overseas."
+            },
+            {
+                "word": "보강하다",
+                "meaning": "to reinforce, to strengthen",
+                "example_ko": "감독은 팀의 약점을 [보강하기] 위해 훈련을 늘렸다.",
+                "example_en": "The coach increased training to reinforce the team's weaknesses."
+            },
+            {
+                "word": "성과",
+                "meaning": "achievement, result",
+                "example_ko": "지난 몇 달간의 노력이 마침내 좋은 [성과]로 이어졌다.",
+                "example_en": "The efforts of the past few months finally led to good results."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-22",
+        "published_at": "2026-12-22 03:52",
+        "title": "유럽 무대 누비는 한국 축구 해외파, 리그 연속골로 맹활약",
+        "body": "유럽 주요 프로축구 리그에서 활약하는 한국 선수들이 잇따라 공격포인트를 올리며 존재감을 과시했다. 스코틀랜드 무대에서 뛰는 김민수는 날카로운 슈팅으로 골망을 가르며 공식전 두 경기 연속골을 기록했다. 김민수는 강력한 몸싸움과 수비수를 속이는 기술로 물오른 기량을 선보이며 팀 승리에 기여했다. 같은 리그 셀틱 소속 양현준도 빠른 패스로 동료의 득점을 도우며 시즌 3호 도움을 달성했다. 두 선수의 활약 속에 소속 팀들은 스코틀랜드 리그 1위와 2위 자리를 굳건히 지켰다. 독일 분데스리가 샬케04의 황희찬 역시 묀헨글라트바흐를 상대로 선제골을 터뜨리며 두 경기 연속 득점에 성공했다. 황희찬은 특유의 돌파로 상대 수비를 무너뜨리며 팀의 승리를 이끄는 결승골의 주인공이 되었다. 한편 스페인 AT마드리드의 이강인은 풀타임에 가까운 시간을 소화했으나 공격포인트 없이 경기를 마쳤다.",
+        "translation": "유럽 주요 프로축구 리그에서 활약하는 한국 선수들이 잇따라 공격포인트를 올리며 존재감을 과시했다.\nKorean players competing in major European professional soccer leagues showed off their presence by recording consecutive attacking points.\n\n스코틀랜드 무대에서 뛰는 김민수는 날카로운 슈팅으로 골망을 가르며 공식전 두 경기 연속골을 기록했다.\nPlaying on the Scottish stage, Kim Min-soo tore the back of the net with a sharp shot, scoring in two consecutive official matches.\n\n김민수는 강력한 몸싸움과 수비수를 속이는 기술로 물오른 기량을 선보이며 팀 승리에 기여했다.\nKim contributed to his team's victory by showcasing peak skills through aggressive physical battles and deceitful moves against defenders.\n\n같은 리그 셀틱 소속 양현준도 빠른 패스로 동료의 득점을 도우며 시즌 3호 도움을 달성했다.\nYang Hyun-jun, playing for Celtic in the same league, also recorded his third assist of the season by setting up his teammate's goal with a quick pass.\n\n두 선수의 활약 속에 소속 팀들은 스코틀랜드 리그 1위와 2위 자리를 굳건히 지켰다.\nAmid the stellar performances of the two players, their respective teams firmly held onto first and second places in the Scottish league.\n\n독일 분데스리가 샬케04의 황희찬 역시 묀헨글라트바흐를 상대로 선제골을 터뜨리며 두 경기 연속 득점에 성공했다.\nHwang Hee-chan of Germany's Bundesliga club Schalke 04 also scored the opening goal against Mönchengladbach, successfully netting in two consecutive matches.\n\n황희찬은 특유의 돌파로 상대 수비를 무너뜨리며 팀의 승리를 이끄는 결승골의 주인공이 되었다.\nHwang broke through the opposing defense with his trademark dribbling, becoming the protagonist of the winning goal that led his team to victory.\n\n한편 스페인 AT마드리드의 이강인은 풀타임에 가까운 시간을 소화했으나 공격포인트 없이 경기를 마쳤다.\nMeanwhile, Lee Kang-in of Spain's Atletico Madrid played nearly full-time but finished the match without any attacking points.",
+        "vocab": [
+            {
+                "word": "활약하다",
+                "meaning": "to be active, to play a great role",
+                "example_ko": "그는 해외 무대에서 한국을 알리는 대표 선수로 [활약하고] 있다.",
+                "example_en": "He is actively playing on the overseas stage as a national representative promoting Korea."
+            },
+            {
+                "word": "과시하다",
+                "meaning": "to show off, to display",
+                "example_ko": "그는 큰 무대에서 자신의 뛰어난 실력을 마음껏 [과시했다].",
+                "example_en": "He fully displayed his outstanding skills on the big stage."
+            },
+            {
+                "word": "슈팅",
+                "meaning": "shot, shooting",
+                "example_ko": "공격수의 날카로운 [슈팅이] 골대 안으로 들어갔다.",
+                "example_en": "The forward's sharp shot went inside the goalpost."
+            },
+            {
+                "word": "물오르다",
+                "meaning": "to hit one's stride, to reach one's peak",
+                "example_ko": "요즘 그의 연기력은 [물올랐다는] 평가를 받는다.",
+                "example_en": "These days, his acting ability is evaluated as having reached its peak."
+            },
+            {
+                "word": "기여하다",
+                "meaning": "to contribute",
+                "example_ko": "자원봉사자들의 도움이 지역 발전에 크게 [기여했다].",
+                "example_en": "The help of volunteers contributed greatly to regional development."
+            },
+            {
+                "word": "달성하다",
+                "meaning": "to achieve, to accomplish",
+                "example_ko": "우리 팀은 올해 목표로 세운 판매량을 모두 [달성했다].",
+                "example_en": "Our team accomplished all the sales volume set as this year's goal."
+            },
+            {
+                "word": "선제골",
+                "meaning": "opening goal, first goal",
+                "example_ko": "경기 시작 5분 만에 우리 팀이 멋진 [선제골을] 넣었다.",
+                "example_en": "Our team scored a wonderful opening goal just five minutes into the game."
+            },
+            {
+                "word": "돌파",
+                "meaning": "breakthrough, dribbling past",
+                "example_ko": "상대 수비수의 빠른 [돌파를] 막지 못해 실점하고 말았다.",
+                "example_en": "We conceded a goal because we failed to stop the opposing defender's fast penetration."
+            },
+            {
+                "word": "결승골",
+                "meaning": "winning goal",
+                "example_ko": "후반전 종료 직전에 터진 [결승골로] 팀이 극적인 승리를 거두었다.",
+                "example_en": "The team won a dramatic victory with the winning goal scored right before the end of the second half."
+            },
+            {
+                "word": "소화하다",
+                "meaning": "to handle, to complete, to perform",
+                "example_ko": "그는 바쁜 일정 속에서도 모든 회의를 차질 없이 [소화했다].",
+                "example_en": "He handled all meetings without a hitch despite his busy schedule."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-21",
         "published_at": "2026-12-21 09:22",
         "title": "이 대통령, 5박 9일 미·페루 순방 마치고 귀국…산적한 국내 현안 해결 고심",

@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-23",
+        "published_at": "2026-12-23 01:40",
+        "title": "헌재, '재판소원' 첫 선고…대통령 상대 권한쟁의심판 결론 주목",
+        "body": "헌법재판소가 재판소원 제도가 시행된 지 9개월 만에 처음으로 관련 사건에 대한 선고를 내린다. 재판소원은 대법원에서 확정 판결을 받은 사건이라도 헌법에 위배되었는지를 헌법재판소에서 다시 다투는 제도이다. 이번 첫 선고 대상에는 제약사 녹십자가 공정거래위원회의 과징금 부과 처분에 불복해 제기한 사건이 포함되었다. 녹십자는 형사재판에서 무죄를 확정받았음에도 대법원이 심리 없이 상고를 기각해 재판청구권 등이 침해되었다고 주장했다. 아울러 수사 과정에서 영장 사본 교부를 거부당한 변호사가 평등권 침해를 이유로 청구한 사건의 결론도 함께 나온다. 헌법재판소가 법원의 판결을 취소할 경우 법원은 다시 재판을 진행해야 하므로 이번 결정에 법조계의 관심이 쏠리고 있다. 한편 국민의힘이 대법관 후보 재제청 사태와 관련하여 이재명 대통령을 상대로 청구한 권한쟁의심판 결과도 함께 발표된다. 재제청 사태를 두고 해석이 엇갈리는 상황에서 헌법재판소가 어떤 헌법적 판단을 내놓을지 주목된다.",
+        "translation": "헌법재판소가 재판소원 제도가 시행된 지 9개월 만에 처음으로 관련 사건에 대한 선고를 내린다.\nThe Constitutional Court is delivering its first ruling on related cases nine months after the implementation of the constitutional complaint against court decisions system.\n\n재판소원은 대법원에서 확정 판결을 받은 사건이라도 헌법에 위배되었는지를 헌법재판소에서 다시 다투는 제도이다.\nA constitutional complaint against a court ruling is a system where one disputes before the Constitutional Court whether a case that received a final ruling from the Supreme Court violated the Constitution.\n\n이번 첫 선고 대상에는 제약사 녹십자가 공정거래위원회의 과징금 부과 처분에 불복해 제기한 사건이 포함되었다.\nThe subject of this first ruling includes a case filed by the pharmaceutical company GC Green Cross in objection to the Fair Trade Commission's imposition of a penalty surcharge.\n\n녹십자는 형사재판에서 무죄를 확정받았음에도 대법원이 심리 없이 상고를 기각해 재판청구권 등이 침해되었다고 주장했다.\nGC Green Cross claimed that its right to a trial was infringed upon because the Supreme Court dismissed the appeal without a hearing, even though its innocence had been confirmed in a criminal trial.\n\n아울러 수사 과정에서 영장 사본 교부를 거부당한 변호사가 평등권 침해를 이유로 청구한 사건의 결론도 함께 나온다.\nIn addition, the conclusion of a case filed on the grounds of equal rights violation by a lawyer who was refused a copy of a warrant during an investigation will also be delivered.\n\n헌법재판소가 법원의 판결을 취소할 경우 법원은 다시 재판을 진행해야 하므로 이번 결정에 법조계의 관심이 쏠리고 있다.\nIf the Constitutional Court overturns the court's ruling, the court must hold a retrial, so the legal community's attention is focused on this decision.\n\n한편 국민의힘이 대법관 후보 재제청 사태와 관련하여 이재명 대통령을 상대로 청구한 권한쟁의심판 결과도 함께 발표된다.\nMeanwhile, the result of the competence dispute trial filed by the People Power Party against President Lee Jae-myung regarding the re-nomination dispute over the Supreme Court Justice candidate will also be announced together.\n\n재제청 사태를 두고 해석이 엇갈리는 상황에서 헌법재판소가 어떤 헌법적 판단을 내놓을지 주목된다.\nIn a situation where interpretations clash over the re-nomination dispute, attention is drawn to what constitutional judgment the Constitutional Court will present.",
+        "vocab": [
+            {
+                "word": "확정되다",
+                "meaning": "to be finalized, to be confirmed",
+                "example_ko": "법원의 판결이 마침내 [확정되었다].",
+                "example_en": "The court's ruling was finally confirmed."
+            },
+            {
+                "word": "불복하다",
+                "meaning": "to appeal, to refuse to submit or accept",
+                "example_ko": "피해자는 법원의 1심 판결에 [불복하여] 항소하기로 했다.",
+                "example_en": "The victim decided to appeal, refusing to accept the court's first trial ruling."
+            },
+            {
+                "word": "침해되다",
+                "meaning": "to be infringed upon, to be violated",
+                "example_ko": "사생활이 부당하게 [침해되지] 않도록 보호해야 한다.",
+                "example_en": "Privacy should be protected so that it is not unfairly infringed upon."
+            },
+            {
+                "word": "기각하다",
+                "meaning": "to dismiss, to reject",
+                "example_ko": "법원은 증거가 부족하다는 이유로 신청을 [기각했다].",
+                "example_en": "The court dismissed the application on the grounds of insufficient evidence."
+            },
+            {
+                "word": "규정하다",
+                "meaning": "to stipulate, to prescribe, to define",
+                "example_ko": "회사 규칙은 지각에 대한 벌칙을 엄격히 [규정하고] 있다.",
+                "example_en": "The company rules strictly stipulate penalties for being late."
+            },
+            {
+                "word": "엇갈리다",
+                "meaning": "to be divided, to disagree, to cross paths",
+                "example_ko": "이 문제에 대해 전문가들의 의견이 서로 [엇갈린다].",
+                "example_en": "Experts' opinions on this issue are divided."
+            },
+            {
+                "word": "주목되다",
+                "meaning": "to attract attention, to be noted",
+                "example_ko": "그 정책의 성공 여부에 많은 사람의 관심이 [주목되고] 있다.",
+                "example_en": "Many people's attention is being drawn to whether the policy succeeds."
+            },
+            {
+                "word": "다투다",
+                "meaning": "to dispute, to contest, to argue",
+                "example_ko": "두 회사는 특허권을 두고 오랫동안 법정에서 [다투었다].",
+                "example_en": "The two companies disputed over patent rights in court for a long time."
+            },
+            {
+                "word": "부과하다",
+                "meaning": "to impose, to levy",
+                "example_ko": "정부는 법을 어긴 회사에 많은 과징금을 [부과했다].",
+                "example_en": "The government imposed a heavy fine on the company that violated the law."
+            },
+            {
+                "word": "청구하다",
+                "meaning": "to claim, to demand, to petition",
+                "example_ko": "그는 공사 지연으로 발생한 손해에 대해 배상을 [청구했다].",
+                "example_en": "He claimed compensation for the damages caused by the delay in construction."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-23",
+        "published_at": "2026-12-23 01:40",
+        "title": "정부, 제2차 공공기관 지방이전 계획 발표…수도권 350여 곳 대상",
+        "body": "정부가 제2차 공공기관 지방이전 계획을 공식적으로 발표한다. 이번 발표에서는 지방으로 이전할 대상 공공기관과 지역별 구체적인 배치 방안이 공개된다. 또한 이전 기관에 근무하는 종사자들을 위한 다양한 지원책과 혁신도시의 정주 여건 개선 방안도 함께 설명된다. 발표는 국무총리와 지방시대위원장, 국토교통부 장관의 합동 브리핑으로 진행된다. 앞서 정부는 수도권에 있는 350여 곳의 공공기관을 대상으로 잔류를 최소화한다는 원칙을 세웠다. 이에 따라 정부는 내년부터 본격적인 지방 이전 작업에 착수할 예정이다. 특히 한국은행과 산업은행 등 주요 국책 금융기관이 이번 이전 대상에 포함될지가 큰 관심을 모으고 있다. 공공기관의 지방 이전이 지역 경제 활성화와 국가 균형 발전에 긍정적인 계기가 될지 주목된다.",
+        "translation": "정부가 제2차 공공기관 지방이전 계획을 공식적으로 발표한다.\nThe government is officially announcing the second phase of the public institution relocation plan to regional areas.\n\n이번 발표에서는 지방으로 이전할 대상 공공기관과 지역별 구체적인 배치 방안이 공개된다.\nIn this announcement, the target public institutions to be relocated to the provinces and the specific deployment plans by region will be unveiled.\n\n또한 이전 기관에 근무하는 종사자들을 위한 다양한 지원책과 혁신도시의 정주 여건 개선 방안도 함께 설명된다.\nIn addition, various support measures for employees working at relocating institutions and measures to improve living conditions in innovation cities will be explained together.\n\n발표는 국무총리와 지방시대위원장, 국토교통부 장관의 합동 브리핑으로 진행된다.\nThe announcement will be made through a joint briefing by the Prime Minister, the Chairperson of the Presidential Committee on Autonomy and Decentralization, and the Minister of Land, Infrastructure and Transport.\n\n앞서 정부는 수도권에 있는 350여 곳의 공공기관을 대상으로 잔류를 최소화한다는 원칙을 세웠다.\nPreviously, the government established the principle of minimizing retention targeting about 350 public institutions located in the capital area.\n\n이에 따라 정부는 내년부터 본격적인 지방 이전 작업에 착수할 예정이다.\nAccordingly, the government plans to embark on full-scale regional relocation work starting next year.\n\n특히 한국은행과 산업은행 등 주요 국책 금융기관이 이번 이전 대상에 포함될지가 큰 관심을 모으고 있다.\nIn particular, whether major state-run financial institutions such as the Bank of Korea and the Korea Development Bank will be included in this relocation target is drawing great attention.\n\n공공기관의 지방 이전이 지역 경제 활성화와 국가 균형 발전에 긍정적인 계기가 될지 주목된다.\nAttention is focused on whether the relocation of public institutions to regional areas will serve as a positive opportunity for regional economic revitalization and balanced national development.",
+        "vocab": [
+            {
+                "word": "추진하다",
+                "meaning": "to push forward, to promote",
+                "example_ko": "정부는 새로운 경제 정책을 적극적으로 [추진하고] 있다.",
+                "example_en": "The government is actively pushing forward with the new economic policy."
+            },
+            {
+                "word": "배치하다",
+                "meaning": "to deploy, to arrange, to place",
+                "example_ko": "사무실에 직원들을 효율적으로 [배치했다].",
+                "example_en": "We deployed the staff members efficiently in the office."
+            },
+            {
+                "word": "종사자",
+                "meaning": "worker, employee, practitioner",
+                "example_ko": "서비스업 [종사자들의] 근무 환경을 개선할 필요가 있다.",
+                "example_en": "It is necessary to improve the working environment for service sector workers."
+            },
+            {
+                "word": "착수하다",
+                "meaning": "to embark on, to launch, to start",
+                "example_ko": "우리는 다음 주부터 새로운 프로젝트 개발에 [착수할] 예정이다.",
+                "example_en": "We plan to embark on the development of a new project starting next week."
+            },
+            {
+                "word": "정주",
+                "meaning": "settling down, residing permanently",
+                "example_ko": "정부는 외국인 근로자의 안정적인 [정주를] 돕고 있다.",
+                "example_en": "The government is helping foreign workers settle down stably."
+            },
+            {
+                "word": "잔류하다",
+                "meaning": "to remain, to stay behind",
+                "example_ko": "일부 직원은 서울 본사에 계속 [잔류하기로] 결정했다.",
+                "example_en": "Some employees decided to remain at the Seoul headquarters."
+            },
+            {
+                "word": "개선하다",
+                "meaning": "to improve, to reform",
+                "example_ko": "회사는 고객의 불만을 듣고 서비스를 크게 [개선했다].",
+                "example_en": "The company greatly improved its service after listening to customer complaints."
+            },
+            {
+                "word": "대상",
+                "meaning": "target, subject, object",
+                "example_ko": "이번 설문 조사의 [대상은] 전국 대학생들이다.",
+                "example_en": "The subjects of this survey are university students nationwide."
+            },
+            {
+                "word": "포함되다",
+                "meaning": "to be included",
+                "example_ko": "식사 비용에 세금과 봉사료가 모두 [포함되어] 있다.",
+                "example_en": "Taxes and service charges are all included in the meal price."
+            },
+            {
+                "word": "활성화하다",
+                "meaning": "to revitalize, to activate",
+                "example_ko": "전통 시장을 [활성화하기] 위해 다양한 문화 행사가 열렸다.",
+                "example_en": "Various cultural events were held to revitalize the traditional market."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-23",
+        "published_at": "2026-12-23 01:40",
+        "title": "충남 서천서 규모 3.6 지진 발생…올해 한반도 최대 규모",
+        "body": "어제 늦은 밤 충남 서천군 동쪽 9km 지역에서 규모 3.6의 지진이 발생했다. 기상청에 따르면 이번 지진의 발생 깊이는 약 12km로 파악되었다. 기상청은 지진 발생 직후 이동 속도가 빠른 지진파를 바탕으로 규모를 4.2로 추정했으나 추후 정밀 분석을 거쳐 3.6으로 하향 조정했다. 이번 지진은 지난달 경북 상주에서 일어난 지진과 함께 올해 한반도에서 발생한 지진 중 가장 큰 규모이다. 지진이 발생한 서천 일대에서는 그릇과 창문 등이 깨질 수 있는 진도 5의 강한 흔들림이 나타났다. 인근 충남 부여와 전북 군산 등지에서도 실내에서 많은 사람이 진동을 느끼는 계기 진도 4가 관측되었다. 지진 직후 충남과 대전 소방본부에 흔들림을 느꼈다는 신고가 여러 건 접수되었으나 다행히 피해는 없었다. 기상청은 추가 지진이 발생할 가능성이 있는 만큼 주민들에게 안전에 각별히 유의해 달라고 당부했다.",
+        "translation": "어제 늦은 밤 충남 서천군 동쪽 9km 지역에서 규모 3.6의 지진이 발생했다.\nLate yesterday night, an earthquake with a magnitude of 3.6 occurred in an area 9 kilometers east of Seocheon County, South Chungcheong Province.\n\n기상청에 따르면 이번 지진의 발생 깊이는 약 12km로 파악되었다.\nAccording to the Korea Meteorological Administration, the focal depth of this earthquake was determined to be approximately 12 kilometers.\n\n기상청은 지진 발생 직후 이동 속도가 빠른 지진파를 바탕으로 규모를 4.2로 추정했으나 추후 정밀 분석을 거쳐 3.6으로 하향 조정했다.\nImmediately after the earthquake occurred, the Korea Meteorological Administration estimated the magnitude at 4.2 based on fast-moving seismic waves, but revised it downward to 3.6 through subsequent detailed analysis.\n\n이번 지진은 지난달 경북 상주에서 일어난 지진과 함께 올해 한반도에서 발생한 지진 중 가장 큰 규모이다.\nThis earthquake, along with the magnitude 3.6 quake that occurred in Sangju, North Gyeongsang Province last month, is the largest earthquake to occur on the Korean Peninsula this year.\n\n지진이 발생한 서천 일대에서는 그릇과 창문 등이 깨질 수 있는 진도 5의 강한 흔들림이 나타났다.\nIn the Seocheon area where the earthquake occurred, strong shaking of seismic intensity 5, at which dishes and windows can break, appeared.\n\n인근 충남 부여와 전북 군산 등지에서도 실내에서 많은 사람이 진동을 느끼는 계기 진도 4가 관측되었다.\nAn instrumental seismic intensity of 4, where many people indoors feel the vibration, was also observed in nearby Buyeo, South Chungcheong Province, and Gunsan, North Jeolla Province.\n\n지진 직후 충남과 대전 소방본부에 흔들림을 느꼈다는 신고가 여러 건 접수되었으나 다행히 피해는 없었다.\nImmediately after the earthquake, several reports of feeling tremors were received by the South Chungcheong and Daejeon fire headquarters, but fortunately there was no damage.\n\n기상청은 추가 지진이 발생할 가능성이 있는 만큼 주민들에게 안전에 각별히 유의해 달라고 당부했다.\nThe Korea Meteorological Administration earnestly requested residents to pay special attention to safety as there is a possibility that additional earthquakes may occur.",
+        "vocab": [
+            {
+                "word": "관측되다",
+                "meaning": "to be observed, to be spotted",
+                "example_ko": "오늘 아침 동해안에서 짙은 안개가 [관측되었다].",
+                "example_en": "Thick fog was observed along the east coast this morning."
+            },
+            {
+                "word": "추정하다",
+                "meaning": "to estimate, to presume",
+                "example_ko": "경찰은 범인의 나이를 30대 중반으로 [추정하고] 있다.",
+                "example_en": "The police estimate the suspect's age to be in his mid-30s."
+            },
+            {
+                "word": "파악되다",
+                "meaning": "to be identified, to be understood",
+                "example_ko": "사고의 정확한 원인은 아직 명확하게 [파악되지] 않았다.",
+                "example_en": "The exact cause of the accident has not yet been clearly identified."
+            },
+            {
+                "word": "조정하다",
+                "meaning": "to adjust, to revise",
+                "example_ko": "회사는 회의 일정을 다음 주 월요일로 [조정했다].",
+                "example_en": "The company adjusted the meeting schedule to next Monday."
+            },
+            {
+                "word": "반경",
+                "meaning": "radius",
+                "example_ko": "학교 [반경] 1킬로미터 이내에는 유흥업소가 들어설 수 없다.",
+                "example_en": "Entertainment establishments cannot be located within a one-kilometer radius of a school."
+            },
+            {
+                "word": "접수되다",
+                "meaning": "to be received, to be registered",
+                "example_ko": "주민센터에 불편 사항에 대한 민원이 여러 건 [접수되었다].",
+                "example_en": "Several civil complaints regarding inconveniences were received at the community center."
+            },
+            {
+                "word": "인근",
+                "meaning": "vicinity, neighboring area",
+                "example_ko": "사고 현장 [인근에] 있던 시민들이 다친 사람을 도왔다.",
+                "example_en": "Citizens in the vicinity of the accident scene helped the injured person."
+            },
+            {
+                "word": "유의하다",
+                "meaning": "to pay attention to, to be mindful of",
+                "example_ko": "겨울철에는 빙판길 미끄럼 사고에 특별히 [유의해야] 한다.",
+                "example_en": "In winter, one must pay special attention to slipping accidents on icy roads."
+            },
+            {
+                "word": "당부하다",
+                "meaning": "to ask earnestly, to request",
+                "example_ko": "선생님은 학생들에게 방학 동안 건강 관리를 잘하라고 [당부했다].",
+                "example_en": "The teacher earnestly asked the students to take good care of their health during vacation."
+            },
+            {
+                "word": "흔들림",
+                "meaning": "shaking, vibration, tremor",
+                "example_ko": "배가 거센 파도로 인해 심한 [흔들림을] 겪었다.",
+                "example_en": "The ship experienced severe shaking due to rough waves."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-23",
+        "published_at": "2026-12-23 01:40",
+        "title": "우크라이나, 자체 탄도미사일 첫 실전 타격 성공…미국 요격미사일 지원 기대",
+        "body": "우크라이나가 자체 개발한 탄도미사일이 처음으로 실전 타격에 성공했다고 볼로디미르 젤렌스키 대통령이 밝혔다. 젤렌스키 대통령은 소셜미디어를 통해 우크라이나의 FP-7 탄도미사일이 러시아 군사 목표물을 타격하는 데 성공적으로 사용되었다고 전했다. 일명 '펠리컨'으로 불리는 이 미사일은 우크라이나 방산 기업이 개발한 지상 발사형 탄도미사일이다. 다만 우크라이나 정부는 타격 대상이 된 러시아의 군사 목표물이 무엇인지에 대해서는 구체적으로 공개하지 않았다. 한편 젤렌스키 대통령은 이날 오후 도널드 트럼프 미국 대통령과 전화 통화를 나누었다. 그는 최근 며칠 사이 요격미사일 인도를 위한 추가 조치가 이루어졌으며 조만간 도착할 것으로 예상된다고 언급했다. 그러면서 방공 지원에 관한 트럼프 대통령의 결정에 감사의 뜻을 전했다. 아울러 젤렌스키 대통령은 미국 협상팀의 도움으로 포로 교환을 준비 중이며 조만간 우크라이나인 700명이 귀환하기를 기대한다고 덧붙였다.",
+        "translation": "우크라이나가 자체 개발한 탄도미사일이 처음으로 실전 타격에 성공했다고 볼로디미르 젤렌스키 대통령이 밝혔다.\nPresident Volodymyr Zelenskyy stated that Ukraine's independently developed ballistic missile has successfully carried out a combat strike for the first time.\n\n젤렌스키 대통령은 소셜미디어를 통해 우크라이나의 FP-7 탄도미사일이 러시아 군사 목표물을 타격하는 데 성공적으로 사용되었다고 전했다.\nPresident Zelenskyy conveyed via social media that Ukraine's FP-7 ballistic missile was successfully used to strike a Russian military target.\n\n일명 '펠리컨'으로 불리는 이 미사일은 우크라이나 방산 기업이 개발한 지상 발사형 탄도미사일이다.\nKnown as the 'Pelican,' this missile is a ground-launched ballistic missile developed by a Ukrainian defense company.\n\n다만 우크라이나 정부는 타격 대상이 된 러시아의 군사 목표물이 무엇인지에 대해서는 구체적으로 공개하지 않았다.\nHowever, the Ukrainian government did not disclose specifically what the targeted Russian military objective was.\n\n한편 젤렌스키 대통령은 이날 오후 도널드 트럼프 미국 대통령과 전화 통화를 나누었다.\nMeanwhile, President Zelenskyy held a phone call with U.S. President Donald Trump that afternoon.\n\n그는 최근 며칠 사이 요격미사일 인도를 위한 추가 조치가 이루어졌으며 조만간 도착할 것으로 예상된다고 언급했다.\nHe mentioned that additional steps for the delivery of interceptor missiles had been taken in recent days and that they are expected to arrive soon.\n\n그러면서 방공 지원에 관한 트럼프 대통령의 결정에 감사의 뜻을 전했다.\nHe also expressed gratitude for President Trump's decision regarding air defense support.\n\n아울러 젤렌스키 대통령은 미국 협상팀의 도움으로 포로 교환을 준비 중이며 조만간 우크라이나인 700명이 귀환하기를 기대한다고 덧붙였다.\nIn addition, President Zelenskyy added that they are preparing a prisoner exchange with the help of the U.S. negotiation team and that he anticipates 700 Ukrainians returning home soon.",
+        "vocab": [
+            {
+                "word": "타격",
+                "meaning": "strike, hit, blow",
+                "example_ko": "폭우로 인해 농작물이 큰 [타격을] 입었다.",
+                "example_en": "Crops suffered a major blow due to the heavy rain."
+            },
+            {
+                "word": "인도",
+                "meaning": "handover, delivery",
+                "example_ko": "회사는 주문받은 제품의 [인도를] 제때 마쳤다.",
+                "example_en": "The company completed the delivery of the ordered products on time."
+            },
+            {
+                "word": "투입되다",
+                "meaning": "to be deployed, to be committed",
+                "example_ko": "산불 진화를 위해 수백 명의 소방관이 현장에 [투입되었다].",
+                "example_en": "Hundreds of firefighters were deployed to the scene to extinguish the forest fire."
+            },
+            {
+                "word": "자체",
+                "meaning": "oneself, own, in-house",
+                "example_ko": "우리 회사는 기술을 다른 곳에 의존하지 않고 [자체] 개발했다.",
+                "example_en": "Our company developed the technology in-house without relying on others."
+            },
+            {
+                "word": "조만간",
+                "meaning": "soon, in the near future",
+                "example_ko": "친구와 [조만간] 다시 만나서 식사하기로 약속했다.",
+                "example_en": "I promised to meet my friend again soon to have a meal."
+            },
+            {
+                "word": "언급하다",
+                "meaning": "to mention, to refer to",
+                "example_ko": "발표자는 강연 중에 기후 변화의 위험성을 자주 [언급했다].",
+                "example_en": "The speaker frequently mentioned the dangers of climate change during the lecture."
+            },
+            {
+                "word": "갈등을 빚다",
+                "meaning": "to experience conflict, to clash",
+                "example_ko": "두 부서는 예산 배분 문제를 두고 서로 [갈등을 빚었다].",
+                "example_en": "The two departments clashed with each other over the issue of budget allocation."
+            },
+            {
+                "word": "교환하다",
+                "meaning": "to exchange, to swap",
+                "example_ko": "우리는 서로의 전화번호를 [교환하고] 헤어졌다.",
+                "example_en": "We exchanged each other's phone numbers and parted."
+            },
+            {
+                "word": "귀환하다",
+                "meaning": "to return, to come back home",
+                "example_ko": "해외 파병을 마친 군인들이 무사히 고국으로 [귀환했다].",
+                "example_en": "The soldiers who completed their overseas deployment safely returned to their home country."
+            },
+            {
+                "word": "협상",
+                "meaning": "negotiation",
+                "example_ko": "노사 양측은 임금 인상을 두고 진지한 [협상을] 벌였다.",
+                "example_en": "Both labor and management held serious negotiations over wage increases."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-22",
         "published_at": "2026-12-22 11:37",
         "title": "국민의힘, 한준호 행안부 장관 지역구 찾아 사퇴 촉구 시위",

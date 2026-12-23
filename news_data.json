@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-24",
+        "published_at": "2026-12-24 01:31",
+        "title": "한준호 행안부 장관, 본인 관련 수사 직무 중지…경찰 인사권은 유지",
+        "body": "한준호 행정안전부 장관이 자신과 관련된 고발 사건의 수사와 관련해 직무 회피를 신청하고 직무 중지 명령을 받았다. 이에 따라 한 장관은 해당 고발 사건에 대한 경찰 수사가 완전히 끝날 때까지 관련 보고를 받거나 어떠한 지시도 내릴 수 없게 되었다. 한 장관은 인사청문회 당시부터 공직자로서 이해충돌을 방지하기 위해 관련 사안을 회피하겠다는 뜻을 밝힌 바 있다. 그러나 법령에 규정된 경찰에 대한 인사권 행사는 이번 직무 회피 대상에서 제외되었다. 수사의 공정성을 확보하기 위해 경찰 고위직 인사 제청권을 행사할 때 경찰청장의 추천권을 최대한 존중하기로 방침을 정했다. 또한 수사팀에 부당한 영향력을 행사하거나 불이익을 주는 일이 없도록 주의하라는 내용도 이번 조치에 포함되었다. 한편 중대범죄수사청은 한 장관의 학력 허위 기재 의혹 등 고발 사건 4건을 모두 경찰로 넘겼다. 중수청은 3건은 법상 중대범죄가 아니라고 판단했고, 나머지 1건은 경찰이 이미 수사 중인 점을 고려했다고 설명했다. 원래 행정안전부 장관은 경찰의 개별 사건을 직접 지휘할 권한이 없었기 때문에 실질적인 직무 변화는 크지 않을 것으로 보인다.",
+        "translation": "한준호 행정안전부 장관이 자신과 관련된 고발 사건의 수사와 관련해 직무 회피를 신청하고 직무 중지 명령을 받았다.\nMinister of the Interior and Safety Han Jun-ho requested recusal from duties regarding the investigation of complaint cases involving himself and received an order to suspend his duties.\n\n이에 따라 한 장관은 해당 고발 사건에 대한 경찰 수사가 완전히 끝날 때까지 관련 보고를 받거나 어떠한 지시도 내릴 수 없게 되었다.\nAccordingly, Minister Han cannot receive related reports or give any instructions until the police investigation into the complaint cases is completely finished.\n\n한 장관은 인사청문회 당시부터 공직자로서 이해충돌을 방지하기 위해 관련 사안을 회피하겠다는 뜻을 밝힌 바 있다.\nMinister Han had stated since his confirmation hearings his intention to recuse himself from related matters to prevent conflicts of interest as a public official.\n\n그러나 법령에 규정된 경찰에 대한 인사권 행사는 이번 직무 회피 대상에서 제외되었다.\nHowever, exercising personnel authority over the police as stipulated by laws and regulations was excluded from this recusal of duties.\n\n수사의 공정성을 확보하기 위해 경찰 고위직 인사 제청권을 행사할 때 경찰청장의 추천권을 최대한 존중하기로 방침을 정했다.\nTo ensure the fairness of the investigation, a policy was set to respect the Commissioner General of the Korean National Police Agency's right of recommendation as much as possible when exercising the right to recommend high-ranking police appointments.\n\n또한 수사팀에 부당한 영향력을 행사하거나 불이익을 주는 일이 없도록 주의하라는 내용도 이번 조치에 포함되었다.\nIn addition, this measure included instructions to take care that no unfair influence is exerted or disadvantages imposed on the investigation team.\n\n한편 중대범죄수사청은 한 장관의 학력 허위 기재 의혹 등 고발 사건 4건을 모두 경찰로 넘겼다.\nMeanwhile, the Major Crimes Investigation Agency transferred all four complaint cases involving Minister Han, including allegations of false educational background records, to the police.\n\n중수청은 3건은 법상 중대범죄가 아니라고 판단했고, 나머지 1건은 경찰이 이미 수사 중인 점을 고려했다고 설명했다.\nThe agency explained that it determined three cases were not major crimes under the law and took into account that the police were already investigating the remaining one.\n\n원래 행정안전부 장관은 경찰의 개별 사건을 직접 지휘할 권한이 없었기 때문에 실질적인 직무 변화는 크지 않을 것으로 보인다.\nBecause the Minister of the Interior and Safety originally had no authority to directly direct individual police cases, substantial changes in his duties are seen as not significant.",
+        "vocab": [
+            {
+                "word": "직무",
+                "meaning": "duty, official job, task",
+                "example_ko": "공무원은 맡은 [직무]를 성실하게 수행해야 한다.",
+                "example_en": "Public officials must sincerely carry out their assigned duties."
+            },
+            {
+                "word": "회피하다",
+                "meaning": "to evade, to avoid, to recuse oneself",
+                "example_ko": "그는 곤란한 질문을 받자 대답을 [회피했다].",
+                "example_en": "He avoided answering when he received a difficult question."
+            },
+            {
+                "word": "고발",
+                "meaning": "complaint, accusation, formal report",
+                "example_ko": "시민 단체는 불법 행위를 발견하고 경찰에 [고발했다].",
+                "example_en": "The civic group discovered illegal activities and reported them to the police."
+            },
+            {
+                "word": "이해충돌",
+                "meaning": "conflict of interest",
+                "example_ko": "회사는 공정한 거래를 위해 직원들의 [이해충돌]을 엄격히 금지한다.",
+                "example_en": "The company strictly forbids employees' conflict of interest to ensure fair transactions."
+            },
+            {
+                "word": "공정성",
+                "meaning": "fairness, impartiality",
+                "example_ko": "심사위원들은 평가의 [공정성을] 지키기 위해 노력했다.",
+                "example_en": "The judges made efforts to maintain the fairness of the evaluation."
+            },
+            {
+                "word": "제청권",
+                "meaning": "right of recommendation or proposal",
+                "example_ko": "장관은 관련 법률에 따라 고위 간부의 임명 [제청권을] 가진다.",
+                "example_en": "The minister has the right to recommend the appointment of senior officials under relevant laws."
+            },
+            {
+                "word": "불이익",
+                "meaning": "disadvantage, penalty",
+                "example_ko": "규칙을 어기면 평가에서 큰 [불이익을] 받을 수 있습니다.",
+                "example_en": "If you break the rules, you may receive a big disadvantage in the evaluation."
+            },
+            {
+                "word": "이첩하다",
+                "meaning": "to transfer, to hand over (a case or document)",
+                "example_ko": "감사관은 추가 조사를 위해 사건을 검찰로 [이첩했다].",
+                "example_en": "The auditor transferred the case to the prosecution for further investigation."
+            },
+            {
+                "word": "허위",
+                "meaning": "falsehood, lie, untruth",
+                "example_ko": "서류에 [허위] 정보를 적으면 법적 처벌을 받게 됩니다.",
+                "example_en": "If you write false information on documents, you will face legal punishment."
+            },
+            {
+                "word": "실질적",
+                "meaning": "substantial, actual, practical",
+                "example_ko": "양측은 문제 해결을 위해 [실질적인] 대화를 시작하기로 합의했다.",
+                "example_en": "Both sides agreed to begin practical dialogue to resolve the problem."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-24",
+        "published_at": "2026-12-24 01:31",
+        "title": "피치, 한국 국가신용등급 'AA-' 유지…등급 전망도 '안정적'",
+        "body": "국제 신용평가사인 피치가 한국의 국가신용등급을 기존과 같은 'AA-'로 유지하고 등급 전망도 '안정적'으로 발표했다. 피치는 인공지능 산업이 이끄는 견조한 경제 성장과 활발한 반도체 수출, 양호한 대외건전성을 긍정적으로 평가했다고 밝혔다. 이에 따라 한국 경제가 올해 3.8%, 내년에는 3.7%의 높은 성장률을 기록할 것으로 내다봤다. 특히 세계 메모리 반도체 시장을 선도하는 한국의 수출 호황이 중동 전쟁으로 인한 에너지 가격 상승 영향을 크게 줄였다고 분석했다. 다만 향후 세계적인 인공지능 수요가 급격히 줄어들거나 반도체 가격이 조정되는 것은 경제 성장에 위험 요인이 될 수 있다고 지적했다. 피치는 생산가능인구 감소를 고려해 한국의 잠재성장률을 1.9% 수준으로 추정했다. 그럼에도 불구하고 인공지능과 첨단산업에 대한 정부의 지속적인 투자가 장기적인 생산성을 높이는 데 도움을 줄 것이라고 덧붙였다. 또한 반도체 실적 호조로 세금이 많이 걷히면서 정부의 재정 전망도 눈에 띄게 개선되었다고 평가했다. 재정경제부는 이번 결과에 대해 한국 경제의 튼튼한 기초체력과 안정적인 정책 운용에 대한 국제사회의 신뢰를 확인한 것이라고 환영했다.",
+        "translation": "국제 신용평가사인 피치가 한국의 국가신용등급을 기존과 같은 'AA-'로 유지하고 등급 전망도 '안정적'으로 발표했다.\nInternational credit rating agency Fitch announced that it maintains South Korea's sovereign credit rating at the existing 'AA-' and its rating outlook as 'stable.'\n\n피치는 인공지능 산업이 이끄는 견조한 경제 성장과 활발한 반도체 수출, 양호한 대외건전성을 긍정적으로 평가했다고 밝혔다.\nFitch stated that it positively evaluated solid economic growth led by the artificial intelligence industry, robust semiconductor exports, and favorable external soundness.\n\n이에 따라 한국 경제가 올해 3.8%, 내년에는 3.7%의 높은 성장률을 기록할 것으로 내다봤다.\nAccordingly, it forecast that the South Korean economy will record high growth rates of 3.8% this year and 3.7% next year.\n\n특히 세계 메모리 반도체 시장을 선도하는 한국의 수출 호황이 중동 전쟁으로 인한 에너지 가격 상승 영향을 크게 줄였다고 분석했다.\nIn particular, it analyzed that South Korea's export boom leading the global memory semiconductor market largely offset the impact of rising energy prices caused by the war in the Middle East.\n\n다만 향후 세계적인 인공지능 수요가 급격히 줄어들거나 반도체 가격이 조정되는 것은 경제 성장에 위험 요인이 될 수 있다고 지적했다.\nHowever, it pointed out that a sharp decline in global artificial intelligence demand or an adjustment in semiconductor prices in the future could become risk factors for economic growth.\n\n피치는 생산가능인구 감소를 고려해 한국의 잠재성장률을 1.9% 수준으로 추정했다.\nTaking into account the decline in the working-age population, Fitch estimated South Korea's potential growth rate at around 1.9%.\n\n그럼에도 불구하고 인공지능과 첨단산업에 대한 정부의 지속적인 투자가 장기적인 생산성을 높이는 데 도움을 줄 것이라고 덧붙였다.\nNonetheless, it added that the government's continuous investment in artificial intelligence and high-tech industries will help raise long-term productivity.\n\n또한 반도체 실적 호조로 세금이 많이 걷히면서 정부의 재정 전망도 눈에 띄게 개선되었다고 평가했다.\nIt also assessed that the government's fiscal outlook improved noticeably as more taxes were collected due to favorable semiconductor performance.\n\n재정경제부는 이번 결과에 대해 한국 경제의 튼튼한 기초체력과 안정적인 정책 운용에 대한 국제사회의 신뢰를 확인한 것이라고 환영했다.\nThe Ministry of Economy and Finance welcomed the result, stating that it reaffirmed the international community's trust in the solid fundamentals and stable policy management of the Korean economy.",
+        "vocab": [
+            {
+                "word": "신용등급",
+                "meaning": "credit rating",
+                "example_ko": "은행에서 대출을 받으려면 개인 [신용등급을] 잘 관리해야 한다.",
+                "example_en": "To get a loan from a bank, you need to manage your personal credit rating well."
+            },
+            {
+                "word": "견조하다",
+                "meaning": "to be solid, steady, robust",
+                "example_ko": "국내 소비 시장은 어려운 환경 속에서도 [견조한] 성장세를 이어가고 있다.",
+                "example_en": "The domestic consumer market continues steady growth despite difficult conditions."
+            },
+            {
+                "word": "대외건전성",
+                "meaning": "external soundness, financial health toward outside markets",
+                "example_ko": "외환보유액이 늘어나면서 국가 경제의 [대외건전성을] 높이는 데 기여했다.",
+                "example_en": "The increase in foreign exchange reserves contributed to improving the external soundness of the national economy."
+            },
+            {
+                "word": "선도하다",
+                "meaning": "to lead, to spearhead",
+                "example_ko": "그 기업은 혁신적인 기술력으로 세계 시장을 [선도하고] 있다.",
+                "example_en": "That enterprise is leading the global market with innovative technology."
+            },
+            {
+                "word": "호황",
+                "meaning": "economic boom, prosperous season",
+                "example_ko": "최근 관광 산업이 큰 [호황을] 누리고 있다.",
+                "example_en": "Recently, the tourism industry has been enjoying a huge boom."
+            },
+            {
+                "word": "잠재성장률",
+                "meaning": "potential growth rate",
+                "example_ko": "저출생 문제가 심각해지면서 국가의 [잠재성장률을] 떨어뜨리고 있다.",
+                "example_en": "As the low birth rate problem worsens, it is lowering the nation's potential growth rate."
+            },
+            {
+                "word": "생산성",
+                "meaning": "productivity",
+                "example_ko": "업무 방식을 개선하자 공장의 작업 [생산성을] 크게 끌어올렸다.",
+                "example_en": "Improving work methods significantly raised the factory's operational productivity."
+            },
+            {
+                "word": "호조",
+                "meaning": "favorable trend, good condition",
+                "example_ko": "수출 [호조를] 바탕으로 올해 기업의 영업이익이 크게 늘었습니다.",
+                "example_en": "Thanks to a favorable trend in exports, the company's operating profit increased significantly this year."
+            },
+            {
+                "word": "재정",
+                "meaning": "public finance, fiscal affairs",
+                "example_ko": "정부는 내년도 국가 [재정을] 투명하고 건전하게 운영하겠다고 약속했다.",
+                "example_en": "The government promised to run the state finance transparently and soundly next year."
+            },
+            {
+                "word": "기초체력",
+                "meaning": "economic fundamentals, basic strength",
+                "example_ko": "이 회사는 탄탄한 기술적 [기초체력이] 있어서 위기에도 흔들리지 않는다.",
+                "example_en": "This company has strong technological fundamentals, so it does not waver even in a crisis."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-24",
+        "published_at": "2026-12-24 01:31",
+        "title": "전국 32개 대학 총학생회, 국회 앞 행진하며 '권력 남용 규탄' 시국선언",
+        "body": "전국 32개 대학 총학생회가 참여한 대학생들이 서울 신촌과 국회 앞에서 대법원장 탄핵소추를 규탄하는 대규모 집회를 열었다. 참가자들은 신촌에서 모여 서강대교를 건너 국회까지 질서 있게 도보로 행진하며 목소리를 높였다. 이들은 현장에서 공동 시국선언문을 발표하고 이번 탄핵소추를 사법부에 가한 정치적 보복이자 명백한 권력 남용으로 규정했다. 이어 어떠한 권력이라도 민주주의와 헌법 질서를 파괴하려 한다면 대학사회가 앞장서서 책임을 물어야 한다고 주장했다. 다만 이번 움직임이 대법원장 개인이나 특정 정치 세력을 편드는 것은 아니라고 분명하게 선을 그었다. 사법부 역시 삼권분립의 원칙에 따라 적절하게 견제되어야 하지만 부당한 정치적 압박은 중단되어야 한다는 입장이다. 또한 학생들이 상황을 잘 모른다는 여당의 지적에 대해 권력 스스로가 민주주의 원리를 되돌아보아야 한다고 반박했다. 집회 참가 인원은 처음에 2,500명 수준이었으나 국회 앞에 도착할 무렵에는 8,000명을 훌쩍 넘어섰다. 주최 측은 자체 설문조사에서 대다수 학생이 탄핵에 반대했다고 밝히며 앞으로도 추가적인 행동을 이어가겠다고 예고했다.",
+        "translation": "전국 32개 대학 총학생회가 참여한 대학생들이 서울 신촌과 국회 앞에서 대법원장 탄핵소추를 규탄하는 대규모 집회를 열었다.\nUniversity students, joined by student councils from 32 universities nationwide, held large-scale rallies in front of Sinchon and the National Assembly in Seoul denouncing the impeachment motion against the Chief Justice of the Supreme Court.\n\n참가자들은 신촌에서 모여 서강대교를 건너 국회까지 질서 있게 도보로 행진하며 목소리를 높였다.\nParticipants gathered in Sinchon, crossed the Seogang Bridge, and marched on foot in an orderly manner to the National Assembly, raising their voices.\n\n이들은 현장에서 공동 시국선언문을 발표하고 이번 탄핵소추를 사법부에 가한 정치적 보복이자 명백한 권력 남용으로 규정했다.\nThey announced a joint declaration on the state of affairs at the scene, defining this impeachment motion as political retaliation inflicted on the judiciary and an explicit abuse of power.\n\n이어 어떠한 권력이라도 민주주의와 헌법 질서를 파괴하려 한다면 대학사회가 앞장서서 책임을 물어야 한다고 주장했다.\nThey further asserted that if any power attempts to destroy democracy and the constitutional order, the university community must take the lead in holding it accountable.\n\n다만 이번 움직임이 대법원장 개인이나 특정 정치 세력을 편드는 것은 아니라고 분명하게 선을 그었다.\nHowever, they clearly drew a line stating that this movement is not taking the side of the Chief Justice as an individual or any specific political faction.\n\n사법부 역시 삼권분립의 원칙에 따라 적절하게 견제되어야 하지만 부당한 정치적 압박은 중단되어야 한다는 입장이다.\nTheir position is that while the judiciary must also be properly checked in accordance with the principle of separation of powers, unjust political pressure must cease.\n\n또한 학생들이 상황을 잘 모른다는 여당의 지적에 대해 권력 스스로가 민주주의 원리를 되돌아보아야 한다고 반박했다.\nIn addition, regarding the ruling party's remark that students do not understand the situation well, they rebutted that the power itself should reflect on the principles of democracy.\n\n집회 참가 인원은 처음에 2,500명 수준이었으나 국회 앞에 도착할 무렵에는 8,000명을 훌쩍 넘어섰다.\nThe number of rally participants was around 2,500 at first, but well exceeded 8,000 by the time they arrived in front of the National Assembly.\n\n주최 측은 자체 설문조사에서 대다수 학생이 탄핵에 반대했다고 밝히며 앞으로도 추가적인 행동을 이어가겠다고 예고했다.\nThe organizers stated that in their own survey, the vast majority of students opposed the impeachment, and foreshadowed that they would continue additional actions going forward.",
+        "vocab": [
+            {
+                "word": "탄핵소추",
+                "meaning": "impeachment prosecution, impeachment motion",
+                "example_ko": "국회는 법을 어긴 고위 공직자에 대한 [탄핵소추를] 의결했다.",
+                "example_en": "The National Assembly voted on an impeachment motion against a high-ranking official who broke the law."
+            },
+            {
+                "word": "규탄하다",
+                "meaning": "to condemn, to denounce",
+                "example_ko": "시민들은 불법 행위를 저지른 기업을 강력히 [규탄하는] 목소리를 냈다.",
+                "example_en": "Citizens raised their voices strongly condemning the company that committed illegal acts."
+            },
+            {
+                "word": "시국선언",
+                "meaning": "declaration on the state of affairs",
+                "example_ko": "교수들은 사회적 갈등을 해결하라는 내용의 [시국선언을] 발표했다.",
+                "example_en": "Professors announced a declaration on the state of affairs calling for the resolution of social conflict."
+            },
+            {
+                "word": "사법부",
+                "meaning": "the judiciary, judicial branch",
+                "example_ko": "공정한 재판을 보장하기 위해서는 [사법부의] 독립이 무엇보다 중요하다.",
+                "example_en": "In order to ensure fair trials, the independence of the judiciary is more important than anything else."
+            },
+            {
+                "word": "남용",
+                "meaning": "abuse, misuse",
+                "example_ko": "권한의 과도한 [남용을] 막기 위해 법률 규정이 강화되었습니다.",
+                "example_en": "Legal regulations were strengthened to prevent the excessive abuse of authority."
+            },
+            {
+                "word": "선을 긋다",
+                "meaning": "to draw a line, to set boundaries, to dissociate oneself",
+                "example_ko": "그는 이번 사건과 자신은 아무런 관련이 없다며 분명히 [선을 그었다].",
+                "example_en": "He clearly drew a line, stating that he had nothing to do with this incident."
+            },
+            {
+                "word": "삼권분립",
+                "meaning": "separation of the three powers of government",
+                "example_ko": "[삼권분립은] 한 기관이 권력을 독점하는 것을 막는 민주주의의 기본 원칙이다.",
+                "example_en": "The separation of powers is a fundamental principle of democracy that prevents one institution from monopolizing power."
+            },
+            {
+                "word": "견제되다",
+                "meaning": "to be checked, to be kept in check",
+                "example_ko": "민주 사회에서는 어떤 권력도 다른 기관에 의해 적절히 [견제되어야] 한다.",
+                "example_en": "In a democratic society, any power must be properly kept in check by other institutions."
+            },
+            {
+                "word": "반박하다",
+                "meaning": "to refute, to rebut",
+                "example_ko": "전문가는 사실과 다른 언론 보도 내용에 대해 조목조목 [반박했다].",
+                "example_en": "The expert refuted point by point the contents of the media report that differed from the facts."
+            },
+            {
+                "word": "예고하다",
+                "meaning": "to announce in advance, to herald, to foreshadow",
+                "example_ko": "기상청은 내일부터 전국에 강한 비가 내릴 것이라고 [예고했다].",
+                "example_en": "The meteorological agency announced in advance that heavy rain would fall nationwide starting tomorrow."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-24",
+        "published_at": "2026-12-24 01:31",
+        "title": "미 의회 통과한 '대중 반도체 통제법'…트럼프 대통령 서명 앞두고 고심",
+        "body": "미국산 첨단 반도체가 중국으로 들어가지 못하도록 막는 강력한 수출 통제 법안이 미국 의회를 만장일치로 통과했다. 이제 법안이 효력을 발휘하기까지 도널드 트럼프 대통령의 서명 절차만 남겨둔 상황이다. 이번 법안은 미국 의회 역사상 가장 포괄적이고 강력한 대중국 수출 통제 법안으로 평가받고 있다. 하지만 트럼프 대통령은 이 조치가 오히려 미국 반도체 산업에 심각한 피해를 줄 수 있다며 깊은 고민에 빠졌다. 실제로 뉴욕 증시에서는 중국 고객과의 거래가 끊길 수 있다는 불안감 때문에 주요 반도체 기업들의 주가가 큰 폭으로 떨어졌다. 중국 정부 역시 미국의 잘못된 조치에 대해 강력한 보복을 가하겠다고 경고하며 긴장을 높였다. 여기에 두 강대국의 기술 갈등 사이에 끼어 있는 유럽과 일본 등 동맹국들마저 일방적인 통제 조치에 크게 반발하고 있다. 트럼프 대통령이 법안에 서명하면 미중 간의 무역 갈등이 다시 폭발할 수 있고 거부권을 행사하기도 쉽지 않은 처지이다. 이에 따라 전문가들 사이에서는 대통령이 서명과 거부권 행사 모두를 피한 채 열흘 뒤 법안이 자동으로 발효되도록 둘 수 있다는 전망이 나온다.",
+        "translation": "미국산 첨단 반도체가 중국으로 들어가지 못하도록 막는 강력한 수출 통제 법안이 미국 의회를 만장일치로 통과했다.\nA powerful export control bill preventing American advanced semiconductors from entering China passed the U.S. Congress unanimously.\n\n이제 법안이 효력을 발휘하기까지 도널드 트럼프 대통령의 서명 절차만 남겨둔 상황이다.\nNow, only the signing procedure by President Donald Trump remains before the bill takes effect.\n\n이번 법안은 미국 의회 역사상 가장 포괄적이고 강력한 대중국 수출 통제 법안으로 평가받고 있다.\nThis bill is evaluated as the most comprehensive and powerful export control bill against China in the history of the U.S. Congress.\n\n하지만 트럼프 대통령은 이 조치가 오히려 미국 반도체 산업에 심각한 피해를 줄 수 있다며 깊은 고민에 빠졌다.\nHowever, President Trump has fallen into deep contemplation, saying that this measure could rather cause serious damage to the American semiconductor industry.\n\n실제로 뉴욕 증시에서는 중국 고객과의 거래가 끊길 수 있다는 불안감 때문에 주요 반도체 기업들의 주가가 큰 폭으로 떨어졌다.\nIn fact, in the New York stock market, stock prices of major semiconductor companies fell sharply due to anxiety that transactions with Chinese customers could be severed.\n\n중국 정부 역시 미국의 잘못된 조치에 대해 강력한 보복을 가하겠다고 경고하며 긴장을 높였다.\nThe Chinese government also heightened tensions by warning that it would inflict strong retaliation against the United States' wrongful measures.\n\n여기에 두 강대국의 기술 갈등 사이에 끼어 있는 유럽과 일본 등 동맹국들마저 일방적인 통제 조치에 크게 반발하고 있다.\nOn top of this, even allies such as Europe and Japan, caught between the technological conflict of the two superpowers, are pushing back strongly against unilateral control measures.\n\n트럼프 대통령이 법안에 서명하면 미중 간의 무역 갈등이 다시 폭발할 수 있고 거부권을 행사하기도 쉽지 않은 처지이다.\nIf President Trump signs the bill, trade conflicts between the U.S. and China could erupt again, and he is also in a plight where exercising a veto is not easy.\n\n이에 따라 전문가들 사이에서는 대통령이 서명과 거부권 행사 모두를 피한 채 열흘 뒤 법안이 자동으로 발효되도록 둘 수 있다는 전망이 나온다.\nAccordingly, an outlook is emerging among experts that the president could avoid both signing and exercising a veto, leaving the bill to take effect automatically after ten days.",
+        "vocab": [
+            {
+                "word": "만장일치",
+                "meaning": "unanimity, unanimous agreement",
+                "example_ko": "위원회 회원들은 새로운 규칙 도입 안건을 [만장일치로] 통과시켰다.",
+                "example_en": "The committee members unanimously passed the agenda for introducing new rules."
+            },
+            {
+                "word": "발효되다",
+                "meaning": "to take effect, to come into force",
+                "example_ko": "두 나라 사이에 맺은 새로운 무역 협정이 다음 달부터 본격적으로 [발효된다].",
+                "example_en": "The new trade agreement reached between the two countries will take effect in earnest starting next month."
+            },
+            {
+                "word": "포괄적",
+                "meaning": "comprehensive, broad",
+                "example_ko": "정부는 경제 문제를 해결하기 위해 다양한 분야를 아우르는 [포괄적인] 대책을 세웠다.",
+                "example_en": "The government set up comprehensive measures covering diverse fields to resolve economic problems."
+            },
+            {
+                "word": "거래",
+                "meaning": "transaction, business deal, trade",
+                "example_ko": "그 가게는 손님들과 신뢰를 바탕으로 안전한 [거래를] 유지하고 있다.",
+                "example_en": "That store maintains safe transactions with customers based on trust."
+            },
+            {
+                "word": "보복",
+                "meaning": "retaliation, revenge",
+                "example_ko": "상대방의 공격에 대해 즉각적인 군사적 [보복을] 가하겠다는 발표가 나왔다.",
+                "example_en": "An announcement came out stating that immediate military retaliation would be inflicted against the opponent's attack."
+            },
+            {
+                "word": "동맹국",
+                "meaning": "ally, allied nation",
+                "example_ko": "두 나라는 오랜 세월 동안 서로를 돕는 가까운 [동맹국으로] 지내 왔다.",
+                "example_en": "The two countries have lived as close allies helping each other for many years."
+            },
+            {
+                "word": "일방적",
+                "meaning": "unilateral, one-sided",
+                "example_ko": "어느 한쪽의 [일방적인] 주장만 듣고 결정을 내리는 것은 옳지 않다.",
+                "example_en": "It is not right to make a decision by listening only to one side's unilateral claim."
+            },
+            {
+                "word": "반발하다",
+                "meaning": "to push back, to oppose, to resist",
+                "example_ko": "시민들은 세금을 갑자기 올리겠다는 정부의 방침에 거세게 [반발했다].",
+                "example_en": "Citizens pushed back strongly against the government's policy to suddenly raise taxes."
+            },
+            {
+                "word": "거부권",
+                "meaning": "veto power",
+                "example_ko": "대통령은 의회가 통과시킨 법안에 대해 [거부권을] 행사할 수 있다.",
+                "example_en": "The president can exercise veto power over a bill passed by congress."
+            },
+            {
+                "word": "처지",
+                "meaning": "situation, circumstances, plight",
+                "example_ko": "그는 사업에 실패하여 경제적으로 몹시 곤란한 [처지에] 놓이게 되었다.",
+                "example_en": "Having failed in business, he was put in a very difficult economic plight."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-23",
         "published_at": "2026-12-23 10:14",
         "title": "서울중앙지법 전체판사회의 개최…대법원장 탄핵소추 규탄 논의",

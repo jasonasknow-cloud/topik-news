@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 01:23",
+        "title": "정부, 비대면진료 정식 시행…규제 기준 둘러싸고 이용자와 의료계 반발",
+        "body": "병원에 직접 가지 않고 진료를 받는 비대면진료가 본격적으로 정식 시행되었다. 정부는 환자의 안전과 이용자의 편의를 함께 고려해 새로운 세부 기준을 마련했다고 밝혔다. 그러나 제도 시행 첫날부터 서비스를 이용하는 국민과 의료계 양쪽 모두에서 불만이 터져 나왔다. 새 기준에 따르면 초진 환자는 원칙적으로 거주지와 같은 시·도에 있는 의원에서만 비대면진료를 받을 수 있다. 또한 과거 최대 90일까지 가능했던 초진 약 처방 기간도 원칙적으로 7일 이내로 크게 줄었다. 이용자들은 규제가 지나치게 강화되어 실제로 진료를 받기가 오히려 불편해졌다고 토로했다. 반면 대한의사협회는 정부가 환자의 안전보다 원격의료 업계의 요구를 우선했다고 비판했다. 특히 의협은 연간 1회에 한해 최대 30일까지 가능한 초진 예외 처방 규정을 전면 폐지해야 한다고 주장했다. 의료계는 정부가 관련 하위법령을 재검토하지 않을 경우 향후 정책 논의에 협력하지 않겠다고 경고했다. 이에 대해 정부는 6개월 동안의 계도기간을 거치며 현장의 다양한 목소리를 듣겠다고 설명했다.",
+        "translation": "병원에 직접 가지 않고 진료를 받는 비대면진료가 본격적으로 정식 시행되었다.\nNon-face-to-face medical treatment, in which patients receive consultations without physically going to the hospital, was officially implemented in earnest.\n\n정부는 환자의 안전과 이용자의 편의를 함께 고려해 새로운 세부 기준을 마련했다고 밝혔다.\nThe government stated that it prepared new detailed standards considering both patient safety and user convenience.\n\n그러나 제도 시행 첫날부터 서비스를 이용하는 국민과 의료계 양쪽 모두에서 불만이 터져 나왔다.\nHowever, starting from the very first day of implementation, complaints erupted from both the public using the service and the medical community.\n\n새 기준에 따르면 초진 환자는 원칙적으로 거주지와 같은 시·도에 있는 의원에서만 비대면진료를 받을 수 있다.\nAccording to the new standards, first-time patients can, in principle, receive non-face-to-face treatment only from clinics located in the same city or province as their residence.\n\n또한 과거 최대 90일까지 가능했던 초진 약 처방 기간도 원칙적으로 7일 이내로 크게 줄었다.\nIn addition, the prescription period for first-time visits, which was previously possible for up to 90 days, was significantly reduced to within 7 days in principle.\n\n이용자들은 규제가 지나치게 강화되어 실제로 진료를 받기가 오히려 불편해졌다고 토로했다.\nUsers vented that the regulations have been excessively tightened, making it rather inconvenient to actually receive care.\n\n반면 대한의사협회는 정부가 환자의 안전보다 원격의료 업계의 요구를 우선했다고 비판했다.\nOn the other hand, the Korean Medical Association criticized that the government prioritized the demands of the telemedicine industry over patient safety.\n\n특히 의협은 연간 1회에 한해 최대 30일까지 가능한 초진 예외 처방 규정을 전면 폐지해야 한다고 주장했다.\nIn particular, the association asserted that the exceptional prescription rule for first visits, which allows up to 30 days once per year, must be completely abolished.\n\n의료계는 정부가 관련 하위법령을 재검토하지 않을 경우 향후 정책 논의에 협력하지 않겠다고 경고했다.\nThe medical community warned that it would no longer cooperate in future policy discussions if the government does not re-examine related sub-decrees.\n\n이에 대해 정부는 6개월 동안의 계도기간을 거치며 현장의 다양한 목소리를 듣겠다고 설명했다.\nIn response, the government explained that it would listen to diverse opinions from the field during a six-month guidance period.",
+        "vocab": [
+            {
+                "word": "본격적",
+                "meaning": "full-scale; genuine",
+                "example_ko": "다음 주부터 축제 준비가 [본격적으로] 시작된다.",
+                "example_en": "The festival preparations will begin in earnest starting next week."
+            },
+            {
+                "word": "시행하다",
+                "meaning": "to implement; to enforce",
+                "example_ko": "시청은 새로운 교통 규칙을 다음 달부터 [시행한다].",
+                "example_en": "The city hall will implement the new traffic rules starting next month."
+            },
+            {
+                "word": "편의",
+                "meaning": "convenience",
+                "example_ko": "도서관은 이용자의 [편의를] 위해 주말에도 문을 연다.",
+                "example_en": "The library opens on weekends for the convenience of its users."
+            },
+            {
+                "word": "거주지",
+                "meaning": "place of residence",
+                "example_ko": "이 서류에는 현재 살고 있는 [거주지를] 적어야 합니다.",
+                "example_en": "You must write your current place of residence on this document."
+            },
+            {
+                "word": "처방",
+                "meaning": "prescription",
+                "example_ko": "의사의 [처방에] 따라 약을 하루 세 번 먹었다.",
+                "example_en": "I took the medicine three times a day according to the doctor's prescription."
+            },
+            {
+                "word": "토로하다",
+                "meaning": "to speak one's mind; to vent",
+                "example_ko": "친구는 오랜 고민을 나에게 솔직하게 [토로했다].",
+                "example_en": "My friend frankly spoke out about his long-held worries to me."
+            },
+            {
+                "word": "우선하다",
+                "meaning": "to give priority to; to take precedence",
+                "example_ko": "우리는 무엇보다 학생들의 안전을 [우선해야] 한다.",
+                "example_en": "We must prioritize students' safety above all else."
+            },
+            {
+                "word": "폐지하다",
+                "meaning": "to abolish; to repeal",
+                "example_ko": "학교는 불필요한 규칙을 모두 [폐지하기로] 결정했다.",
+                "example_en": "The school decided to abolish all unnecessary rules."
+            },
+            {
+                "word": "협력하다",
+                "meaning": "to cooperate; to collaborate",
+                "example_ko": "두 회사는 새로운 기술을 개발하기 위해 서로 [협력하고] 있다.",
+                "example_en": "The two companies are cooperating with each other to develop new technology."
+            },
+            {
+                "word": "계도기간",
+                "meaning": "guidance period; grace period",
+                "example_ko": "경찰은 단속을 시작하기 전에 한 달 동안 [계도기간을] 두었다.",
+                "example_en": "The police had a one-month grace period before starting the crackdown."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 01:23",
+        "title": "내년 증시 제도 대폭 개편…코스닥 승강제 도입 및 시장 안전장치 보완",
+        "body": "정부가 내년부터 국내 증시의 경쟁력을 강화하기 위해 다양한 제도 변화를 추진한다. 우선 우량 기업들이 잇따라 코스피로 이전하는 문제를 해결하기 위해 코스닥 시장에 승강제를 도입한다. 이에 따라 정부는 코스닥을 세부 영역으로 나누어 기업의 역량에 따라 승격과 강등이 이루어지도록 할 방침이다. 또한 기술력이 있는 유망 기업이 시장에서 퇴출되지 않도록 상장폐지 기준도 합리적으로 개선한다. 시가총액이 기준에 미치지 못하더라도 일정 수준의 사업 이익을 내면 관리종목 지정을 피할 수 있게 된다. 이와 함께 기업의 가치를 높이기 위한 방안으로 이사회의 공식 입장을 요구하는 제도 도입도 논의된다. 올해 주식 시장에서 자주 발생했던 급등락에 대응해 시장 안정장치인 사이드카도 전면 점검에 들어간다. 실제로 올해 선물 가격의 급변으로 거래를 일시 제한하는 사이드카는 역대 최다인 107차례나 발동되었다. 정부는 변동성 완화 제도가 시장에서 제 역할을 다하고 있는지 점검하여 보완책을 마련할 계획이다. 아울러 한국거래소는 투자자의 거래 편의를 높이기 위해 하루 12시간 거래체계 구축을 준비하고 있다.",
+        "translation": "정부가 내년부터 국내 증시의 경쟁력을 강화하기 위해 다양한 제도 변화를 추진한다.\nThe government is promoting various institutional changes starting next year to strengthen the competitiveness of the domestic stock market.\n\n우선 우량 기업들이 잇따라 코스피로 이전하는 문제를 해결하기 위해 코스닥 시장에 승강제를 도입한다.\nFirst, a promotion and relegation system will be introduced to the Kosdaq market to resolve the issue of top-tier companies consecutively transferring to the Kospi.\n\n이에 따라 정부는 코스닥을 세부 영역으로 나누어 기업의 역량에 따라 승격과 강등이 이루어지도록 할 방침이다.\nAccordingly, the government plans to divide Kosdaq into detailed tiers so that promotions and demotions take place based on corporate competitiveness.\n\n또한 기술력이 있는 유망 기업이 시장에서 퇴출되지 않도록 상장폐지 기준도 합리적으로 개선한다.\nAdditionally, delisting criteria will be reasonably revised so that promising companies with technological capabilities are not expelled from the market.\n\n시가총액이 기준에 미치지 못하더라도 일정 수준의 사업 이익을 내면 관리종목 지정을 피할 수 있게 된다.\nEven if market capitalization falls short of the standard, companies can avoid designation as an administrative issue if they generate a certain level of operating profit.\n\n이와 함께 기업의 가치를 높이기 위한 방안으로 이사회의 공식 입장을 요구하는 제도 도입도 논의된다.\nAlong with this, discussions will begin on introducing a system that requires the board of directors to state an official position as a measure to enhance corporate value.\n\n올해 주식 시장에서 자주 발생했던 급등락에 대응해 시장 안정장치인 사이드카도 전면 점검에 들어간다.\nIn response to the frequent sharp fluctuations in the stock market this year, the sidecar, a market stabilizing mechanism, will also undergo a comprehensive review.\n\n실제로 올해 선물 가격의 급변으로 거래를 일시 제한하는 사이드카는 역대 최다인 107차례나 발동되었다.\nIn fact, sidecars, which temporarily restrict program trading due to sudden shifts in futures prices, were activated a record 107 times this year.\n\n정부는 변동성 완화 제도가 시장에서 제 역할을 다하고 있는지 점검하여 보완책을 마련할 계획이다.\nThe government plans to inspect whether volatility mitigation mechanisms are functioning properly in the market and prepare supplementary measures.\n\n아울러 한국거래소는 투자자의 거래 편의를 높이기 위해 하루 12시간 거래체계 구축을 준비하고 있다.\nFurthermore, the Korea Exchange is preparing to establish a 12-hour trading system per day to enhance convenience for investors.",
+        "vocab": [
+            {
+                "word": "우량",
+                "meaning": "superior; high-quality; blue-chip",
+                "example_ko": "많은 투자자들이 안정적인 수익을 내는 [우량] 기업의 주식을 산다.",
+                "example_en": "Many investors buy stocks in blue-chip companies that generate stable profits."
+            },
+            {
+                "word": "이전하다",
+                "meaning": "to relocate; to transfer",
+                "example_ko": "회사는 본사를 서울에서 지방으로 [이전했다].",
+                "example_en": "The company relocated its headquarters from Seoul to the province."
+            },
+            {
+                "word": "도입하다",
+                "meaning": "to introduce; to adopt",
+                "example_ko": "공장은 업무 속도를 높이기 위해 자동화 기계를 [도입했다].",
+                "example_en": "The factory introduced automated machines to speed up work."
+            },
+            {
+                "word": "강등되다",
+                "meaning": "to be demoted; to be relegated",
+                "example_ko": "그 축구팀은 이번 시즌 성적이 나빠서 2부 리그로 [강등되었다].",
+                "example_en": "That soccer team was relegated to the second league due to poor results this season."
+            },
+            {
+                "word": "퇴출되다",
+                "meaning": "to be expelled; to be ousted",
+                "example_ko": "기준을 만족하지 못한 부실 기업은 시장에서 [퇴출된다].",
+                "example_en": "Insolvent companies that do not meet the standards are expelled from the market."
+            },
+            {
+                "word": "시가총액",
+                "meaning": "market capitalization",
+                "example_ko": "이 정보기술 기업은 국내 증시에서 [시가총액] 1위를 기록했다.",
+                "example_en": "This IT company recorded the highest market capitalization in the domestic stock market."
+            },
+            {
+                "word": "미달하다",
+                "meaning": "to fall short of; to be below",
+                "example_ko": "지원자의 수가 모집 인원에 [미달하여] 추가 모집을 진행한다.",
+                "example_en": "Since the number of applicants fell short of the quota, additional recruitment is being conducted."
+            },
+            {
+                "word": "급등락",
+                "meaning": "sharp fluctuation; sudden rise and fall",
+                "example_ko": "국제 유가의 심한 [급등락] 때문에 경제적 불확실성이 커졌다.",
+                "example_en": "Economic uncertainty has increased due to sharp fluctuations in international oil prices."
+            },
+            {
+                "word": "발동되다",
+                "meaning": "to be triggered; to be activated",
+                "example_ko": "공장에 화재 경보가 [발동되자] 모든 직원이 건물 밖으로 대피했다.",
+                "example_en": "When the fire alarm was triggered in the factory, all employees evacuated the building."
+            },
+            {
+                "word": "완화하다",
+                "meaning": "to ease; to alleviate",
+                "example_ko": "따뜻한 차를 마시면 목의 통증을 [완화하는] 데 도움이 된다.",
+                "example_en": "Drinking warm tea helps alleviate throat pain."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 01:23",
+        "title": "'세종 중학교 흉기 살인' 김건학, 보복살인 혐의로 구속기소",
+        "body": "검찰이 스토킹 피해자가 근무하는 학교에 침입해 교직원을 살해한 김건학을 구속 상태로 재판에 넘겼다. 대전지방검찰청은 특정범죄가중처벌법상 보복살인 등의 혐의를 적용해 김건학을 구속기소 했다고 공식 발표했다. 피의자는 지난달 말 세종시에 있는 한 중학교에 침입해 교직원들에게 흉기를 마구 휘둘렀다. 이 공격으로 행정실에서 일하던 직원이 현장에서 숨지고 함께 있던 보건교사는 심한 중상을 입었다. 수사 결과에 따르면 세종교육청 공무원이었던 김건학은 스토킹 행위 때문에 공직에서 파면 처분을 받았다. 그는 징계 처분에 원한을 품고 피해자가 근무하는 교육 현장을 직접 찾아가 범행을 저지른 것으로 드러났다. 특히 그는 범행을 실행에 옮기기 전에 해당 중학교를 미리 찾아가 답사하는 등 치밀하게 계획을 세웠다. 수사 당국은 사전에 범행을 철저히 준비한 정황을 확인하고 중대한 보복 범죄로 판단했다. 검찰은 피의자의 범행 경위를 명확히 밝히고 법정에서 엄정한 처벌이 이루어지도록 공소를 유지할 방침이다.",
+        "translation": "검찰이 스토킹 피해자가 근무하는 학교에 침입해 교직원을 살해한 김건학을 구속 상태로 재판에 넘겼다.\nThe prosecution indicted Kim Geon-hak under arrest after he broke into the school where a stalking victim worked and murdered a school employee.\n\n대전지방검찰청은 특정범죄가중처벌법상 보복살인 등의 혐의를 적용해 김건학을 구속기소 했다고 공식 발표했다.\nThe Daejeon District Prosecutors' Office officially announced that it indicted Kim Geon-hak under arrest on charges including retaliatory murder under the Act on the Aggravated Punishment of Specific Crimes.\n\n피의자는 지난달 말 세종시에 있는 한 중학교에 침입해 교직원들에게 흉기를 마구 휘둘렀다.\nLate last month, the suspect broke into a middle school located in Sejong City and wildly wielded a weapon at school employees.\n\n이 공격으로 행정실에서 일하던 직원이 현장에서 숨지고 함께 있던 보건교사는 심한 중상을 입었다.\nDue to this attack, an administrative staff member working in the administration office died at the scene, and a health teacher present suffered serious injuries.\n\n수사 결과에 따르면 세종교육청 공무원이었던 김건학은 스토킹 행위 때문에 공직에서 파면 처분을 받았다.\nAccording to the investigation results, Kim Geon-hak, who was a public official at the Sejong Office of Education, received a disciplinary dismissal from public office due to his stalking behavior.\n\n그는 징계 처분에 원한을 품고 피해자가 근무하는 교육 현장을 직접 찾아가 범행을 저지른 것으로 드러났다.\nIt was revealed that he harbored resentment over the disciplinary action and committed the crime by visiting the educational facility where the victim was working.\n\n특히 그는 범행을 실행에 옮기기 전에 해당 중학교를 미리 찾아가 답사하는 등 치밀하게 계획을 세웠다.\nIn particular, he made elaborate plans, such as visiting and surveying the middle school in advance before carrying out the crime.\n\n수사 당국은 사전에 범행을 철저히 준비한 정황을 확인하고 중대한 보복 범죄로 판단했다.\nInvestigative authorities confirmed the circumstances of his thorough prior preparation and judged it to be a serious retaliatory crime.\n\n검찰은 피의자의 범행 경위를 명확히 밝히고 법정에서 엄정한 처벌이 이루어지도록 공소를 유지할 방침이다.\nThe prosecution plans to clearly clarify the background of the suspect's crime and maintain the indictment so that strict punishment is delivered in court.",
+        "vocab": [
+            {
+                "word": "침입하다",
+                "meaning": "to trespass; to break in; to intrude",
+                "example_ko": "낯선 사람이 밤늦게 남의 집에 몰래 [침입했다].",
+                "example_en": "A stranger secretly broke into someone else's house late at night."
+            },
+            {
+                "word": "살해하다",
+                "meaning": "to murder; to kill",
+                "example_ko": "경찰은 무고한 사람을 [살해한] 범인을 현장에서 체포했다.",
+                "example_en": "The police arrested the criminal who murdered an innocent person at the scene."
+            },
+            {
+                "word": "혐의",
+                "meaning": "suspicion; charge",
+                "example_ko": "그 남자는 회사 돈을 훔친 [혐의를] 받고 경찰 조사를 받았다.",
+                "example_en": "The man was investigated by the police on suspicion of stealing company money."
+            },
+            {
+                "word": "구속기소하다",
+                "meaning": "to indict under arrest",
+                "example_ko": "검찰은 증거를 숨기려 한 용의자를 [구속기소했다].",
+                "example_en": "The prosecution indicted the suspect under arrest after he tried to conceal evidence."
+            },
+            {
+                "word": "흉기",
+                "meaning": "deadly weapon",
+                "example_ko": "범인은 손에 위험한 [흉기를] 들고 사람들을 위협했다.",
+                "example_en": "The criminal threatened people while holding a dangerous weapon in his hand."
+            },
+            {
+                "word": "중상",
+                "meaning": "serious injury",
+                "example_ko": "큰 교통사고가 났지만 다행히 아무도 [중상을] 입지 않았다.",
+                "example_en": "There was a major car accident, but fortunately no one suffered a serious injury."
+            },
+            {
+                "word": "공무원",
+                "meaning": "civil servant; public official",
+                "example_ko": "형은 시민을 위해 일하는 훌륭한 [공무원이] 되고 싶어 한다.",
+                "example_en": "My older brother wants to become an excellent civil servant who works for citizens."
+            },
+            {
+                "word": "파면되다",
+                "meaning": "to be dismissed from office",
+                "example_ko": "뇌물을 받은 공직자는 법에 따라 즉시 직위에서 [파면되었다].",
+                "example_en": "The public official who took a bribe was immediately dismissed from his post under the law."
+            },
+            {
+                "word": "답사하다",
+                "meaning": "to explore; to survey on-site",
+                "example_ko": "우리는 역사 수업을 위해 주말에 유적지를 직접 [답사했다].",
+                "example_en": "We explored historical sites in person over the weekend for our history class."
+            },
+            {
+                "word": "엄정하다",
+                "meaning": "strict; rigorous; stern",
+                "example_ko": "시험 감독관은 부정행위에 대해 [엄정한] 태도를 유지했다.",
+                "example_en": "The exam supervisor maintained a strict attitude toward cheating."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 01:23",
+        "title": "지구촌 곳곳 개성 넘치는 성탄절 축제…평화와 축복 한마음 기원",
+        "body": "연말을 맞이하여 전 세계 곳곳에서 다채로운 크리스마스 행사가 열려 축제 분위기를 한껏 북돋웠다. 홍콩의 밤하늘에서는 드론으로 연출한 산타가 선물을 쏟아내는 화려한 불빛 쇼가 펼쳐졌다. 거리로 나온 시민들과 여행객들은 화려한 야경을 배경으로 사진을 찍으며 연말의 추억을 남겼다. 프랑스에서는 에펠탑과 노트르담 대성당 등 대표 랜드마크를 미니어처로 재현해 오색 조명으로 빛냈다. 스페인 바르셀로나 해변에서는 붉은 산타 모자를 쓴 사람들이 모여 명상을 하며 떠오르는 해를 맞이했다. 폴란드 수도 바르샤바에서는 출퇴근길을 달리는 전동 트램이 산타의 썰매로 깜짝 변신해 눈길을 끌었다. 중동 이집트의 유서 깊은 성당에서도 전 세계의 평화를 간절히 기원하는 성탄 캐럴이 울려 퍼졌다. 바티칸 성지를 방문한 수많은 순례자들을 향해 교황은 온 인류와 가정에 평화가 넘치기를 기원했다. 지구촌 곳곳에서 성탄을 맞이하는 방식은 제각기 달랐지만 설레는 마음과 따뜻한 소망은 하나였다.",
+        "translation": "연말을 맞이하여 전 세계 곳곳에서 다채로운 크리스마스 행사가 열려 축제 분위기를 한껏 북돋웠다.\nIn celebration of the year-end, colorful Christmas events were held all around the world, heightening the festive mood.\n\n홍콩의 밤하늘에서는 드론으로 연출한 산타가 선물을 쏟아내는 화려한 불빛 쇼가 펼쳐졌다.\nIn the night sky of Hong Kong, a spectacular light show unfolded where a Santa staged with drones showered gifts.\n\n거리로 나온 시민들과 여행객들은 화려한 야경을 배경으로 사진을 찍으며 연말의 추억을 남겼다.\nCitizens and travelers who came out to the streets took photos against the background of the gorgeous night view and made year-end memories.\n\n프랑스에서는 에펠탑과 노트르담 대성당 등 대표 랜드마크를 미니어처로 재현해 오색 조명으로 빛냈다.\nIn France, representative landmarks such as the Eiffel Tower and Notre-Dame Cathedral were recreated in miniature and illuminated with colorful lights.\n\n스페인 바르셀로나 해변에서는 붉은 산타 모자를 쓴 사람들이 모여 명상을 하며 떠오르는 해를 맞이했다.\nOn the beach of Barcelona, Spain, people wearing red Santa hats gathered to meditate and greet the rising sun.\n\n폴란드 수도 바르샤바에서는 출퇴근길을 달리는 전동 트램이 산타의 썰매로 깜짝 변신해 눈길을 끌었다.\nIn Warsaw, the capital of Poland, an electric tram running on commuter routes made a surprise transformation into Santa's sleigh, catching people's attention.\n\n중동 이집트의 유서 깊은 성당에서도 전 세계의 평화를 간절히 기원하는 성탄 캐럴이 울려 퍼졌다.\nIn a historic church in Egypt in the Middle East, Christmas carols praying earnestly for world peace resonated.\n\n바티칸 성지를 방문한 수많은 순례자들을 향해 교황은 온 인류와 가정에 평화가 넘치기를 기원했다.\nToward the numerous pilgrims visiting the holy site of the Vatican, the Pope wished that peace would overflow across all humanity and families.\n\n지구촌 곳곳에서 성탄을 맞이하는 방식은 제각기 달랐지만 설레는 마음과 따뜻한 소망은 하나였다.\nAlthough the ways of celebrating Christmas differed throughout the global village, the fluttering excitement and warm wishes were one and the same.",
+        "vocab": [
+            {
+                "word": "연출하다",
+                "meaning": "to direct; to stage; to produce",
+                "example_ko": "무대 감독은 조명을 이용해 낭만적인 분위기를 [연출했다].",
+                "example_en": "The stage director produced a romantic atmosphere using lights."
+            },
+            {
+                "word": "재현하다",
+                "meaning": "to recreate; to reproduce",
+                "example_ko": "박물관은 과거 사람들의 생활 모습을 생생하게 [재현해] 놓았다.",
+                "example_en": "The museum vividly recreated the way of life of people from the past."
+            },
+            {
+                "word": "이색적",
+                "meaning": "unique; exotic; unusual",
+                "example_ko": "이 식당은 전통 음식에 현대적 맛을 더한 [이색적인] 요리를 선보인다.",
+                "example_en": "This restaurant presents unique dishes that add modern flavors to traditional food."
+            },
+            {
+                "word": "명상",
+                "meaning": "meditation",
+                "example_ko": "아침마다 조용히 앉아 [명상을] 하면 마음이 편안해진다.",
+                "example_en": "Sitting quietly and doing meditation every morning brings peace of mind."
+            },
+            {
+                "word": "변신하다",
+                "meaning": "to transform; to disguise",
+                "example_ko": "낡은 창고가 멋진 카페로 아름답게 [변신했다].",
+                "example_en": "The old warehouse beautifully transformed into a stylish cafe."
+            },
+            {
+                "word": "기원하다",
+                "meaning": "to pray for; to wish",
+                "example_ko": "새해 첫날 아침에 온 가족이 모여 건강과 행복을 [기원했다].",
+                "example_en": "On the morning of New Year's Day, the whole family gathered to pray for health and happiness."
+            },
+            {
+                "word": "순례자",
+                "meaning": "pilgrim",
+                "example_ko": "오랜 길을 걸어온 [순례자들은] 거룩한 성당 앞에 도착해 눈물을 흘렸다.",
+                "example_en": "The pilgrims who had walked a long distance shed tears upon arriving in front of the holy cathedral."
+            },
+            {
+                "word": "베풀다",
+                "meaning": "to give; to bestow; to show generosity",
+                "example_ko": "이웃에게 따뜻한 친절을 [베풀면] 자신의 마음도 따뜻해진다.",
+                "example_en": "Showing warm kindness to neighbors warms one's own heart as well."
+            },
+            {
+                "word": "제각기",
+                "meaning": "each; respectively; individually",
+                "example_ko": "학생들은 방과 후에 [제각기] 좋아하는 취미 활동을 즐긴다.",
+                "example_en": "After school, students each enjoy their favorite hobby activities."
+            },
+            {
+                "word": "설레다",
+                "meaning": "to flutter; to be excited",
+                "example_ko": "여행을 떠나기 전날 밤에는 항상 가슴이 몹시 [설렌다].",
+                "example_en": "On the night before leaving for a trip, my heart always flutters with excitement."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-24",
         "published_at": "2026-12-24 10:19",
         "title": "개혁신당, 창당 첫 당론으로 '조희대 대법원장 파면 저지' 채택",

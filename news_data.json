@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 01:29",
+        "title": "이재명 대통령, 성탄절 맞아 종교 시설 잇따라 방문…통합 메시지 전달",
+        "body": "이재명 대통령이 성탄절을 맞아 서울 시내 교회와 성당을 잇따라 방문하며 종교 행사에 참석했다. 이 대통령은 오전 김혜경 여사와 함께 서울 종로구 광화문 새문안교회를 찾아 성탄 예배를 드렸다. 이어 오후에는 천주교 서울대교구 명동대성당을 방문해 성탄 미사를 함께 봉헌했다. 이번 방문은 연말연시를 맞아 국민에게 위로와 희망을 전하고 화합과 통합의 메시지를 전달하기 위해 마련되었다. 이 대통령은 정순택 대주교와 이상학 목사 등 종교 지도자들과 환담을 나누고 교인들과도 따뜻하게 인사를 주고받았다. 앞서 이 대통령은 자신의 사회관계망서비스에 성탄절 메시지를 내고 예수의 크나큰 사랑을 되새기며 온 세상에 사랑과 평화가 가득하길 기원한다고 밝혔다. 이 대통령은 국민의 목소리에 귀를 기울이고 소외된 이들의 삶을 보듬는 것이 정치의 책임이라고 강조했다. 아울러 국민에게 실질적인 성과로 보답할 수 있도록 앞으로도 최선을 다해 일하겠다고 다짐했다.",
+        "translation": "President Lee Jae-myung visited a church and a cathedral in Seoul one after another on Christmas Day to attend religious services.\nPresident Lee attended a Christmas worship service in the morning at Saemunan Church in Gwanghwamun, Jongno-gu, Seoul, together with First Lady Kim Hea-kyung.\n\nFollowing that in the afternoon, he visited Myeongdong Cathedral of the Roman Catholic Archdiocese of Seoul and celebrated a Christmas Mass.\n\nThis visit was arranged to deliver comfort and hope to the public during the year-end season and to convey a message of harmony and unity.\n\nPresident Lee had friendly conversations with religious leaders including Archbishop Jeong Soon-taek and Pastor Lee Sang-hak, and warmly exchanged greetings with congregation members.\n\nEarlier, President Lee released a Christmas message on his social media, stating that he reflected on Jesus's great love and prayed for peace and love to fill the entire world.\n\nPresident Lee emphasized that listening to the voices of the people and caring for the lives of the underprivileged is a responsibility of politics.\n\nHe also pledged to do his utmost going forward so that he can repay the people with tangible results.",
+        "vocab": [
+            {
+                "word": "잇따르다",
+                "meaning": "to occur one after another, to follow in succession",
+                "example_ko": "연말을 맞아 시내 곳곳에서 축하 행사가 [잇따라] 열리고 있다.",
+                "example_en": "Celebration events are being held one after another across the city to mark the end of the year."
+            },
+            {
+                "word": "환담하다",
+                "meaning": "to have a pleasant conversation, to chat pleasantly",
+                "example_ko": "두 사람은 오랜만에 만나 차를 마시며 즐겁게 [환담했다].",
+                "example_en": "Meeting after a long time, the two had a pleasant chat over tea."
+            },
+            {
+                "word": "보듬다",
+                "meaning": "to embrace, to care for, to comfort",
+                "example_ko": "어려운 이웃의 아픔을 따뜻하게 [보듬어] 주는 사회가 되어야 한다.",
+                "example_en": "We must become a society that warmly embraces the pain of neighbors in need."
+            },
+            {
+                "word": "화합",
+                "meaning": "harmony, concord",
+                "example_ko": "가족 사이의 [화합]을 위해 모두가 함께 모여 대화하는 시간을 가졌다.",
+                "example_en": "To foster harmony among family members, everyone gathered together to have time for conversation."
+            },
+            {
+                "word": "통합",
+                "meaning": "integration, unity",
+                "example_ko": "갈등을 해결하고 국민 [통합을] 이루기 위해 많은 노력이 필요하다.",
+                "example_en": "Much effort is required to resolve conflicts and achieve national unity."
+            },
+            {
+                "word": "다짐하다",
+                "meaning": "to resolve, to pledge, to promise oneself",
+                "example_ko": "그는 새해에는 매일 운동을 하겠다고 굳게 [다짐했다].",
+                "example_en": "He firmly resolved to exercise every day in the new year."
+            },
+            {
+                "word": "소외되다",
+                "meaning": "to be alienated, to be marginalized",
+                "example_ko": "사회에서 [소외된] 사람들을 돕기 위한 자원봉사 활동이 늘고 있다.",
+                "example_en": "Volunteer activities to help people marginalized in society are increasing."
+            },
+            {
+                "word": "되새기다",
+                "meaning": "to reflect on, to ruminate on",
+                "example_ko": "선생님의 조언을 마음속 깊이 [되새기며] 시험을 준비했다.",
+                "example_en": "I prepared for the exam while deeply reflecting in my heart on my teacher's advice."
+            },
+            {
+                "word": "봉헌하다",
+                "meaning": "to consecrate, to dedicate, to offer",
+                "example_ko": "신자들은 평화를 기원하는 마음으로 미사를 [봉헌했다].",
+                "example_en": "The believers offered a Mass with prayers for peace."
+            },
+            {
+                "word": "보답하다",
+                "meaning": "to repay, to reward",
+                "example_ko": "부모님의 은혜에 [보답하기] 위해 더욱 열심히 공부했다.",
+                "example_en": "I studied even harder to repay my parents' grace."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 01:29",
+        "title": "충북 청주·충주 농가서 구제역 추가 발생…방역 당국 긴급 조치",
+        "body": "충북 청주시와 충주시의 축산 농가에서 구제역이 추가로 발생해 방역 당국이 긴급 대응에 나섰다. 구제역 중앙사고수습본부는 해당 지역 내 농장들을 검사하던 중 가축 151마리가 구제역 양성 판정을 받았다고 밝혔다. 이번에 구제역이 확인된 곳은 돼지와 염소를 사육하는 농장들로, 최근 충북 발생 건과 관련해 이미 이동 제한 관리를 받고 있었다. 중수본은 현장에 초동대응팀과 역학조사반을 긴급 파견하여 농장 출입을 전면 통제하고 있다. 또한 추가 확산을 막기 위해 인근 가축을 대상으로 백신 접종을 서두르는 한편 양성 가축은 신속히 처분할 계획이다. 방역 당국은 방역차 등 장비 110대를 현장에 투입하여 발생 농장과 인접 시군 전역을 집중 소독하고 있다. 아울러 축산 농가 피해를 줄이기 위해 전국 일제 집중 소독 주간을 오는 30일까지 연장하기로 했다. 이번 추가 발생으로 올해 구제역 발생 건수는 경북 예천과 인천 강화 등을 포함해 모두 32건으로 늘어났다. 방역 당국은 축산 농가와 유통 업계의 피해를 막기 위해 철저한 차단 방역 수칙을 지켜 달라고 당부했다.",
+        "translation": "Foot-and-mouth disease (FMD) has additionally broken out at livestock farms in Cheongju and Chungju, North Chungcheong Province, prompting quarantine authorities to take emergency measures.\n\nThe Central Disaster and Safety Countermeasures Headquarters for Foot-and-Mouth Disease announced that 151 animals tested positive for FMD during inspections of farms in the designated areas.\n\nThe sites confirmed with FMD this time are farms breeding pigs and goats, which were already under movement restriction controls in connection with recent outbreaks in North Chungcheong Province.\n\nThe headquarters has urgently dispatched initial response teams and epidemiological investigation teams to the sites, completely restricting farm access.\n\nIn addition, to prevent further spread, authorities are expediting vaccination of nearby livestock while planning to promptly dispose of the positive animals.\n\nQuarantine authorities deployed 110 units of equipment, including disinfection vehicles, to intensively disinfect the affected farms and all adjacent cities and counties.\n\nFurthermore, to minimize damage to livestock farms, the nationwide intensive disinfection week has been extended until the 30th.\n\nWith this additional occurrence, the number of FMD cases this year has increased to a total of 32, including cases in Yecheon, North Gyeongsang Province, and Ganghwa, Incheon.\n\nQuarantine authorities urged livestock farms and the distribution industry to thoroughly follow biosecurity guidelines to prevent damage.",
+        "vocab": [
+            {
+                "word": "발생하다",
+                "meaning": "to occur, to break out",
+                "example_ko": "공장에서 작은 화재가 [발생했지만] 다행히 다친 사람은 없었다.",
+                "example_en": "A small fire broke out in the factory, but fortunately no one was hurt."
+            },
+            {
+                "word": "통제하다",
+                "meaning": "to control, to restrict",
+                "example_ko": "경찰은 도로 공사로 인해 차량 진입을 엄격히 [통제했다].",
+                "example_en": "The police strictly restricted vehicle entry due to road construction."
+            },
+            {
+                "word": "처분하다",
+                "meaning": "to dispose of, to cull",
+                "example_ko": "오래된 가구들을 어떻게 [처분할지] 가족들과 의논했다.",
+                "example_en": "I discussed with my family how to dispose of the old furniture."
+            },
+            {
+                "word": "동원하다",
+                "meaning": "to mobilize, to deploy",
+                "example_ko": "구조대는 가능한 모든 장비를 [동원하여] 수색을 시작했다.",
+                "example_en": "The rescue team mobilized all available equipment and began the search."
+            },
+            {
+                "word": "연장하다",
+                "meaning": "to extend, to lengthen",
+                "example_ko": "도서관 책 대출 기간을 일주일 더 [연장하기로] 했다.",
+                "example_en": "I decided to extend the library book loan period by one more week."
+            },
+            {
+                "word": "인접하다",
+                "meaning": "to be adjacent, to border",
+                "example_ko": "우리 학교는 지하철역과 가까이 [인접해] 있어서 통학하기 편하다.",
+                "example_en": "Our school is located adjacent to a subway station, so commuting is convenient."
+            },
+            {
+                "word": "서두르다",
+                "meaning": "to hurry, to expedite",
+                "example_ko": "기차 시간에 늦지 않으려고 아침부터 출발을 [서둘렀다].",
+                "example_en": "I hurried my departure from the morning so as not to be late for the train."
+            },
+            {
+                "word": "조치",
+                "meaning": "measure, action, step",
+                "example_ko": "정부는 사고 재발을 막기 위해 강력한 안전 [조치를] 취했다.",
+                "example_en": "The government took strong safety measures to prevent a recurrence of the accident."
+            },
+            {
+                "word": "최소화하다",
+                "meaning": "to minimize",
+                "example_ko": "환경오염 피해를 [최소화하기] 위해 일회용품 사용을 줄여야 한다.",
+                "example_en": "We must reduce the use of disposable items to minimize environmental pollution damage."
+            },
+            {
+                "word": "전면",
+                "meaning": "entirely, all-out, completely",
+                "example_ko": "폭설 때문에 고속도로 통행이 [전면] 금지되었다.",
+                "example_en": "Highway traffic was completely banned due to heavy snow."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 01:29",
+        "title": "운전 중 의식 잃은 버스 기사…비번 경찰관이 심폐소생술로 살려내",
+        "body": "휴일이던 비번 경찰관이 운전 중 의식을 잃은 시내버스 기사를 발견하고 심폐소생술을 실시해 귀중한 생명을 구했다. 경북 경산경찰서 상황실 소속 진요한 경위는 지난 24일 오전 차를 몰고 가다가 시내버스가 중앙분리대 위에 걸쳐 멈춰 선 사고 현장을 목격했다. 진 경위가 버스 내부를 살펴보니 50대 운전기사가 의식을 잃은 채 쓰러져 있었고 승객들이 그를 흔들어 깨우려 하고 있었다. 위급한 상황임을 직감한 진 경위는 외부 개폐장치를 이용해 버스 문을 열고 들어가 즉시 구조에 나섰다. 당시 기사는 의식과 호흡이 전혀 없는 상태였으며, 진 경위는 다른 운전자와 함께 기사를 버스 밖으로 옮겼다. 3년 전 응급처치 교육을 받았던 진 경위는 약 4분 동안 침착하게 심폐소생술을 이어갔다. 신속한 조치 덕분에 기사의 호흡이 차츰 돌아왔고, 이후 도착한 119구급대에 의해 병원으로 안전하게 이송되었다. 당시 버스에 타고 있던 승객 8명은 대부분 고령자여서 대처가 어려웠던 만큼 자칫 큰 사고로 이어질 뻔한 아찔한 순간이었다. 진 경위는 사람을 살린 기쁨이 무엇보다 크다며 이번 구조를 성탄절의 큰 선물처럼 여긴다고 소감을 전했다.",
+        "translation": "An off-duty police officer on a holiday saved a precious life by performing CPR after discovering a city bus driver who had lost consciousness while driving.\n\nLieutenant Jin Yo-han of the Gyeongsan Police Station situation room witnessed an accident scene where a city bus was stopped stranded over a central median while he was driving on the morning of the 24th.\n\nWhen Lieutenant Jin looked inside the bus, the driver in his 50s was slumped over unconscious, and passengers were attempting to shake him awake.\n\nSensing an emergency situation, Lieutenant Jin opened the bus door using an exterior opening mechanism and entered to begin rescue efforts immediately.\n\nAt the time, the driver had no consciousness or breathing at all, and Lieutenant Jin carried him outside the bus together with another driver.\n\nLieutenant Jin, who had received first aid training three years ago, calmly continued CPR for about four minutes.\n\nThanks to the swift action, the driver's breathing gradually returned, and he was safely transferred to a hospital by the 119 emergency medical crew who arrived afterward.\n\nBecause most of the eight passengers on the bus were elderly and found it difficult to respond, it was a dizzying moment that could have led to a much bigger accident.\n\nLieutenant Jin expressed his feelings by stating that the joy of saving a life is greater than anything else and that he considers this rescue like a great Christmas gift.",
+        "vocab": [
+            {
+                "word": "비번",
+                "meaning": "off duty, off-shift",
+                "example_ko": "그는 [비번] 날이었지만 급한 연락을 받고 회사로 출근했다.",
+                "example_en": "Although it was his off-duty day, he went to work after receiving an urgent call."
+            },
+            {
+                "word": "목격하다",
+                "meaning": "to witness, to observe",
+                "example_ko": "길을 걷다가 우연히 교통사고 장면을 직접 [목격했다].",
+                "example_en": "While walking on the street, I happened to witness the traffic accident scene myself."
+            },
+            {
+                "word": "위급하다",
+                "meaning": "to be critical, to be an emergency",
+                "example_ko": "환자의 상태가 [위급하여] 의료진이 서둘러 수술을 시작했다.",
+                "example_en": "Because the patient's condition was critical, the medical team hurried to start surgery."
+            },
+            {
+                "word": "직감하다",
+                "meaning": "to sense, to intuit",
+                "example_ko": "어머니는 아이의 표정을 보고 뭔가 문제가 생겼음을 [직감했다].",
+                "example_en": "Looking at the child's expression, the mother sensed that something went wrong."
+            },
+            {
+                "word": "신속하다",
+                "meaning": "to be swift, to be prompt",
+                "example_ko": "소방관들의 [신속한] 출동 덕분에 불이 번지는 것을 막았다.",
+                "example_en": "Thanks to the swift dispatch of firefighters, the fire was prevented from spreading."
+            },
+            {
+                "word": "고령자",
+                "meaning": "elderly person, senior citizen",
+                "example_ko": "복지관에서는 [고령자]들을 위해 다양한 여가 프로그램을 운영한다.",
+                "example_en": "The welfare center operates diverse leisure programs for elderly persons."
+            },
+            {
+                "word": "침착하다",
+                "meaning": "to be calm, to be composed",
+                "example_ko": "당황스러운 상황에서도 [침착하게] 문제를 하나씩 해결해 나갔다.",
+                "example_en": "Even in an embarrassing situation, he calmly resolved problems one by one."
+            },
+            {
+                "word": "이송하다",
+                "meaning": "to transfer, to transport (a patient)",
+                "example_ko": "구급차는 부상자를 가장 가까운 종합병원으로 빠르게 [이송했다].",
+                "example_en": "The ambulance quickly transferred the injured person to the nearest general hospital."
+            },
+            {
+                "word": "아찔하다",
+                "meaning": "to be dizzying, to feel dizzy from shock/fear",
+                "example_ko": "차가 미끄러지는 순간 사고가 날 뻔해서 정말 [아찔했다].",
+                "example_en": "I felt truly dizzy with fright because an accident almost happened when the car slipped."
+            },
+            {
+                "word": "지장",
+                "meaning": "hindrance, impediment, problem",
+                "example_ko": "다행히 부상이 심하지 않아 일상생활에는 큰 [지장이] 없다.",
+                "example_en": "Fortunately, the injury is not severe, so there is no big hindrance to daily life."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 01:29",
+        "title": "핀란드 영공 침범한 비행체 격추…\"러시아 순항미사일 가능성 높아\"",
+        "body": "핀란드 정부는 자국 영공에서 격추한 무인 비행체가 러시아의 순항미사일일 가능성이 매우 높다고 공식 발표했다. 알렉산데르 스투브 핀란드 대통령은 기자회견을 열고 침범한 물체가 폭발물을 탑재한 러시아의 KH-101 순항미사일로 추정된다고 밝혔다. 이 비행체는 러시아와 맞닿은 동부 국경을 넘어 약 35분 동안 핀란드 영공을 침범한 뒤 전투기에 의해 격추되었다. 비행체가 격추된 지점은 핀란드 중부 하부카매키 상공으로 확인되었다. 스투브 대통령은 이번 사건을 매우 심각하고 예외적인 일로 평가하면서도 직접적인 군사 위협에 직면한 상황은 아니라고 선을 그었다. 또한 이번 비행체 침범을 핀란드를 겨냥한 의도적인 행위로 볼 만한 근거는 아직 없다고 덧붙였다. 외신에 따르면 러시아 미사일이 북유럽이나 발트해 지역으로 넘어온 사례가 알려진 것은 이번이 처음이다. 나토 사무총장은 러시아의 전쟁으로 인해 발생한 또 다른 위험한 사건이라고 강하게 비판했다. 유럽연합 지도부 역시 사건 직후 동부 지역 방어를 더욱 강화하겠다는 입장을 밝혔다.",
+        "translation": "The Finnish government officially announced that the unmanned flying object shot down in its airspace is very likely to be a Russian cruise missile.\nFinnish President Alexander Stubb held a press conference and stated that the trespassing object is presumed to be a Russian KH-101 cruise missile carrying explosives.\n\nThis flying object crossed the eastern border adjoining Russia, trespassed in Finnish airspace for about 35 minutes, and was shot down by a fighter jet.\n\nThe location where the flying object was shot down was confirmed to be over Havukkamäki in central Finland.\n\nPresident Stubb evaluated this incident as very serious and exceptional, yet drew the line by stating that they are not facing a direct military threat.\n\nHe also added that there is no basis yet to consider this flying object trespass as an intentional act targeting Finland.\n\nAccording to foreign media, this is the first known case of a Russian missile crossing into Northern Europe or the Baltic Sea region.\n\nThe NATO Secretary General strongly criticized it as another dangerous incident caused by the war Russia initiated.\n\nThe European Union leadership also expressed its position immediately after the incident that it would further strengthen the defense of its eastern region.",
+        "vocab": [
+            {
+                "word": "영공",
+                "meaning": "territorial airspace",
+                "example_ko": "어떤 비행기도 허가 없이 다른 나라의 [영공을] 침범해서는 안 된다.",
+                "example_en": "No airplane must violate another country's territorial airspace without permission."
+            },
+            {
+                "word": "격추하다",
+                "meaning": "to shoot down (an aircraft/missile)",
+                "example_ko": "공군은 국경을 넘어온 정체불명의 비행기를 미사일로 [격추했다].",
+                "example_en": "The air force shot down an unidentified airplane that crossed the border with a missile."
+            },
+            {
+                "word": "침범하다",
+                "meaning": "to violate, to trespass, to invade",
+                "example_ko": "상대방의 개인적인 사생활을 함부로 [침범해서는] 안 된다.",
+                "example_en": "One must not recklessly trespass on someone else's personal privacy."
+            },
+            {
+                "word": "탑재하다",
+                "meaning": "to load, to carry (on board)",
+                "example_ko": "새로 개발된 스마트폰은 최신 인공지능 기능을 [탑재하고] 있다.",
+                "example_en": "The newly developed smartphone is loaded with cutting-edge artificial intelligence features."
+            },
+            {
+                "word": "예외적",
+                "meaning": "exceptional, unusual",
+                "example_ko": "이번 조치는 특수한 사정을 고려하여 [예외적으로] 허용된 것이다.",
+                "example_en": "This measure was exceptionally permitted in consideration of special circumstances."
+            },
+            {
+                "word": "겨냥하다",
+                "meaning": "to target, to aim at",
+                "example_ko": "그 기업은 젊은 소비자들을 [겨냥한] 새로운 상품을 출시했다.",
+                "example_en": "The company released a new product aimed at young consumers."
+            },
+            {
+                "word": "직면하다",
+                "meaning": "to face, to confront",
+                "example_ko": "어려운 난관에 [직면했을] 때일수록 침착하게 해결책을 찾아야 한다.",
+                "example_en": "Especially when facing difficult obstacles, one must calmly seek solutions."
+            },
+            {
+                "word": "선을 긋다",
+                "meaning": "to draw a line, to make a clear distinction",
+                "example_ko": "그는 이번 사건과 자신은 아무런 관련이 없다며 분명하게 [선을 그었다].",
+                "example_en": "He clearly drew a line, stating that he had nothing to do with this incident."
+            },
+            {
+                "word": "방어하다",
+                "meaning": "to defend, to protect",
+                "example_ko": "국가는 외부의 위협으로부터 국민의 안전을 철저히 [방어해야] 한다.",
+                "example_en": "The state must thoroughly defend the safety of its citizens from external threats."
+            },
+            {
+                "word": "비판하다",
+                "meaning": "to criticize",
+                "example_ko": "언론은 정부의 미흡한 대응 방식을 날카롭게 [비판했다].",
+                "example_en": "The media sharply criticized the government's inadequate response method."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-25",
         "published_at": "2026-12-25 10:13",
         "title": "국회 탄핵소추단, 조희대 대법원장 탄핵심판 앞두고 추가 증거 제출 및 집중 심리 요청",

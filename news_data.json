@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-25",
+        "published_at": "2026-12-25 10:13",
+        "title": "국회 탄핵소추단, 조희대 대법원장 탄핵심판 앞두고 추가 증거 제출 및 집중 심리 요청",
+        "body": "조희대 대법원장에 대한 헌법재판소의 탄핵심판 첫 변론준비기일을 앞두고 국회 탄핵소추단이 추가 증거를 제출하겠다고 밝혔다. 탄핵소추위원단은 비상계엄 당일 조 대법원장이 강경한 성명서를 준비했다는 주장의 사실 여부를 확인하기 위해 국회 회의록을 증거로 낼 방침이다. 앞서 국회 법제사법위원회에 출석한 노경필 법원행정처장은 해당 성명서 자료가 없다는 취지로 답변했다. 이에 대해 소추위원단은 성명서를 실제로 작성하지 않은 것인지 아니면 보관하지 않고 폐기했는지 명확하지 않다고 지적했다. 소추위원단은 누군가 성명서를 작성하고 검토했다면 수정된 과정과 당초 내용을 명백히 밝힐 수 있을 것이라고 강조했다. 따라서 노 처장의 국회 답변 전체를 증거로 제출하여 진위를 가리고 계엄 당일 회의의 실체를 규명할 예정이다. 이미 국회는 노 처장을 헌법재판소 증인으로 신청한 상태이다. 소추위원단은 계엄 선포 직후 대법원 간부회의에서 어떤 논의와 결정이 오갔는지 철저히 검증하겠다고 덧붙였다. 아울러 신속한 심리를 위해 헌재에 주 2~3회 집중 심리를 요청하겠다고 예고했다. 또한 대법원장 측을 향해 공정하고 독립적인 재판 진행에 적극적으로 협조하라고 촉구했다.",
+        "translation": "조희대 대법원장에 대한 헌법재판소의 탄핵심판 첫 변론준비기일을 앞두고 국회 탄핵소추단이 추가 증거를 제출하겠다고 밝혔다.\nAhead of the Constitutional Court's first preparatory hearing for the impeachment trial of Chief Justice Cho Hee-dae, the National Assembly's impeachment prosecution team announced that it would submit additional evidence.\n\n탄핵소추위원단은 비상계엄 당일 조 대법원장이 강경한 성명서를 준비했다는 주장의 사실 여부를 확인하기 위해 국회 회의록을 증거로 낼 방침이다.\nThe impeachment prosecution committee plans to submit National Assembly minutes as evidence to verify whether Chief Justice Cho's claim that he prepared a resolute statement on the day of emergency martial law is true.\n\n앞서 국회 법제사법위원회에 출석한 노경필 법원행정처장은 해당 성명서 자료가 없다는 취지로 답변했다.\nEarlier, Court Administration Minister Noh Kyung-pil, who appeared before the National Assembly's Legislation and Judiciary Committee, answered to the effect that no such statement materials existed.\n\n이에 대해 소추위원단은 성명서를 실제로 작성하지 않은 것인지 아니면 보관하지 않고 폐기했는지 명확하지 않다고 지적했다.\nIn response, the prosecution committee pointed out that it is unclear whether the statement was actually not drafted at all or if it was discarded without being archived.\n\n소추위원단은 누군가 성명서를 작성하고 검토했다면 수정된 과정과 당초 내용을 명백히 밝힐 수 있을 것이라고 강조했다.\nThe prosecution committee emphasized that if someone had prepared and reviewed the statement, the revision process and the original content could clearly be revealed.\n\n따라서 노 처장의 국회 답변 전체를 증거로 제출하여 진위를 가리고 계엄 당일 회의의 실체를 규명할 예정이다.\nTherefore, they plan to submit all of Minister Noh's National Assembly testimony as evidence to determine the truth and uncover the reality of the meeting held on the day of martial law.\n\n이미 국회는 노 처장을 헌법재판소 증인으로 신청한 상태이다.\nThe National Assembly has already requested Minister Noh as a witness before the Constitutional Court.\n\n소추위원단은 계엄 선포 직후 대법원 간부회의에서 어떤 논의와 결정이 오갔는지 철저히 검증하겠다고 덧붙였다.\nThe prosecution committee added that it would thoroughly examine what discussions and decisions took place at the senior executive meeting of the Supreme Court right after martial law was declared.\n\n아울러 신속한 심리를 위해 헌재에 주 2~3회 집중 심리를 요청하겠다고 예고했다.\nIn addition, they announced plans to request the Constitutional Court to hold intensive hearings two to three times a week for a speedy trial.\n\n또한 대법원장 측을 향해 공정하고 독립적인 재판 진행에 적극적으로 협조하라고 촉구했다.\nThey also urged the Chief Justice's side to actively cooperate with fair and independent trial proceedings.",
+        "vocab": [
+            {
+                "word": "탄핵",
+                "meaning": "impeachment",
+                "example_ko": "국회는 부정을 저지른 고위 관리에 대한 [탄핵]을 논의하기 시작했다.",
+                "example_en": "The National Assembly began discussing the impeachment of the high-ranking official who committed wrongdoing."
+            },
+            {
+                "word": "심판",
+                "meaning": "trial, judgment, adjudication",
+                "example_ko": "헌법재판소는 이번 법안의 위헌 여부를 가리기 위해 본격적인 [심판]에 들어갔다.",
+                "example_en": "The Constitutional Court entered into a full-scale adjudication to determine the constitutionality of this bill."
+            },
+            {
+                "word": "성명서",
+                "meaning": "statement, manifesto, declaration",
+                "example_ko": "시민 단체는 새로운 정책을 규탄하는 공식 [성명서]를 언론에 발표했다.",
+                "example_en": "The civic group released an official statement to the press condemning the new policy."
+            },
+            {
+                "word": "출석하다",
+                "meaning": "to attend, to appear",
+                "example_ko": "증인은 재판부의 요청에 따라 내일 법원에 직접 [출석할] 예정이다.",
+                "example_en": "The witness plans to appear directly in court tomorrow at the request of the bench."
+            },
+            {
+                "word": "폐기하다",
+                "meaning": "to discard, to scrap, to dispose of",
+                "example_ko": "회사는 기간이 만료된 오래된 서류를 모두 [폐기하기로] 결정했다.",
+                "example_en": "The company decided to discard all the old documents whose retention period had expired."
+            },
+            {
+                "word": "검토하다",
+                "meaning": "to review, to examine",
+                "example_ko": "담당자는 계약서에 적힌 조항들을 꼼꼼하게 [검토한] 뒤 서명했다.",
+                "example_en": "The person in charge reviewed the clauses written in the contract meticulously before signing."
+            },
+            {
+                "word": "진위",
+                "meaning": "authenticity, truth",
+                "example_ko": "경찰은 인터넷에 퍼진 소문의 [진위]를 파악하기 위해 수사에 착수했다.",
+                "example_en": "The police launched an investigation to figure out the truth of the rumor spreading online."
+            },
+            {
+                "word": "규명하다",
+                "meaning": "to investigate, to clarify, to uncover",
+                "example_ko": "조사위원회는 사고가 일어난 근본적인 원인을 철저하게 [규명하고자] 노력했다.",
+                "example_en": "The investigation committee strived to thoroughly uncover the root cause of the accident."
+            },
+            {
+                "word": "검증하다",
+                "meaning": "to verify, to validate",
+                "example_ko": "전문가들은 실험 결과를 객관적으로 [검증하기] 위해 여러 번 시험을 반복했다.",
+                "example_en": "Experts repeated the test several times to objectively verify the experimental results."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, to demand",
+                "example_ko": "시민들은 정부에 물가 안정을 위한 실질적인 대책을 신속히 마련하라고 [촉구했다].",
+                "example_en": "Citizens urged the government to swiftly prepare practical measures for price stabilization."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 10:13",
+        "title": "글로벌 불확실성 속 국내 재계, 종무식 생략하고 차분한 연말 휴식과 신년 대비",
+        "body": "미중 무역 갈등과 중동 지역의 긴장 등 전 세계 경제 불확실성이 지속되면서 국내 주요 기업들이 차분하게 한 해를 마무리하고 있다. 올해도 많은 기업이 대규모 종무식을 생략한 채 직원들의 자율적인 휴가 사용을 적극 권장하고 있다. 삼성전자는 연말 인사와 조직 개편, 글로벌 전략회의를 모두 마친 후 조용히 연말을 정리하는 분위기다. 이에 따라 직원들은 남은 연차를 사용하며 새해를 맞이할 재충전의 시간을 보내고 있다. SK그룹 역시 일부 계열사에서 연말 공동 연차를 사용하도록 독려하고 있으며, 현대차도 창립기념일 전후로 휴가를 장려하고 있다. LG그룹과 HD현대 또한 권장 휴가 기간을 두거나 개인별 연차 소진 제도를 활발히 운영 중이다. ㈜LS는 12월 말 이틀간 권장 휴가를 실시하며, 두산과 효성 등도 특정 날짜를 공동 휴일로 지정했다. 반면 대한항공은 별도의 행사 없이 안전 운항에 만전을 기하는 데 집중하고 있다. 연말연시 여객 수요가 크게 증가하는 시기인 만큼 항공 서비스와 현장 관리에 차질이 없도록 하려는 방침이다. 기업들은 소모적인 송년 행사를 줄이고 실속 있는 재충전을 통해 새해 경영 위기를 극복하려 하고 있다.",
+        "translation": "미중 무역 갈등과 중동 지역의 긴장 등 전 세계 경제 불확실성이 지속되면서 국내 주요 기업들이 차분하게 한 해를 마무리하고 있다.\nAs global economic uncertainties persist, including US-China trade conflicts and tensions in the Middle East, major South Korean conglomerates are wrapping up the year calmly.\n\n올해도 많은 기업이 대규모 종무식을 생략한 채 직원들의 자율적인 휴가 사용을 적극 권장하고 있다.\nThis year as well, many companies are omitting large-scale year-end closing ceremonies and actively encouraging employees to take their leaves autonomously.\n\n삼성전자는 연말 인사와 조직 개편, 글로벌 전략회의를 모두 마친 후 조용히 연말을 정리하는 분위기다.\nSamsung Electronics is in an atmosphere of wrapping up the year quietly after completing year-end executive reshuffles, organizational restructuring, and global strategy meetings.\n\n이에 따라 직원들은 남은 연차를 사용하며 새해를 맞이할 재충전의 시간을 보내고 있다.\nAccordingly, employees are using their remaining annual leave and spending time recharging to welcome the new year.\n\nSK그룹 역시 일부 계열사에서 연말 공동 연차를 사용하도록 독려하고 있으며, 현대차도 창립기념일 전후로 휴가를 장려하고 있다.\nSK Group is also encouraging the use of collective annual leave at some affiliates toward the end of the year, and Hyundai Motor is encouraging vacation around its founding anniversary.\n\nLG그룹과 HD현대 또한 권장 휴가 기간을 두거나 개인별 연차 소진 제도를 활발히 운영 중이다.\nLG Group and HD Hyundai are also actively operating recommended vacation periods or individual leave usage systems.\n\n㈜LS는 12월 말 이틀간 권장 휴가를 실시하며, 두산과 효성 등도 특정 날짜를 공동 휴일로 지정했다.\nLS Corp. is implementing recommended leave for two days at the end of December, while Doosan and Hyosung have also designated specific dates as collective holidays.\n\n반면 대한항공은 별도의 행사 없이 안전 운항에 만전을 기하는 데 집중하고 있다.\nOn the other hand, Korean Air is focusing on doing its utmost for safe flight operations without any separate ceremony.\n\n연말연시 여객 수요가 크게 증가하는 시기인 만큼 항공 서비스와 현장 관리에 차질이 없도록 하려는 방침이다.\nThis is a policy to ensure that there are no disruptions in airline services and on-site management, as passenger demand rises sharply during the year-end and New Year period.\n\n기업들은 소모적인 송년 행사를 줄이고 실속 있는 재충전을 통해 새해 경영 위기를 극복하려 하고 있다.\nCorporations are striving to overcome management crises in the new year through practical recharging while cutting down on wasteful year-end gatherings.",
+        "vocab": [
+            {
+                "word": "불확실성",
+                "meaning": "uncertainty",
+                "example_ko": "세계 시장의 [불확실성이] 커지면서 많은 투자자가 안전한 자산으로 몰렸다.",
+                "example_en": "As the uncertainty of the global market grew, many investors flocked to safe assets."
+            },
+            {
+                "word": "종무식",
+                "meaning": "year-end ceremony, year-end closing event",
+                "example_ko": "우리 부서는 간단한 다과를 나누며 조용하게 [종무식을] 대신했다.",
+                "example_en": "Our department substituted a quiet year-end ceremony by sharing simple snacks."
+            },
+            {
+                "word": "개편",
+                "meaning": "reorganization, restructuring",
+                "example_ko": "회사는 업무 효율성을 높이기 위해 대대적인 부서 [개편을] 실시했다.",
+                "example_en": "The company carried out an extensive departmental reorganization to enhance work efficiency."
+            },
+            {
+                "word": "재충전",
+                "meaning": "recharging, refreshing",
+                "example_ko": "주말 동안 충분한 휴식을 통해 에너지를 [재충전]할 수 있었다.",
+                "example_en": "I was able to recharge my energy through sufficient rest over the weekend."
+            },
+            {
+                "word": "독려하다",
+                "meaning": "to encourage, to urge on",
+                "example_ko": "팀장은 팀원들이 제시간에 업무를 끝낼 수 있도록 따뜻하게 [독려했다].",
+                "example_en": "The team manager warmly encouraged team members so that they could finish their work on time."
+            },
+            {
+                "word": "소진하다",
+                "meaning": "to exhaust, to use up",
+                "example_ko": "연말이 다가오자 직원들은 남아 있는 휴가를 모두 [소진하기] 시작했다.",
+                "example_en": "As the end of the year approached, employees began to use up all of their remaining vacation days."
+            },
+            {
+                "word": "만전을 기하다",
+                "meaning": "to do one's utmost, to make every possible effort",
+                "example_ko": "안전사고를 철저히 예방하기 위해 모든 작업 과정에서 [만전을 기해야] 한다.",
+                "example_en": "We must do our utmost in all work processes to thoroughly prevent safety accidents."
+            },
+            {
+                "word": "수요",
+                "meaning": "demand",
+                "example_ko": "휴가철이 시작되면서 국내 여행지에 대한 숙박 [수요가] 급격히 늘어났다.",
+                "example_en": "As vacation season began, the demand for lodging at domestic travel destinations increased sharply."
+            },
+            {
+                "word": "방침",
+                "meaning": "policy, guideline",
+                "example_ko": "정부는 물가 안정을 최우선 과제로 삼겠다는 기본 [방침을] 정했다.",
+                "example_en": "The government set a basic policy to make price stabilization its top priority."
+            },
+            {
+                "word": "소모적",
+                "meaning": "wasteful, consuming",
+                "example_ko": "더 이상 결론 없는 [소모적인] 논쟁으로 시간을 낭비해서는 안 된다.",
+                "example_en": "We must not waste any more time on wasteful arguments that yield no conclusion."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 10:13",
+        "title": "스쿨존 제한속도 준수했어도 어린이 친 운전자, 항소심서도 벌금형",
+        "body": "어린이보호구역에서 제한속도를 지켜 운전했더라도 어린이를 쳐 다치게 했다면 운전자의 책임이라는 법원 판결이 나왔다. 서울고등법원 춘천재판부는 특정범죄가중처벌법상 어린이보호구역 치상 혐의로 기소된 40대 운전자에게 1심과 같이 벌금 700만 원을 선고했다. 운전자 A씨는 지난해 춘천의 한 초등학교 후문 앞 도로에서 승용차를 몰다 길을 건너던 9살 어린이를 친 혐의를 받았다. 당시 피해 어린이는 택시에서 내려 도로를 건너려다 승용차 사이드미러에 손목을 부딪쳐 약 4주의 치료가 필요한 부상을 입었다. 사고 당시 차량의 속도는 시속 30km 이하로 해당 구간의 법정 제한속도를 넘지 않은 상태였다. 그러나 재판부는 초등학교 후문 앞에서는 언제든 어린이가 나타날 수 있으므로 운전자가 속도를 더 줄이고 전방을 살펴야 했다고 지적했다. 즉시 멈출 수 있도록 서행하지 않고 그대로 주행한 점은 운전자의 주의의무 위반에 해당한다는 판단이다. 항소심 법원도 스쿨존 제한속도는 사고 책임을 무조건 면제해 주기 위한 기준이 아니라고 못 박았다. 재판부는 운전자에게 더 높은 수준의 안전 주의의무를 부여한 취지를 고려해 A씨의 항소를 기각했다.",
+        "translation": "어린이보호구역에서 제한속도를 지켜 운전했더라도 어린이를 쳐 다치게 했다면 운전자의 책임이라는 법원 판결이 나왔다.\nA court ruling has concluded that a driver is responsible if they hit and injure a child in a school zone, even if they drove within the speed limit.\n\n서울고등법원 춘천재판부는 특정범죄가중처벌법상 어린이보호구역 치상 혐의로 기소된 40대 운전자에게 1심과 같이 벌금 700만 원을 선고했다.\nThe Chuncheon Bench of the Seoul High Court sentenced a driver in their 40s, indicted for bodily injury in a child protection zone under the Act on the Aggravated Punishment of Specific Crimes, to a fine of 7 million won, just as in the first trial.\n\n운전자 A씨는 지난해 춘천의 한 초등학교 후문 앞 도로에서 승용차를 몰다 길을 건너던 9살 어린이를 친 혐의를 받았다.\nDriver A was accused of driving a sedan on a road in front of the back gate of an elementary school in Chuncheon last year and hitting a 9-year-old child crossing the road.\n\n당시 피해 어린이는 택시에서 내려 도로를 건너려다 승용차 사이드미러에 손목을 부딪쳐 약 4주의 치료가 필요한 부상을 입었다.\nAt that time, the victim child was crossing the road after getting out of a taxi and hit their wrist against the sedan's side mirror, sustaining an injury requiring about 4 weeks of medical treatment.\n\n사고 당시 차량의 속도는 시속 30km 이하로 해당 구간의 법정 제한속도를 넘지 않은 상태였다.\nAt the time of the accident, the vehicle's speed was under 30 km/h, which did not exceed the statutory speed limit of that section.\n\n그러나 재판부는 초등학교 후문 앞에서는 언제든 어린이가 나타날 수 있으므로 운전자가 속도를 더 줄이고 전방을 살펴야 했다고 지적했다.\nHowever, the court pointed out that the driver should have reduced speed further and watched ahead because children could appear at any time in front of the elementary school's back gate.\n\n즉시 멈출 수 있도록 서행하지 않고 그대로 주행한 점은 운전자의 주의의무 위반에 해당한다는 판단이다.\nIt was judged that continuing to drive without slowing down enough to stop immediately constituted a breach of the driver's duty of care.\n\n항소심 법원도 스쿨존 제한속도는 사고 책임을 무조건 면제해 주기 위한 기준이 아니라고 못 박았다.\nThe appellate court also emphasized that the school zone speed limit is not a standard designed to unconditionally exempt drivers from accident liability.\n\n재판부는 운전자에게 더 높은 수준의 안전 주의의무를 부여한 취지를 고려해 A씨의 항소를 기각했다.\nThe court dismissed A's appeal, considering the legislative intent to impose a higher standard of safety duty of care on drivers.",
+        "vocab": [
+            {
+                "word": "보호구역",
+                "meaning": "protection zone, safety zone",
+                "example_ko": "학교 앞 [보호구역]에서는 어린이들의 안전을 위해 서행해야 한다.",
+                "example_en": "You must drive slowly in the protection zone in front of schools for children's safety."
+            },
+            {
+                "word": "기소되다",
+                "meaning": "to be indicted, to be prosecuted",
+                "example_ko": "사기 행각을 벌인 피의자는 재판을 받기 위해 법원에 [기소되었다].",
+                "example_en": "The suspect who engaged in fraud was indicted in court to stand trial."
+            },
+            {
+                "word": "원심",
+                "meaning": "original verdict, first trial",
+                "example_ko": "항소심 재판부는 추가 증거가 부족하다는 이유로 [원심] 판결을 유지했다.",
+                "example_en": "The appellate court upheld the original verdict on grounds of insufficient additional evidence."
+            },
+            {
+                "word": "부상",
+                "meaning": "injury, wound",
+                "example_ko": "그 선수는 다리 [부상] 때문에 이번 주말 경기에 출전하지 못했다.",
+                "example_en": "The player was unable to compete in this weekend's match because of a leg injury."
+            },
+            {
+                "word": "준수하다",
+                "meaning": "to observe, to comply with, to obey",
+                "example_ko": "안전사고를 줄이기 위해 운전자 모두가 교통법규를 철저히 [준수해야] 한다.",
+                "example_en": "To reduce safety accidents, all drivers must strictly comply with traffic regulations."
+            },
+            {
+                "word": "주의의무",
+                "meaning": "duty of care",
+                "example_ko": "운전자가 보행자를 살피지 않고 운전한 것은 기본적인 [주의의무]를 다하지 않은 것이다.",
+                "example_en": "The driver's failure to watch for pedestrians was a failure to fulfill the basic duty of care."
+            },
+            {
+                "word": "서행하다",
+                "meaning": "to drive slowly, to decelerate",
+                "example_ko": "눈길에서는 미끄러짐 사고를 방지하기 위해 반드시 [서행해야] 한다.",
+                "example_en": "On snowy roads, one must drive slowly to prevent skidding accidents."
+            },
+            {
+                "word": "항소심",
+                "meaning": "appellate trial, appellate court",
+                "example_ko": "피고인은 1심 판결에 불복하여 [항소심] 재판을 다시 받기로 했다.",
+                "example_en": "The defendant refused to accept the first trial's ruling and decided to undergo an appellate trial."
+            },
+            {
+                "word": "면제하다",
+                "meaning": "to exempt, to waive",
+                "example_ko": "정부는 자연재해 피해를 입은 주민들에게 세금을 일부 [면제해] 주기로 결정했다.",
+                "example_en": "The government decided to exempt residents who suffered from natural disasters from some taxes."
+            },
+            {
+                "word": "기각하다",
+                "meaning": "to dismiss, to reject",
+                "example_ko": "판사는 타당한 이유가 없다는 판단에 따라 원고의 청구를 [기각했다].",
+                "example_en": "The judge dismissed the plaintiff's claim on the grounds that there was no valid reason."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-25",
+        "published_at": "2026-12-25 10:13",
+        "title": "트럼프 미국 대통령, 쿠바 대상 군사행동 여부 몇 주 안에 결정할 것",
+        "body": "도널드 트럼프 미국 대통령이 쿠바에 대한 군사행동 개시 여부를 앞으로 몇 주 안에 결정하겠다고 밝혔다. 트럼프 대통령은 언론 인터뷰에서 행정부가 쿠바 내 군사작전의 필요성을 검토할 예정이라며 이같이 언급했다. 그는 쿠바가 무기나 다른 위협 물질을 제조하고 있는지는 아직 알 수 없지만 확인해 낼 것이라고 강조했다. 쿠바 정권의 교체를 직접 추진하느냐는 질문에 대해서는 정권 교체 자체가 필수적이지는 않다며 구체적인 답변을 피했다. 하지만 미국이 이란에서 두 개의 정권을 제거했으며 쿠바는 세 번째 대상이라며 군사적 압박 가능성을 열어 두었다. 트럼프 대통령은 이전부터 자신의 임기 중에 쿠바 정권 문제를 끝내고 싶다는 의지를 지속적으로 드러내 왔다. 다만 당면한 위기가 즉각적으로 발생한 것은 아니라는 점에서 군사력 투입 여부에 신중한 태도를 취하기도 했다. 현재 미군은 쿠바 관타나모 해군기지 인근 카리브해에서 해상 훈련과 정찰 비행을 확대하고 있다. 또한 관타나모 기지에 해병대와 특수작전부대 등 추가 병력을 파견할 계획인 것으로 알려졌다. 미국과 쿠바 사이의 군사적 긴장이 향후 몇 주 동안 최고조에 이를 것으로 보인다.",
+        "translation": "도널드 트럼프 미국 대통령이 쿠바에 대한 군사행동 개시 여부를 앞으로 몇 주 안에 결정하겠다고 밝혔다.\nU.S. President Donald Trump stated that he will decide within the next few weeks whether to initiate military action against Cuba.\n\n트럼프 대통령은 언론 인터뷰에서 행정부가 쿠바 내 군사작전의 필요성을 검토할 예정이라며 이같이 언급했다.\nIn a media interview, President Trump made this remark, saying that the administration will examine the necessity of military operations in Cuba.\n\n그는 쿠바가 무기나 다른 위협 물질을 제조하고 있는지는 아직 알 수 없지만 확인해 낼 것이라고 강조했다.\nHe emphasized that while it is not yet known whether Cuba is manufacturing weapons or other threatening materials, they will find out.\n\n쿠바 정권의 교체를 직접 추진하느냐는 질문에 대해서는 정권 교체 자체가 필수적이지는 않다며 구체적인 답변을 피했다.\nRegarding the question of whether he is directly pursuing a regime change in Cuba, he avoided a specific answer, saying that regime change itself is not essential.\n\n하지만 미국이 이란에서 두 개의 정권을 제거했으며 쿠바는 세 번째 대상이라며 군사적 압박 가능성을 열어 두었다.\nHowever, he left open the possibility of military pressure, remarking that the U.S. had removed two regimes in Iran and Cuba would be the third.\n\n트럼프 대통령은 이전부터 자신의 임기 중에 쿠바 정권 문제를 끝내고 싶다는 의지를 지속적으로 드러내 왔다.\nPresident Trump has continuously shown his will since earlier to resolve the Cuban regime issue during his term in office.\n\n다만 당면한 위기가 즉각적으로 발생한 것은 아니라는 점에서 군사력 투입 여부에 신중한 태도를 취하기도 했다.\nHowever, he also took a cautious stance regarding whether to commit military force, noting that an immediate crisis has not arisen.\n\n현재 미군은 쿠바 관타나모 해군기지 인근 카리브해에서 해상 훈련과 정찰 비행을 확대하고 있다.\nCurrently, the U.S. military is expanding maritime drills and reconnaissance flights in the Caribbean Sea near the Guantanamo Bay Naval Station in Cuba.\n\n또한 관타나모 기지에 해병대와 특수작전부대 등 추가 병력을 파견할 계획인 것으로 알려졌다.\nIn addition, it has been reported that there are plans to deploy additional troops, including Marines and special operations forces, to the Guantanamo base.\n\n미국과 쿠바 사이의 군사적 긴장이 향후 몇 주 동안 최고조에 이를 것으로 보인다.\nMilitary tensions between the United States and Cuba are expected to peak over the coming few weeks.",
+        "vocab": [
+            {
+                "word": "개시",
+                "meaning": "commencement, start",
+                "example_ko": "위원회는 다음 달부터 새로운 연구 프로젝트의 [개시를] 공식 선언했다.",
+                "example_en": "The committee officially declared the commencement of the new research project starting next month."
+            },
+            {
+                "word": "정권",
+                "meaning": "regime, administration, political power",
+                "example_ko": "선거 결과에 따라 새로운 [정권이] 들어서면서 외교 정책에도 큰 변화가 생겼다.",
+                "example_en": "As a new administration came into power following the election results, major changes occurred in foreign policy."
+            },
+            {
+                "word": "교체",
+                "meaning": "replacement, change",
+                "example_ko": "감독은 경기 후반에 지친 선수를 빼고 새로운 공격수로 [교체를] 진행했다.",
+                "example_en": "In the second half of the match, the coach took out the exhausted player and made a substitution with a new striker."
+            },
+            {
+                "word": "제거하다",
+                "meaning": "to remove, to eliminate",
+                "example_ko": "소방관들은 도로에 쓰러진 큰 나무를 빠르게 [제거하여] 차량 통행을 도왔다.",
+                "example_en": "Firefighters quickly removed the large tree that had fallen on the road to assist traffic flow."
+            },
+            {
+                "word": "임기",
+                "meaning": "term of office",
+                "example_ko": "대통령의 [임기가] 끝나기 전에 주요 법안을 통과시켜야 한다는 목소리가 높다.",
+                "example_en": "Voices are high that major bills must be passed before the president's term of office ends."
+            },
+            {
+                "word": "당면하다",
+                "meaning": "to face, to be confronted with",
+                "example_ko": "우리는 현재 경제 위기라는 매우 어려운 문제에 [당면해] 있다.",
+                "example_en": "We are currently confronted with the very difficult problem of an economic crisis."
+            },
+            {
+                "word": "신중하다",
+                "meaning": "to be cautious, to be prudent",
+                "example_ko": "중요한 계약을 맺을 때는 조건을 꼼꼼히 살피며 [신중하게] 결정해야 한다.",
+                "example_en": "When signing an important contract, you must examine the conditions meticulously and decide cautiously."
+            },
+            {
+                "word": "정찰",
+                "meaning": "reconnaissance, scouting",
+                "example_ko": "군 당국은 적의 움직임을 살피기 위해 국경 부근에 [정찰] 비행을 실시했다.",
+                "example_en": "Military authorities conducted reconnaissance flights near the border to observe enemy movements."
+            },
+            {
+                "word": "파견하다",
+                "meaning": "to dispatch, to send",
+                "example_ko": "정부는 지진 피해 지역을 돕기 위해 긴급 구조대를 현지에 [파견하기로] 했다.",
+                "example_en": "The government decided to dispatch an emergency rescue team locally to assist the earthquake-stricken area."
+            },
+            {
+                "word": "최고조",
+                "meaning": "climax, peak",
+                "example_ko": "축제의 열기가 [최고조에] 달하자 사람들은 음악에 맞춰 환호성을 질렀다.",
+                "example_en": "As the excitement of the festival reached its peak, people shouted cheers in time to the music."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-25",
         "published_at": "2026-12-25 01:23",
         "title": "정부, 비대면진료 정식 시행…규제 기준 둘러싸고 이용자와 의료계 반발",
         "body": "병원에 직접 가지 않고 진료를 받는 비대면진료가 본격적으로 정식 시행되었다. 정부는 환자의 안전과 이용자의 편의를 함께 고려해 새로운 세부 기준을 마련했다고 밝혔다. 그러나 제도 시행 첫날부터 서비스를 이용하는 국민과 의료계 양쪽 모두에서 불만이 터져 나왔다. 새 기준에 따르면 초진 환자는 원칙적으로 거주지와 같은 시·도에 있는 의원에서만 비대면진료를 받을 수 있다. 또한 과거 최대 90일까지 가능했던 초진 약 처방 기간도 원칙적으로 7일 이내로 크게 줄었다. 이용자들은 규제가 지나치게 강화되어 실제로 진료를 받기가 오히려 불편해졌다고 토로했다. 반면 대한의사협회는 정부가 환자의 안전보다 원격의료 업계의 요구를 우선했다고 비판했다. 특히 의협은 연간 1회에 한해 최대 30일까지 가능한 초진 예외 처방 규정을 전면 폐지해야 한다고 주장했다. 의료계는 정부가 관련 하위법령을 재검토하지 않을 경우 향후 정책 논의에 협력하지 않겠다고 경고했다. 이에 대해 정부는 6개월 동안의 계도기간을 거치며 현장의 다양한 목소리를 듣겠다고 설명했다.",

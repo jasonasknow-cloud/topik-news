@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-26",
+        "published_at": "2026-12-26 10:03",
+        "title": "2026년 뒤흔든 정치·사법 대격변…내란 재판부터 탄핵소추까지",
+        "body": "2026년 한 해 동안 대한민국에서는 헌정 질서와 국가 기관을 뒤흔든 굵직한 정치 및 사법 사건들이 쉼 없이 쏟아졌다. 특히 사법 분야에서는 약 30년 만에 내란 재판이 열려 큰 사회적 충격을 안겼다. 법원은 1심 재판에서 내란의 우두머리로 기소된 윤석열 전 대통령에게 무기징역을 선고했다. 선거 국면에서는 지난 6·3 지방선거에서 여당이 압승을 거두었으나, 투표용지 파동이 불거지며 혼란이 빚어지기도 했다. 또한 사법부 수장인 대법원장을 상대로 사상 초유의 탄핵소추가 국회에서 추진되며 정국이 크게 요동쳤다. 한편 국가 형사사법체계의 대전환 속에 검찰 조직이 역사 속으로 사라지는 일대 변화를 맞이했다. 하지만 수사 권한을 넘겨받은 경찰 역시 부실 수사와 증거 인멸, 허위 종결 논란을 일으키며 신뢰를 크게 흔들었다. 대외적으로는 미국 중간선거에서 트럼프 대통령이 유권자들의 심판을 받으며 민주당이 상원과 하원을 모두 탈환했다. 이처럼 2026년은 내란 재판과 선거, 권력 기관 개편 등 전례 없는 정치적 순간들이 쉼 없이 이어진 해로 기억되고 있다.",
+        "translation": "2026년 한 해 동안 대한민국에서는 헌정 질서와 국가 기관을 뒤흔든 굵직한 정치 및 사법 사건들이 쉼 없이 쏟아졌다.\nThroughout the year 2026, major political and judicial events that shook the constitutional order and state institutions poured out relentlessly in South Korea.\n\n특히 사법 분야에서는 약 30년 만에 내란 재판이 열려 큰 사회적 충격을 안겼다.\nIn particular, in the judicial field, an insurrection trial was held for the first time in about 30 years, delivering a huge social shock.\n\n법원은 1심 재판에서 내란의 우두머리로 기소된 윤석열 전 대통령에게 무기징역을 선고했다.\nIn the first-instance trial, the court sentenced former President Yoon Suk-yeol, who was indicted as the ringleader of the insurrection, to life imprisonment.\n\n선거 국면에서는 지난 6·3 지방선거에서 여당이 압승을 거두었으나, 투표용지 파동이 불거지며 혼란이 빚어지기도 했다.\nIn the electoral arena, the ruling party won a landslide victory in the June 3 local elections, but confusion arose as a ballot turmoil erupted.\n\n또한 사법부 수장인 대법원장을 상대로 사상 초유의 탄핵소추가 국회에서 추진되며 정국이 크게 요동쳤다.\nIn addition, an unprecedented impeachment motion was pursued in the National Assembly against the Chief Justice, the head of the judiciary, causing the political situation to fluctuate greatly.\n\n한편 국가 형사사법체계의 대전환 속에 검찰 조직이 역사 속으로 사라지는 일대 변화를 맞이했다.\nMeanwhile, amid a major transition of the national criminal justice system, the prosecution organization underwent a historic change, effectively fading into history.\n\n하지만 수사 권한을 넘겨받은 경찰 역시 부실 수사와 증거 인멸, 허위 종결 논란을 일으키며 신뢰를 크게 흔들었다.\nHowever, the police, who took over investigative authority, also shook public trust significantly by sparking controversies over negligent investigation, destruction of evidence, and false closures.\n\n대외적으로는 미국 중간선거에서 트럼프 대통령이 유권자들의 심판을 받으며 민주당이 상원과 하원을 모두 탈환했다.\nExternally, in the U.S. midterm elections, President Trump faced judgment from voters as the Democratic Party reclaimed both the Senate and the House of Representatives.\n\n이처럼 2026년은 내란 재판과 선거, 권력 기관 개편 등 전례 없는 정치적 순간들이 쉼 없이 이어진 해로 기억되고 있다.\nLike this, 2026 is remembered as a year in which unprecedented political moments, including the insurrection trial, elections, and reorganization of power institutions, continued without rest.",
+        "vocab": [
+            {
+                "word": "쏟아지다",
+                "meaning": "to pour out, to flood",
+                "example_ko": "갑자기 하늘에서 거센 소나기가 [쏟아졌다].",
+                "example_en": "A heavy rain shower suddenly poured down from the sky."
+            },
+            {
+                "word": "내란",
+                "meaning": "insurrection, civil rebellion",
+                "example_ko": "반란군은 국가를 상대로 [내란]을 일으켰다.",
+                "example_en": "The rebels raised an insurrection against the nation."
+            },
+            {
+                "word": "우두머리",
+                "meaning": "ringleader, leader, head",
+                "example_ko": "경찰은 도둑 무리의 [우두머리]를 마침내 체포했다.",
+                "example_en": "The police finally arrested the ringleader of the band of thieves."
+            },
+            {
+                "word": "무기징역",
+                "meaning": "life imprisonment",
+                "example_ko": "재판부는 흉악한 범죄를 저지른 범인에게 [무기징역]을 선고했다.",
+                "example_en": "The court sentenced the criminal who committed an atrocious crime to life imprisonment."
+            },
+            {
+                "word": "압승",
+                "meaning": "landslide victory",
+                "example_ko": "우리 축구 대표팀은 결승전에서 5대 0으로 [압승]을 거두었다.",
+                "example_en": "Our national soccer team won a landslide victory of 5 to 0 in the final."
+            },
+            {
+                "word": "파동",
+                "meaning": "turmoil, crisis wave",
+                "example_ko": "원자재 가격의 급등으로 인해 심각한 경제 [파동]이 일어났다.",
+                "example_en": "A severe economic crisis occurred due to the surge in raw material prices."
+            },
+            {
+                "word": "초유",
+                "meaning": "unprecedented, first in history",
+                "example_ko": "이번 폭우는 기상 관측 사상 [초유]의 일이었다.",
+                "example_en": "This heavy rain was an unprecedented event in meteorological observation history."
+            },
+            {
+                "word": "탄핵소추",
+                "meaning": "impeachment motion, prosecution",
+                "example_ko": "국회는 헌법을 위반한 고위 공직자에 대한 [탄핵소추]를 의결했다.",
+                "example_en": "The National Assembly passed an impeachment motion against the high-ranking official who violated the Constitution."
+            },
+            {
+                "word": "부실",
+                "meaning": "negligent, substandard, poor",
+                "example_ko": "그 다리는 [부실] 공사로 인해 개통 1년 만에 균열이 생겼다.",
+                "example_en": "Due to substandard construction, cracks appeared in that bridge just one year after its opening."
+            },
+            {
+                "word": "탈환하다",
+                "meaning": "to recapture, to take back",
+                "example_ko": "군인들은 격렬한 전투 끝에 빼앗겼던 고지를 [탈환했다].",
+                "example_en": "The soldiers recaptured the lost hill after a fierce battle."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 10:03",
+        "title": "외화 대작 '둠스데이'·'듄 3' 흥행 돌풍…극장가 매출 점유율 60% 넘어",
+        "body": "연말 국내 극장가에서 할리우드 외화 대작들이 높은 흥행 실적을 거두며 영화 시장의 활기를 이끌고 있다. 26일 영화관입장권 통합전산망에 따르면 영화 '어벤져스: 둠스데이'는 전날 52만여 명의 관객을 모으며 박스오피스 정상에 올랐다. 특히 '둠스데이'는 극장가 전체 매출액의 60.2%를 차지하며 시장 점유율 면에서 압도적인 우위를 보였다. 이 영화의 누적 관객 수는 개봉 10일 만에 402만 7천여 명으로 늘어나 올해 개봉작 중 여섯 번째로 400만 관객을 돌파했다. 같은 날 개봉한 경쟁작 '듄: 파트 3' 역시 개봉 11일 차인 이날 오전에 누적 관객 수 100만 명을 넘어섰다. 배급사인 워너브러더스 코리아는 웅장한 사운드와 영상미를 앞세운 특수 상영관을 중심으로 관객 유입이 이어지고 있다고 전했다. 두 대작 영화는 향후 관객 수를 가늠할 수 있는 예매율에서도 나란히 1위와 2위를 차지하며 시장 흥행을 예고했다. 현재 예매율 선두인 '둠스데이'는 44.8%로 33만여 명을 기록했고, '듄 3'은 29.4%로 21만 6천여 명이 예매했다. 비록 관객 평가가 일부 엇갈리기도 했으나 대형 외화들이 연말 문화 소비 시장에서 강력한 매출 영향력을 발휘하고 있다.",
+        "translation": "연말 국내 극장가에서 할리우드 외화 대작들이 높은 흥행 실적을 거두며 영화 시장의 활기를 이끌고 있다.\nAt the end of the year, major Hollywood blockbuster films are driving vitality in the movie market by achieving high box-office performance in domestic theaters.\n\n26일 영화관입장권 통합전산망에 따르면 영화 '어벤져스: 둠스데이'는 전날 52만여 명의 관객을 모으며 박스오피스 정상에 올랐다.\nAccording to the Korean Film Council's integrated computer network on the 26th, the film \"Avengers: Doomsday\" gathered about 520,000 viewers the previous day, climbing to the top of the box office.\n\n특히 '둠스데이'는 극장가 전체 매출액의 60.2%를 차지하며 시장 점유율 면에서 압도적인 우위를 보였다.\nIn particular, \"Doomsday\" accounted for 60.2% of total box-office sales revenue, demonstrating an overwhelming dominance in terms of market share.\n\n이 영화의 누적 관객 수는 개봉 10일 만에 402만 7천여 명으로 늘어나 올해 개봉작 중 여섯 번째로 400만 관객을 돌파했다.\nThe cumulative audience count of this film increased to around 4,027,000 within 10 days of release, breaking through 4 million viewers as the sixth release to do so this year.\n\n같은 날 개봉한 경쟁작 '듄: 파트 3' 역시 개봉 11일 차인 이날 오전에 누적 관객 수 100만 명을 넘어섰다.\nThe competing work \"Dune: Part 3,\" which opened on the same day, also surpassed 1 million cumulative viewers on the morning of this day, the 11th day since its release.\n\n배급사인 워너브러더스 코리아는 웅장한 사운드와 영상미를 앞세운 특수 상영관을 중심으로 관객 유입이 이어지고 있다고 전했다.\nDistributor Warner Bros. Korea stated that an influx of viewers continues, centered around special screening theaters featuring grand sound and visual beauty.\n\n두 대작 영화는 향후 관객 수를 가늠할 수 있는 예매율에서도 나란히 1위와 2위를 차지하며 시장 흥행을 예고했다.\nThe two blockbuster films occupied first and second place side by side in ticket reservation rates, which measure prospective audience numbers, foretelling market success.\n\n현재 예매율 선두인 '둠스데이'는 44.8%로 33만여 명을 기록했고, '듄 3'은 29.4%로 21만 6천여 명이 예매했다.\n\"Doomsday,\" which is currently leading the reservation rate, recorded 44.8% with about 330,000 reservations, while \"Dune 3\" had 29.4% with around 216,000 people booking tickets.\n\n비록 관객 평가가 일부 엇갈리기도 했으나 대형 외화들이 연말 문화 소비 시장에서 강력한 매출 영향력을 발휘하고 있다.\nAlthough audience reviews were somewhat mixed, large-scale foreign films are exerting strong sales influence in the year-end cultural consumption market.",
+        "vocab": [
+            {
+                "word": "실적",
+                "meaning": "performance, track record",
+                "example_ko": "우리 회사는 지난 분기에 뛰어난 판매 [실적]을 달성했다.",
+                "example_en": "Our company achieved an outstanding sales performance last quarter."
+            },
+            {
+                "word": "매출액",
+                "meaning": "sales revenue, gross sales",
+                "example_ko": "새로운 상품 출시 이후 회사의 총 [매출액]이 크게 늘었다.",
+                "example_en": "Since the launch of the new product, the company's total sales revenue has increased significantly."
+            },
+            {
+                "word": "점유율",
+                "meaning": "market share",
+                "example_ko": "그 기업은 스마트폰 시장에서 높은 [점유율]을 꾸준히 지키고 있다.",
+                "example_en": "That enterprise steadily maintains a high market share in the smartphone market."
+            },
+            {
+                "word": "누적",
+                "meaning": "accumulation",
+                "example_ko": "피로의 [누적]은 직장인들의 건강을 해치는 주된 원인이다.",
+                "example_en": "The accumulation of fatigue is a major cause of harming workers' health."
+            },
+            {
+                "word": "돌파하다",
+                "meaning": "to surpass, to break through",
+                "example_ko": "신제품의 판매량이 출시 한 달 만에 백만 개를 [돌파했다].",
+                "example_en": "The sales volume of the new product surpassed one million units in just one month after release."
+            },
+            {
+                "word": "배급사",
+                "meaning": "film distributor",
+                "example_ko": "영화 [배급사]는 대작 영화의 개봉일을 연말로 최종 결정했다.",
+                "example_en": "The film distributor made the final decision on the release date of the blockbuster for the end of the year."
+            },
+            {
+                "word": "예매율",
+                "meaning": "advance ticket reservation rate",
+                "example_ko": "유명 가수의 콘서트는 티켓 [예매율]이 매우 높았다.",
+                "example_en": "The famous singer's concert had a very high ticket reservation rate."
+            },
+            {
+                "word": "가늠하다",
+                "meaning": "to estimate, to assess",
+                "example_ko": "면접관은 몇 가지 질문으로 지원자의 역량을 [가늠했다].",
+                "example_en": "The interviewer assessed the applicant's capability with a few questions."
+            },
+            {
+                "word": "엇갈리다",
+                "meaning": "to diverge, to be divided",
+                "example_ko": "새 정책에 대한 전문가들의 의견이 첨예하게 [엇갈렸다].",
+                "example_en": "Experts' opinions on the new policy sharply diverged."
+            },
+            {
+                "word": "영향력",
+                "meaning": "influence, leverage",
+                "example_ko": "선생님의 따뜻한 격려가 학생의 인생에 큰 [영향력]을 미쳤다.",
+                "example_en": "The teacher's warm encouragement exerted a great influence on the student's life."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 10:03",
+        "title": "음주사고 후 소주 마셔 측정 방해한 30대…법원, 징역형 집행유예 선고",
+        "body": "무면허 음주운전 사고를 낸 뒤 단속을 피하려고 고의로 술을 더 마신 이른바 '술타기' 피고인에게 법원이 징역형의 집행유예를 선고했다. 부산지방법원 형사13단독 재판부는 도로교통법 위반 혐의로 기소된 30대 남성 A씨에게 징역 8개월에 집행유예 2년, 벌금 30만 원을 선고했다. A씨는 지난해 10월 부산 부산진구의 한 도로에서 면허 없이 술을 마신 채 오토바이를 몰다가 다른 오토바이와 충돌 사고를 냈다. 사고 수습 과정에서 상대 운전자가 A씨에게서 술 냄새를 맡고 경찰에 음주운전 의심 신고를 하겠다고 통보했다. 그러자 A씨는 운전 당시의 혈중알코올농도 측정을 어렵게 만들 목적으로 인근에서 소주 한 병을 급히 사서 마셨다. A씨는 술을 마시고 11분 뒤 현장에 출동한 경찰관의 음주 측정 요구에 응했으나 결국 재판에 넘겨졌다. 조사 결과 A씨는 이전에도 음주운전 혐의로 벌금 800만 원의 약식명령 처분을 받은 전력이 있는 것으로 확인됐다. 재판부는 범행의 경위와 구체적인 내용에 비추어 볼 때 죄질이 결코 좋지 않다고 지적했다. 다만 피고인이 범행을 모두 인정하고 반성하는 태도를 보인 점 등을 참작해 집행유예 판결을 내렸다고 밝혔다.",
+        "translation": "무면허 음주운전 사고를 낸 뒤 단속을 피하려고 고의로 술을 더 마신 이른바 '술타기' 피고인에게 법원이 징역형의 집행유예를 선고했다.\nThe court sentenced a defendant of so-called \"drink-tampering,\" who intentionally drank more alcohol to avoid crackdown after causing an unlicensed drunk driving accident, to a suspended prison term.\n\n부산지방법원 형사13단독 재판부는 도로교통법 위반 혐의로 기소된 30대 남성 A씨에게 징역 8개월에 집행유예 2년, 벌금 30만 원을 선고했다.\nThe Criminal Division 13 of the Busan District Court announced that it sentenced Mr. A, a man in his 30s indicted on charges of violating the Road Traffic Act, to 8 months in prison, suspended for 2 years, and a fine of 300,000 won.\n\nA씨는 지난해 10월 부산 부산진구의 한 도로에서 면허 없이 술을 마신 채 오토바이를 몰다가 다른 오토바이와 충돌 사고를 냈다.\nIn October of last year, Mr. A rode a motorcycle without a license while intoxicated on a road in Busanjin-gu, Busan, and caused a collision with another motorcycle.\n\n사고 수습 과정에서 상대 운전자가 A씨에게서 술 냄새를 맡고 경찰에 음주운전 의심 신고를 하겠다고 통보했다.\nDuring the accident handling process, the other driver smelled alcohol from Mr. A and notified him that he would report suspected drunk driving to the police.\n\n그러자 A씨는 운전 당시의 혈중알코올농도 측정을 어렵게 만들 목적으로 인근에서 소주 한 병을 급히 사서 마셨다.\nThen, Mr. A hastily bought and drank a bottle of soju nearby with the purpose of making it difficult to measure his blood alcohol concentration at the time of driving.\n\nA씨는 술을 마시고 11분 뒤 현장에 출동한 경찰관의 음주 측정 요구에 응했으나 결국 재판에 넘겨졌다.\nMr. A complied with the breathalyzer test requested by police officers who arrived at the scene 11 minutes after he drank, but was ultimately handed over to trial.\n\n조사 결과 A씨는 이전에도 음주운전 혐의로 벌금 800만 원의 약식명령 처분을 받은 전력이 있는 것으로 확인됐다.\nAs a result of the investigation, it was confirmed that Mr. A had a prior record of receiving a summary order of an 8-million-won fine on drunk driving charges.\n\n재판부는 범행의 경위와 구체적인 내용에 비추어 볼 때 죄질이 결코 좋지 않다고 지적했다.\nThe court pointed out that the nature of the crime was by no means good in light of the circumstances and specific details of the offense.\n\n다만 피고인이 범행을 모두 인정하고 반성하는 태도를 보인 점 등을 참작해 집행유예 판결을 내렸다고 밝혔다.\nHowever, it stated that it rendered the suspended sentence taking into consideration the fact that the defendant admitted to all offenses and showed an attitude of reflection.",
+        "vocab": [
+            {
+                "word": "무면허",
+                "meaning": "unlicensed, without a license",
+                "example_ko": "[무면허] 상태로 자동차를 운전하는 것은 심각한 범죄다.",
+                "example_en": "Driving a car in an unlicensed state is a serious crime."
+            },
+            {
+                "word": "집행유예",
+                "meaning": "suspended sentence, probation",
+                "example_ko": "판사는 초범인 점을 고려하여 피고인에게 [집행유예]를 선고했다.",
+                "example_en": "The judge sentenced the defendant to a suspended sentence considering that he was a first-time offender."
+            },
+            {
+                "word": "위반",
+                "meaning": "violation, breach",
+                "example_ko": "교통 법규를 [위반]하면 과태료를 내야 한다.",
+                "example_en": "If you violate traffic regulations, you must pay a fine."
+            },
+            {
+                "word": "기소되다",
+                "meaning": "to be indicted, to be prosecuted",
+                "example_ko": "사기 혐의를 받던 범인은 결국 재판에 [기소되었다].",
+                "example_en": "The criminal who was under suspicion of fraud was ultimately indicted for trial."
+            },
+            {
+                "word": "충돌",
+                "meaning": "collision, crash",
+                "example_ko": "짙은 안개 속에서 차량 두 대가 정면 [충돌]을 일으켰다.",
+                "example_en": "Two vehicles had a head-on collision in the dense fog."
+            },
+            {
+                "word": "방해하다",
+                "meaning": "to disrupt, to obstruct",
+                "example_ko": "도서관에서 큰 소리로 통화하며 다른 사람의 공부를 [방해했다].",
+                "example_en": "He disturbed others' study by talking loudly on the phone in the library."
+            },
+            {
+                "word": "출동하다",
+                "meaning": "to be dispatched, to mobilize",
+                "example_ko": "화재 신고를 접수한 소방관들이 곧바로 현장에 [출동했다].",
+                "example_en": "Firefighters who received the fire report immediately mobilized to the scene."
+            },
+            {
+                "word": "전력",
+                "meaning": "prior record, history",
+                "example_ko": "그는 과거에 유사한 사기 사건을 저지른 [전력]이 있다.",
+                "example_en": "He has a prior record of committing a similar fraud case in the past."
+            },
+            {
+                "word": "경위",
+                "meaning": "circumstances, details",
+                "example_ko": "경찰은 이번 교통사고가 발생하게 된 정확한 [경위]를 파악하고 있다.",
+                "example_en": "The police are grasping the exact circumstances of how this traffic accident occurred."
+            },
+            {
+                "word": "참작하다",
+                "meaning": "to take into consideration, to extenuate",
+                "example_ko": "법원은 피고인의 딱한 사정을 [참작하여] 형량을 일부 줄여 주었다.",
+                "example_en": "The court reduced some of the sentence taking the defendant's pitiful circumstances into consideration."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-26",
+        "published_at": "2026-12-26 10:03",
+        "title": "푸틴 러시아 대통령, 내년 28만 6천 명 징집 서명…공격 태세 유지",
+        "body": "블라디미르 푸틴 러시아 대통령이 우크라이나와 휴전 중인 상황에서 내년에 대규모 병력을 징집하는 대통령령에 서명했다. 러시아 관영 타스통신에 따르면 이번 서명에 따라 내년에 징집되는 인원은 총 28만 6천 명에 달한다. 구체적인 징집 대상은 군 예비군에 편입되지 않은 18세부터 30세 사이의 러시아 국민으로 정해졌다. 이러한 징집 규모는 올해와 비교했을 때 2만 5천 명이 더 늘어난 수준이다. 러시아는 현재 우크라이나와 휴전을 이어가고 있으나 군사력 증강을 지속하는 모습을 보이고 있다. 우크라이나 침공이 시작된 이후 러시아에서는 국가 동원령을 피해 해외로 탈출하는 국민이 꾸준히 늘어났다. 또한 최근 러시아 현지에서는 사회적 취약계층을 상대로 강제 징집을 실시하는 사례도 증가한 것으로 전해졌다. 푸틴 대통령은 이번 서명 전날 국영방송과의 인터뷰에 출연해 기존의 강경 입장을 재확인했다. 그는 우크라이나 통제 영토의 해방을 계속하겠다고 말하며 군사 공격을 중단 없이 이어가겠다는 뜻을 내비쳤다. 이처럼 러시아는 휴전 국면 속에서도 대규모 징집을 통해 우크라이나를 겨냥한 공격 태세를 계속 유지하고 있다.",
+        "translation": "블라디미르 푸틴 러시아 대통령이 우크라이나와 휴전 중인 상황에서 내년에 대규모 병력을 징집하는 대통령령에 서명했다.\nRussian President Vladimir Putin signed a presidential decree to conscript large-scale military forces next year while in a truce with Ukraine.\n\n러시아 관영 타스통신에 따르면 이번 서명에 따라 내년에 징집되는 인원은 총 28만 6천 명에 달한다.\nAccording to Russia's state-run TASS news agency, the number of personnel to be conscripted next year under this signing reaches a total of 286,000.\n\n구체적인 징집 대상은 군 예비군에 편입되지 않은 18세부터 30세 사이의 러시아 국민으로 정해졌다.\nThe specific targets for conscription have been set as Russian citizens aged between 18 and 30 who are not incorporated into the military reserves.\n\n이러한 징집 규모는 올해와 비교했을 때 2만 5천 명이 더 늘어난 수준이다.\nThis conscription scale is an increase of 25,000 people compared to this year.\n\n러시아는 현재 우크라이나와 휴전을 이어가고 있으나 군사력 증강을 지속하는 모습을 보이고 있다.\nRussia is currently continuing a ceasefire with Ukraine, but it is showing signs of continuing to build up its military power.\n\n우크라이나 침공이 시작된 이후 러시아에서는 국가 동원령을 피해 해외로 탈출하는 국민이 꾸준히 늘어났다.\nSince the invasion of Ukraine began, the number of citizens fleeing abroad to escape the national mobilization order in Russia has steadily increased.\n\n또한 최근 러시아 현지에서는 사회적 취약계층을 상대로 강제 징집을 실시하는 사례도 증가한 것으로 전해졌다.\nIn addition, it has been reported that cases of forcibly conscripting socially vulnerable groups in Russia have also increased recently.\n\n푸틴 대통령은 이번 서명 전날 국영방송과의 인터뷰에 출연해 기존의 강경 입장을 재확인했다.\nPresident Putin appeared in an interview with state television the day before this signing and reaffirmed his existing hardline stance.\n\n그는 우크라이나 통제 영토의 해방을 계속하겠다고 말하며 군사 공격을 중단 없이 이어가겠다는 뜻을 내비쳤다.\nHe hinted at his intention to continue military attacks without interruption, saying he would continue the liberation of Ukrainian-controlled territory.\n\n이처럼 러시아는 휴전 국면 속에서도 대규모 징집을 통해 우크라이나를 겨냥한 공격 태세를 계속 유지하고 있다.\nIn this way, even amidst the truce situation, Russia continues to maintain an offensive posture aimed at Ukraine through large-scale conscription.",
+        "vocab": [
+            {
+                "word": "징집",
+                "meaning": "conscription, draft",
+                "example_ko": "국가는 관련 법률에 따라 젊은 청년들을 군대로 [징집]한다.",
+                "example_en": "The state conscripts young men into the military according to relevant laws."
+            },
+            {
+                "word": "휴전",
+                "meaning": "ceasefire, truce, armistice",
+                "example_ko": "양국 정부는 오랜 대화 끝에 마침내 [휴전]에 합의했다.",
+                "example_en": "The governments of both countries finally agreed to a ceasefire after long dialogue."
+            },
+            {
+                "word": "편입되다",
+                "meaning": "to be incorporated, to be enlisted into",
+                "example_ko": "그는 열심히 공부해 자신이 원하던 대학교 3학년으로 [편입되었다].",
+                "example_en": "He studied hard and was newly transferred into the third year of the university he wanted."
+            },
+            {
+                "word": "예비군",
+                "meaning": "reserve forces",
+                "example_ko": "그는 군대를 제대한 이후 매년 정기적으로 [예비군] 훈련을 받는다.",
+                "example_en": "After being discharged from the military, he receives reserve force training regularly every year."
+            },
+            {
+                "word": "침공",
+                "meaning": "invasion",
+                "example_ko": "적군은 아무런 예고 없이 이웃 나라의 국경을 [침공]했다.",
+                "example_en": "The enemy forces invaded the neighboring country's border without any advance notice."
+            },
+            {
+                "word": "동원령",
+                "meaning": "mobilization order",
+                "example_ko": "국가 안보에 큰 위기가 찾아오자 정부는 군사 [동원령]을 선포했다.",
+                "example_en": "When a major crisis befell national security, the government declared a military mobilization order."
+            },
+            {
+                "word": "취약계층",
+                "meaning": "vulnerable social group",
+                "example_ko": "지자체는 추운 겨울철에 난방비 부담이 큰 [취약계층]을 집중 지원했다.",
+                "example_en": "The local government intensively supported vulnerable groups who faced heavy burdens of heating costs in the cold winter."
+            },
+            {
+                "word": "해방",
+                "meaning": "liberation",
+                "example_ko": "그 나라는 오랜 식민 지배의 고통에서 벗어나 마침내 [해방]을 맞이했다.",
+                "example_en": "That country escaped the suffering of long colonial rule and finally welcomed liberation."
+            },
+            {
+                "word": "내비치다",
+                "meaning": "to hint, to express, to reveal",
+                "example_ko": "그는 힘든 상황 속에서도 이번 도전을 끝까지 완수하겠다는 뜻을 [내비쳤다].",
+                "example_en": "Even in difficult circumstances, he revealed his intention to complete this challenge to the end."
+            },
+            {
+                "word": "유지하다",
+                "meaning": "to maintain, to keep",
+                "example_ko": "좋은 건강을 [유지하기] 위해서는 규칙적인 식사와 운동이 매우 중요하다.",
+                "example_en": "In order to maintain good health, regular meals and exercise are very important."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-26",
         "published_at": "2026-12-26 01:29",
         "title": "이재명 대통령, 성탄절 맞아 종교 시설 잇따라 방문…통합 메시지 전달",
         "body": "이재명 대통령이 성탄절을 맞아 서울 시내 교회와 성당을 잇따라 방문하며 종교 행사에 참석했다. 이 대통령은 오전 김혜경 여사와 함께 서울 종로구 광화문 새문안교회를 찾아 성탄 예배를 드렸다. 이어 오후에는 천주교 서울대교구 명동대성당을 방문해 성탄 미사를 함께 봉헌했다. 이번 방문은 연말연시를 맞아 국민에게 위로와 희망을 전하고 화합과 통합의 메시지를 전달하기 위해 마련되었다. 이 대통령은 정순택 대주교와 이상학 목사 등 종교 지도자들과 환담을 나누고 교인들과도 따뜻하게 인사를 주고받았다. 앞서 이 대통령은 자신의 사회관계망서비스에 성탄절 메시지를 내고 예수의 크나큰 사랑을 되새기며 온 세상에 사랑과 평화가 가득하길 기원한다고 밝혔다. 이 대통령은 국민의 목소리에 귀를 기울이고 소외된 이들의 삶을 보듬는 것이 정치의 책임이라고 강조했다. 아울러 국민에게 실질적인 성과로 보답할 수 있도록 앞으로도 최선을 다해 일하겠다고 다짐했다.",

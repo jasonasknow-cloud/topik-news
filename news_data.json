@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 00:40",
+        "title": "이재명 대통령, 야당에 일몰 법안 필리버스터 철회 요청",
+        "body": "이재명 대통령은 소셜미디어를 통해 국민의힘 측에 연말 일몰을 앞둔 민생 법안의 필리버스터를 철회해 줄 것을 간곡히 요청했다. 이 대통령은 아무리 심하게 다투더라도 살림을 부수지는 말아야 한다며 청년고용촉진특별법 등의 처리가 시급함을 강조했다. 해당 법안이 연내에 처리되지 않으면 공공기관의 청년 의무고용 조항은 오는 31일로 효력을 잃게 된다. 아울러 이 대통령은 한국은행 세종 이전 문제를 둘러싸고 야당에 공개 질의를 던졌다. 과거 야당 측 인사의 춘천 이전 공약을 거론하며 세종 이전만 반대하는 이유를 묻고, 납득할 만한 설명이 있다면 재검토할 수도 있다고 밝혔다. 또한 공공기관 합격자의 입사 포기 보도에 대해서는 소수의 사례를 과도하게 표현한 것이 아니냐고 반문했다. 국방과 인공지능 분야에 대해서는 다른 나라에 의존하지 않고 독자적인 기술과 역량을 갖추어야 한다고 주장했다. 특히 핵추진잠수함 건조 절차가 이미 시작되었다고 언급하며 국가의 자력 방위 필요성을 거듭 강조했다. 이 대통령은 인공지능이 일상의 필수 도구인 만큼 국내 기술 역량을 기르는 것이 중요하다고 덧붙였다.",
+        "translation": "이재명 대통령은 소셜미디어를 통해 국민의힘 측에 연말 일몰을 앞둔 민생 법안의 필리버스터를 철회해 줄 것을 간곡히 요청했다.\nPresident Lee Jae-myung earnestly requested via social media that the People Power Party withdraw its filibuster on public livelihood bills facing year-end expiration.\n\n이 대통령은 아무리 심하게 다투더라도 살림을 부수지는 말아야 한다며 청년고용촉진특별법 등의 처리가 시급함을 강조했다.\nPresident Lee emphasized the urgency of processing bills such as the Special Act on the Promotion of Youth Employment, saying that no matter how severely people argue, they should not break their household goods.\n\n해당 법안이 연내에 처리되지 않으면 공공기관의 청년 의무고용 조항은 오는 31일로 효력을 잃게 된다.\nIf the bill is not processed within the year, the mandatory youth employment clause for public institutions will lose its legal effect on the 31st.\n\n아울러 이 대통령은 한국은행 세종 이전 문제를 둘러싸고 야당에 공개 질의를 던졌다.\nIn addition, President Lee posed an open inquiry to the opposition party regarding the issue of relocating the Bank of Korea to Sejong.\n\n과거 야당 측 인사의 춘천 이전 공약을 거론하며 세종 이전만 반대하는 이유를 묻고, 납득할 만한 설명이 있다면 재검토할 수도 있다고 밝혔다.\nHe brought up an opposition figure's past pledge to relocate it to Chuncheon, asked why they only oppose the Sejong relocation, and stated that the relocation could be reconsidered if there is a convincing explanation.\n\n또한 공공기관 합격자의 입사 포기 보도에 대해서는 소수의 사례를 과도하게 표현한 것이 아니냐고 반문했다.\nHe also retorted regarding reports of accepted applicants forfeiting public institution employment, questioning whether a small number of cases was being exaggerated.\n\n국방과 인공지능 분야에 대해서는 다른 나라에 의존하지 않고 독자적인 기술과 역량을 갖추어야 한다고 주장했다.\nRegarding the defense and artificial intelligence sectors, he asserted that Korea must secure independent technology and capabilities rather than relying on other countries.\n\n특히 핵추진잠수함 건조 절차가 이미 시작되었다고 언급하며 국가의 자력 방위 필요성을 거듭 강조했다.\nIn particular, he mentioned that the construction process for nuclear-powered submarines has already begun, repeatedly highlighting the necessity of self-reliant national defense.\n\n이 대통령은 인공지능이 일상의 필수 도구인 만큼 국내 기술 역량을 기르는 것이 중요하다고 덧붙였다.\nPresident Lee added that developing domestic technological capabilities is crucial since artificial intelligence is now an essential daily tool.",
+        "vocab": [
+            {
+                "word": "철회하다",
+                "meaning": "to withdraw, to retract",
+                "example_ko": "회사는 노조와의 대화 끝에 정리해고 계획을 [철회했다].",
+                "example_en": "After discussions with the labor union, the company withdrew its layoff plan."
+            },
+            {
+                "word": "시급하다",
+                "meaning": "to be urgent, to be pressing",
+                "example_ko": "추운 겨울을 앞두고 취약 계층을 돕는 일이 매우 [시급하다].",
+                "example_en": "With the cold winter ahead, helping vulnerable groups is very urgent."
+            },
+            {
+                "word": "효력",
+                "meaning": "legal effect, validity",
+                "example_ko": "이번 계약의 [효력]은 서명한 날부터 바로 발생합니다.",
+                "example_en": "The validity of this contract takes effect immediately from the date of signing."
+            },
+            {
+                "word": "거론하다",
+                "meaning": "to mention, to bring up",
+                "example_ko": "회의에서 그 문제는 아무도 [거론하지] 않았다.",
+                "example_en": "No one brought up that issue at the meeting."
+            },
+            {
+                "word": "납득하다",
+                "meaning": "to understand, to be convinced",
+                "example_ko": "선생님의 설명을 듣고 나니 마침내 이유를 [납득했다].",
+                "example_en": "After listening to the teacher's explanation, I was finally convinced of the reason."
+            },
+            {
+                "word": "재검토하다",
+                "meaning": "to reexamine, to reconsider",
+                "example_ko": "우리는 계획에 문제가 없는지 처음부터 다시 [재검토했다].",
+                "example_en": "We reexamined the plan from the beginning to see if there were any problems."
+            },
+            {
+                "word": "의존하다",
+                "meaning": "to depend on, to rely on",
+                "example_ko": "부모님에게 지나치게 [의존하지] 말고 스스로 해결해 보세요.",
+                "example_en": "Try to solve it yourself rather than depending excessively on your parents."
+            },
+            {
+                "word": "독자적",
+                "meaning": "independent, original",
+                "example_ko": "그 기업은 오랜 연구 끝에 [독자적인] 기술을 개발하는 데 성공했다.",
+                "example_en": "After extensive research, the company succeeded in developing independent technology."
+            },
+            {
+                "word": "자력",
+                "meaning": "one's own power, self-reliance",
+                "example_ko": "그는 다른 사람의 도움 없이 [자력으로] 시험에 합격했다.",
+                "example_en": "He passed the examination through his own efforts without the help of others."
+            },
+            {
+                "word": "반문하다",
+                "meaning": "to ask back, to retort",
+                "example_ko": "그는 믿을 수 없다는 표정으로 정말이냐고 나에게 [반문했다].",
+                "example_en": "With an incredulous expression, he asked me back if it was really true."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 00:40",
+        "title": "증권시장 신용융자잔고 보름 연속 증가…'빚투' 과열 우려",
+        "body": "외국인 투자자들의 주식 매도가 이어지는 가운데 빚을 내서 투자하는 이른바 '빚투'가 다시 늘어날 조짐을 보이고 있다. 금융투자협회에 따르면 지난 23일 기준 국내 주식시장의 신용거래융자 잔고가 26조 372억 원으로 집계되었다. 신용융자 잔고는 지난 7월 주식시장의 조정이 시작된 이후 부채 축소 흐름 속에서 다소 줄어드는 모습을 보였다. 그러나 최근 15거래일 연속으로 신용융자 잔고가 증가하면서 투자자들의 자금 차입이 다시 활발해지고 있다. 대형 기술주에서 빠져나온 유동성은 금융과 전력, 조선, 건축자재 등 다른 업종으로 이동하는 양상을 나타냈다. 전문가들은 반도체 이외의 여러 분야로 투자 자금이 이동하는 순환매가 빠르게 확산하고 있다고 분석한다. 특히 로봇과 제약·바이오, 보안, 인공지능 소프트웨어와 같은 일부 성장 분야로 투자자의 관심이 집중되고 있다. 이러한 특정 분야를 중심으로 단기 과열을 우려하는 목소리도 증권가 안팎에서 점차 커지고 있다. 전문가들은 무리하게 빚을 내어 투자할 경우 주가 변동에 따른 손실 위험이 커질 수 있다고 경고한다.",
+        "translation": "외국인 투자자들의 주식 매도가 이어지는 가운데 빚을 내서 투자하는 이른바 '빚투'가 다시 늘어날 조짐을 보이고 있다.\nAmid continuing stock sales by foreign investors, so-called debt-financed investing using borrowed money is showing signs of increasing again.\n\n금융투자협회에 따르면 지난 23일 기준 국내 주식시장의 신용거래융자 잔고가 26조 372억 원으로 집계되었다.\nAccording to the Korea Financial Investment Association, the margin debt balance of the domestic stock market stood at 26.0372 trillion won as of the 23rd.\n\n신용융자 잔고는 지난 7월 주식시장의 조정이 시작된 이후 부채 축소 흐름 속에서 다소 줄어드는 모습을 보였다.\nThe margin debt balance had decreased somewhat amidst the deleveraging trend after market corrections began in July.\n\n그러나 최근 15거래일 연속으로 신용융자 잔고가 증가하면서 투자자들의 자금 차입이 다시 활발해지고 있다.\nHowever, with the margin debt balance rising for 15 consecutive trading days recently, investors' borrowing of capital is becoming active once again.\n\n대형 기술주에서 빠져나온 유동성은 금융과 전력, 조선, 건축자재 등 다른 업종으로 이동하는 양상을 나타냈다.\nLiquidity departing from large tech stocks showed a pattern of moving to other sectors such as finance, electric power, shipbuilding, and construction materials.\n\n전문가들은 반도체 이외의 여러 분야로 투자 자금이 이동하는 순환매가 빠르게 확산하고 있다고 분석한다.\nExperts analyze that sector rotation, in which investment funds shift to various sectors other than semiconductors, is spreading rapidly.\n\n특히 로봇과 제약·바이오, 보안, 인공지능 소프트웨어와 같은 일부 성장 분야로 투자자의 관심이 집중되고 있다.\nIn particular, investor attention is heavily focusing on select growth sectors such as robotics, pharmaceuticals and biotechnology, security, and artificial intelligence software.\n\n이러한 특정 분야를 중심으로 단기 과열을 우려하는 목소리도 증권가 안팎에서 점차 커지고 있다.\nVoices expressing concern over short-term overheating centering on these specific sectors are also gradually growing inside and outside the securities industry.\n\n전문가들은 무리하게 빚을 내어 투자할 경우 주가 변동에 따른 손실 위험이 커질 수 있다고 경고한다.\nExperts warn that investing excessively on borrowed funds can increase the risk of financial loss following stock price fluctuations.",
+        "vocab": [
+            {
+                "word": "조짐",
+                "meaning": "sign, indication",
+                "example_ko": "하늘이 어두워지더니 곧 큰 비가 내릴 [조짐]을 보였다.",
+                "example_en": "The sky turned dark and showed signs that heavy rain would soon fall."
+            },
+            {
+                "word": "집계되다",
+                "meaning": "to be tallied, to be calculated",
+                "example_ko": "이번 행사에는 총 백 명의 참가자가 모인 것으로 [집계되었다].",
+                "example_en": "A total of one hundred participants was tallied as having gathered for this event."
+            },
+            {
+                "word": "부채",
+                "meaning": "debt, liabilities",
+                "example_ko": "회사는 무리한 투자로 인해 늘어난 [부채]를 갚기 위해 노력했다.",
+                "example_en": "The company made efforts to pay off the debts that had increased due to reckless investments."
+            },
+            {
+                "word": "축소",
+                "meaning": "reduction, downsizing",
+                "example_ko": "정부는 불필요한 예산의 [축소]를 공식적으로 발표했다.",
+                "example_en": "The government officially announced the reduction of unnecessary budgets."
+            },
+            {
+                "word": "차입",
+                "meaning": "borrowing, loan",
+                "example_ko": "그는 은행에서 사업 자금의 [차입]을 신청했다.",
+                "example_en": "He applied for a loan of business funds from the bank."
+            },
+            {
+                "word": "유동성",
+                "meaning": "liquidity",
+                "example_ko": "시장에 [유동성]이 풍부해지면서 자산 가격이 크게 올랐다.",
+                "example_en": "As liquidity became abundant in the market, asset prices rose significantly."
+            },
+            {
+                "word": "이탈하다",
+                "meaning": "to break away, to depart from",
+                "example_ko": "열차는 정해진 궤도를 [이탈하지] 않고 안전하게 달렸다.",
+                "example_en": "The train ran safely without departing from its designated track."
+            },
+            {
+                "word": "확산하다",
+                "meaning": "to spread, to expand",
+                "example_ko": "새로운 문화가 젊은 세대 사이에서 빠르게 [확산하고] 있다.",
+                "example_en": "A new culture is spreading rapidly among the younger generation."
+            },
+            {
+                "word": "과열",
+                "meaning": "overheating",
+                "example_ko": "부동산 시장의 지나친 [과열]을 막기 위해 정부가 규제를 도입했다.",
+                "example_en": "The government introduced regulations to prevent excessive overheating of the real estate market."
+            },
+            {
+                "word": "변동",
+                "meaning": "change, fluctuation",
+                "example_ko": "최근 환율의 급격한 [변동] 때문에 수출 기업들이 어려움을 겪는다.",
+                "example_en": "Export companies are experiencing difficulties due to recent rapid fluctuations in exchange rates."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 00:40",
+        "title": "제주·서해안 매서운 폭설…항공편 결항과 고립 사고 속출",
+        "body": "제주도와 서해안 지역에 매서운 한파와 함께 많은 양의 눈이 쏟아져 각종 피해가 잇따랐다. 거센 눈보라로 인해 제주 1100도로를 비롯한 주요 산간도로의 차량 통행이 전면 통제되었다. 제주 산지에는 한때 시간당 5센티미터가 넘는 폭설이 내려 최고 18센티미터 이상의 눈이 쌓였다. 강한 바람과 급변풍 경보가 내려진 제주공항에서는 하루 동안 항공편 131편이 결항하는 사태가 벌어졌다. 이로 인해 주말을 맞아 제주를 찾았던 승객 최대 1만 명의 발이 묶이며 큰 불편을 겪었다. 전라권 서해안과 내륙에서도 수십 년 만에 처음 볼 정도로 많은 눈이 내려 도로 곳곳이 마비되었다. 전국적인 폭설로 인해 차량 미끄러짐 사고가 속출했으며 제설 작업을 하던 차량이 넘어지는 사고도 발생했다. 전남 구례에서는 얼어붙은 도로 위에 차량 다섯 대가 고립되었다가 탑승자 열 명이 구조되기도 했다. 기상청은 강추위로 인해 쌓인 눈이 얼어붙어 빙판길 사고가 우려된다며 시민들에게 각별한 주의를 당부했다.",
+        "translation": "제주도와 서해안 지역에 매서운 한파와 함께 많은 양의 눈이 쏟아져 각종 피해가 잇따랐다.\nA large amount of snow poured down along with severe cold in Jeju and the west coast, causing a succession of damages.\n\n거센 눈보라로 인해 제주 1100도로를 비롯한 주요 산간도로의 차량 통행이 전면 통제되었다.\nDue to violent blizzards, vehicle traffic on major mountain roads, including Jeju's 1100 Road, was completely restricted.\n\n제주 산지에는 한때 시간당 5센티미터가 넘는 폭설이 내려 최고 18센티미터 이상의 눈이 쌓였다.\nIn the mountainous areas of Jeju, heavy snowfall of over 5 centimeters per hour fell at one point, accumulating more than 18 centimeters of snow.\n\n강한 바람과 급변풍 경보가 내려진 제주공항에서는 하루 동안 항공편 131편이 결항하는 사태가 벌어졌다.\nAt Jeju Airport, where strong winds and wind shear warnings were issued, a crisis occurred in which 131 flights were canceled in a single day.\n\n이로 인해 주말을 맞아 제주를 찾았던 승객 최대 1만 명의 발이 묶이며 큰 불편을 겪었다.\nAs a result, up to 10,000 passengers visiting Jeju for the weekend were stranded and suffered great inconvenience.\n\n전라권 서해안과 내륙에서도 수십 년 만에 처음 볼 정도로 많은 눈이 내려 도로 곳곳이 마비되었다.\nAlong the Jeolla west coast and inland areas, so much snow fell—the most seen in decades—that roads everywhere were paralyzed.\n\n전국적인 폭설로 인해 차량 미끄러짐 사고가 속출했으며 제설 작업을 하던 차량이 넘어지는 사고도 발생했다.\nNationwide heavy snow caused vehicle skidding accidents to break out one after another, and an accident occurred where a snow removal vehicle overturned.\n\n전남 구례에서는 얼어붙은 도로 위에 차량 다섯 대가 고립되었다가 탑승자 열 명이 구조되기도 했다.\nIn Gurye, South Jeolla Province, five vehicles were stranded on frozen roads before ten passengers were rescued.\n\n기상청은 강추위로 인해 쌓인 눈이 얼어붙어 빙판길 사고가 우려된다며 시민들에게 각별한 주의를 당부했다.\nThe Meteorological Administration urged citizens to take special care, warning that accumulated snow could freeze into icy roads due to the severe cold.",
+        "vocab": [
+            {
+                "word": "잇따르다",
+                "meaning": "to occur in succession, to follow one after another",
+                "example_ko": "겨울철 도로 결빙으로 인해 크고 작은 교통사고가 [잇따랐다].",
+                "example_en": "Small and large traffic accidents occurred in succession due to frozen roads in winter."
+            },
+            {
+                "word": "통제되다",
+                "meaning": "to be controlled, to be restricted",
+                "example_ko": "마라톤 대회가 열리는 동안 도심 도로의 차량 진입이 [통제되었다].",
+                "example_en": "Vehicle access to downtown roads was restricted while the marathon was held."
+            },
+            {
+                "word": "결항",
+                "meaning": "flight or ship cancellation",
+                "example_ko": "안개가 짙게 끼어 공항의 모든 비행기 운항이 [결항] 처리되었다.",
+                "example_en": "Because of dense fog, all airplane operations at the airport were canceled."
+            },
+            {
+                "word": "속출하다",
+                "meaning": "to break out in succession, to crop up one after another",
+                "example_ko": "무더운 날씨 탓에 야외 행사장에서 탈진하는 환자가 [속출했다].",
+                "example_en": "Due to the sweltering weather, patients collapsing from exhaustion broke out in succession at the outdoor event venue."
+            },
+            {
+                "word": "고립되다",
+                "meaning": "to be isolated, to be stranded",
+                "example_ko": "홍수로 다리가 끊겨 마을 주민들이 며칠 동안 [고립되었다].",
+                "example_en": "Because bridges were severed by the flood, the villagers were isolated for several days."
+            },
+            {
+                "word": "구조하다",
+                "meaning": "to rescue, to save",
+                "example_ko": "소방대원들은 불이 난 건물에서 사람들을 안전하게 [구조했다].",
+                "example_en": "Firefighters safely rescued people from the burning building."
+            },
+            {
+                "word": "전복되다",
+                "meaning": "to overturn, to capsize",
+                "example_ko": "화물차가 눈길에서 미끄러져 도로 옆으로 [전복되었다].",
+                "example_en": "The freight truck skidded on the snowy road and overturned by the side of the road."
+            },
+            {
+                "word": "마비되다",
+                "meaning": "to be paralyzed, to be halted",
+                "example_ko": "갑작스러운 정전으로 인해 지하철 운행이 한동안 [마비되었다].",
+                "example_en": "Due to a sudden power outage, subway operations were paralyzed for a while."
+            },
+            {
+                "word": "빙판길",
+                "meaning": "icy road",
+                "example_ko": "겨울철 [빙판길]을 걸을 때는 주머니에 손을 넣지 않는 것이 안전하다.",
+                "example_en": "When walking on an icy road in winter, it is safe not to put your hands in your pockets."
+            },
+            {
+                "word": "각별하다",
+                "meaning": "to be special, particularly attentive",
+                "example_ko": "환절기에는 감기에 걸리지 않도록 건강 관리에 [각별한] 주의를 기울여야 한다.",
+                "example_en": "During the change of seasons, one must pay special attention to health management to avoid catching a cold."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 00:40",
+        "title": "국제유가 등락 속 국내 석유 최고가격제 단계적 해제 검토",
+        "body": "국제 석유 시장에서 원유 가격이 등락을 거듭하는 가운데 국내 기름값이 32주 연속 하락세를 이어갔다. 최근 12월 넷째 주 전국 주유소의 휘발유 가격은 리터당 약 22원 내린 1,810원대를 기록했다. 국제유가의 안정 흐름과 정부의 석유 최고가격제 운용이 맞물리면서 국내 기름값 안정에 긍정적인 영향을 미쳤다. 그러나 국제 시장의 브렌트유 가격은 배럴당 95달러에서 90달러 선을 오르내리며 여전히 높은 수준을 유지하고 있다. 또한 경유와 등유 가격 역시 국제 분쟁 이전보다 크게 오른 120달러 선을 넘나들며 불안정한 흐름을 보인다. 국내 정유업계는 9개월 넘게 이어진 최고가격제를 이제는 해제해야 한다고 정부에 요구하고 있다. 이에 대해 정부는 시장 혼란을 줄이기 위해 질서 있는 방식으로 최고가격제를 단계적으로 완화하겠다고 밝혔다. 특히 정부는 소비자가 가격 변화를 가장 크게 체감하는 휘발유부터 순차적으로 완화하는 방안을 신중히 검토 중이다. 통상 2주에서 3주의 시차를 두고 국내에 반영되는 국제유가의 변동 추이를 새해 초까지 지켜본 뒤 최종 시점을 결정할 방침이다.",
+        "translation": "국제 석유 시장에서 원유 가격이 등락을 거듭하는 가운데 국내 기름값이 32주 연속 하락세를 이어갔다.\nAmid repeated fluctuations of crude oil prices in the international petroleum market, domestic fuel prices continued their downward trend for 32 consecutive weeks.\n\n최근 12월 넷째 주 전국 주유소의 휘발유 가격은 리터당 약 22원 내린 1,810원대를 기록했다.\nIn the fourth week of December, gasoline prices at gas stations nationwide recorded around 1,810 won, down about 22 won per liter.\n\n국제유가의 안정 흐름과 정부의 석유 최고가격제 운용이 맞물리면서 국내 기름값 안정에 긍정적인 영향을 미쳤다.\nThe stabilizing trend of international oil prices meshed with the government's operation of a maximum price system, having a positive effect on domestic fuel price stability.\n\n그러나 국제 시장의 브렌트유 가격은 배럴당 95달러에서 90달러 선을 오르내리며 여전히 높은 수준을 유지하고 있다.\nHowever, Brent crude oil prices on the international market fluctuated between 95 and 90 dollars per barrel, remaining at a high level.\n\n또한 경유와 등유 가격 역시 국제 분쟁 이전보다 크게 오른 120달러 선을 넘나들며 불안정한 흐름을 보인다.\nIn addition, diesel and kerosene prices fluctuated around 120 dollars, significantly higher than before international conflicts, showing an unstable trend.\n\n국내 정유업계는 9개월 넘게 이어진 최고가격제를 이제는 해제해야 한다고 정부에 요구하고 있다.\nThe domestic oil refining industry is demanding that the government now lift the maximum price system, which has lasted for over nine months.\n\n이에 대해 정부는 시장 혼란을 줄이기 위해 질서 있는 방식으로 최고가격제를 단계적으로 완화하겠다고 밝혔다.\nIn response, the government announced that it would ease the maximum price system step-by-step in an orderly manner to reduce market confusion.\n\n특히 정부는 소비자가 가격 변화를 가장 크게 체감하는 휘발유부터 순차적으로 완화하는 방안을 신중히 검토 중이다.\nIn particular, the government is carefully reviewing measures to sequentially ease rules starting from gasoline, where consumers most noticeably feel price changes.\n\n통상 2주에서 3주의 시차를 두고 국내에 반영되는 국제유가의 변동 추이를 새해 초까지 지켜본 뒤 최종 시점을 결정할 방침이다.\nThe government plans to decide on the final timing after observing international oil price fluctuation trends until early in the new year, which are typically reflected domestically with a time lag of two to three weeks.",
+        "vocab": [
+            {
+                "word": "등락",
+                "meaning": "fluctuation, rise and fall",
+                "example_ko": "주식 시장은 대외 변수에 따라 가격의 [등락]을 반복했다.",
+                "example_en": "The stock market repeated rises and falls in prices depending on external variables."
+            },
+            {
+                "word": "맞물리다",
+                "meaning": "to mesh with, to coincide with",
+                "example_ko": "물가 상승과 경기 침체가 서로 [맞물려] 서민 경제를 어렵게 한다.",
+                "example_en": "Rising prices and economic stagnation mesh together to make the ordinary economy difficult."
+            },
+            {
+                "word": "동결하다",
+                "meaning": "to freeze, to keep unchanged",
+                "example_ko": "정부는 서민 물가 안정을 위해 대중교통 요금을 [동결하기로] 결정했다.",
+                "example_en": "The government decided to freeze public transportation fares to stabilize living costs for the public."
+            },
+            {
+                "word": "해제하다",
+                "meaning": "to lift, to release, to remove",
+                "example_ko": "태풍이 지나간 후 기상청은 호우경보를 전면 [해제했다].",
+                "example_en": "After the typhoon passed, the Meteorological Administration completely lifted the heavy rain warning."
+            },
+            {
+                "word": "관건",
+                "meaning": "key factor, crucial point",
+                "example_ko": "이번 프로젝트의 성공 여부는 팀원 간의 협력에 달린 것이 [관건]이다.",
+                "example_en": "Whether this project succeeds or fails crucially hinges on the collaboration among team members."
+            },
+            {
+                "word": "완화하다",
+                "meaning": "to ease, to relax, to alleviate",
+                "example_ko": "시는 교통 혼잡을 [완화하기] 위해 대중교통 노선을 늘렸다.",
+                "example_en": "The city increased public transit routes to alleviate traffic congestion."
+            },
+            {
+                "word": "체감하다",
+                "meaning": "to feel firsthand, to experience tangibly",
+                "example_ko": "장바구니 물가가 크게 올라 주부들이 어려움을 피부로 [체감하고] 있다.",
+                "example_en": "Grocery prices have risen sharply, and homemakers are tangibly feeling the hardship firsthand."
+            },
+            {
+                "word": "시차",
+                "meaning": "time lag, time difference",
+                "example_ko": "해외 정책의 효과가 국내 시장에 나타나기까지는 일정한 [시차]가 존재한다.",
+                "example_en": "There is a certain time lag before the effects of overseas policies appear in the domestic market."
+            },
+            {
+                "word": "저울질하다",
+                "meaning": "to weigh, to deliberate, to balance",
+                "example_ko": "그는 두 회사 중에서 어디로 이직할지 신중하게 [저울질했다].",
+                "example_en": "He carefully weighed which of the two companies he should change jobs to."
+            },
+            {
+                "word": "방침",
+                "meaning": "policy, guideline, plan",
+                "example_ko": "학교는 학생들의 건강을 위해 체육 활동을 강화한다는 [방침]을 정했다.",
+                "example_en": "The school established a policy to strengthen physical activities for students' health."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-26",
         "published_at": "2026-12-26 10:03",
         "title": "2026년 뒤흔든 정치·사법 대격변…내란 재판부터 탄핵소추까지",

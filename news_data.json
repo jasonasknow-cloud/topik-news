@@ -2,6 +2,286 @@
     {
         "category": "정치",
         "date": "2026-12-27",
+        "published_at": "2026-12-27 09:33",
+        "title": "이 대통령, 지지율 하락 속 연말 신년 정국 구상 고심",
+        "body": "집권 3년 차를 앞둔 이재명 대통령이 연말연시 일정을 최소화한 채 내년도 국정 운영 방향과 정국 구상에 고심하고 있다. 현재 정부가 직면한 가장 시급한 과제는 최근 지속되고 있는 지지율 하락세를 끊어내고 반전을 도모하는 일이다. 최근 여론조사에서 대통령의 지지율은 4주 연속 하락하여 20%대 후반까지 떨어진 것으로 나타났다. 여당인 더불어민주당의 지지도 역시 동반 하락세를 보이면서 집권 후반기 국정 동력 확보에 경고등이 켜졌다. 이러한 지지율 하락의 주요 배경으로는 조희대 대법원장 탄핵 추진에 따른 사법부와의 갈등과 장관 인선 논란 등이 꼽힌다. 또한 탄핵 소추에 반발하는 전국 대학가의 시국선언 확산도 대통령실의 국정 운영에 적지 않은 부담을 주고 있다. 이 대통령은 조만간 열릴 신년 기자회견 등을 통해 이러한 정국 현안에 대한 구체적인 입장을 밝힐 것으로 관측된다. 아울러 공석인 교육부 장관을 비롯해 정부 출범 초기부터 자리를 지킨 부처 장관들을 교체하는 추가 개각 가능성도 거론된다.",
+        "translation": "집권 3년 차를 앞둔 이재명 대통령이 연말연시 일정을 최소화한 채 내년도 국정 운영 방향과 정국 구상에 고심하고 있다.\nAhead of his third year in office, President Lee Jae-myung is pondering the direction of next year's state administration and political landscape while minimizing his year-end and New Year schedule.\n\n현재 정부가 직면한 가장 시급한 과제는 최근 지속되고 있는 지지율 하락세를 끊어내고 반전을 도모하는 일이다.\nThe most pressing task currently facing the government is to halt the recent continuous decline in approval ratings and seek a turnaround.\n\n최근 여론조사에서 대통령의 지지율은 4주 연속 하락하여 20%대 후반까지 떨어진 것으로 나타났다.\nIn recent opinion polls, the president's approval rating has fallen for four consecutive weeks, dropping to the late 20% range.\n\n여당인 더불어민주당의 지지도 역시 동반 하락세를 보이면서 집권 후반기 국정 동력 확보에 경고등이 켜졌다.\nAs support for the ruling Democratic Party also showed a simultaneous decline, warning lights have turned on for securing governance momentum in the second half of the term.\n\n이러한 지지율 하락의 주요 배경으로는 조희대 대법원장 탄핵 추진에 따른 사법부와의 갈등과 장관 인선 논란 등이 꼽힌다.\nThe main factors cited for this decline in approval ratings include the conflict with the judiciary stemming from the push to impeach Supreme Court Chief Justice Cho Hee-dae and controversies over ministerial appointments.\n\n또한 탄핵 소추에 반발하는 전국 대학가의 시국선언 확산도 대통령실의 국정 운영에 적지 않은 부담을 주고 있다.\nIn addition, the spread of declarations on state affairs across universities nationwide protesting the impeachment motion is placing a considerable burden on the presidential office's administration.\n\n이 대통령은 조만간 열릴 신년 기자회견 등을 통해 이러한 정국 현안에 대한 구체적인 입장을 밝힐 것으로 관측된다.\nPresident Lee is expected to state his specific position on these pending political issues through an upcoming New Year press conference.\n\n아울러 공석인 교육부 장관을 비롯해 정부 출범 초기부터 자리를 지킨 부처 장관들을 교체하는 추가 개각 가능성도 거론된다.\nFurthermore, the possibility of an additional cabinet reshuffle is being mentioned, including filling the vacant Education Minister post and replacing ministers who have retained their seats since the inauguration of the administration.",
+        "vocab": [
+            {
+                "word": "고심하다",
+                "meaning": "to ponder, to deliberate deeply, to agonize over",
+                "example_ko": "그는 진로 문제를 놓고 밤새 [고심했다].",
+                "example_en": "He agonized all night over his career path."
+            },
+            {
+                "word": "시급하다",
+                "meaning": "to be urgent, to be pressing",
+                "example_ko": "지진 피해 지역에 구호 물품을 보내는 일이 가장 [시급하다].",
+                "example_en": "Sending relief supplies to the earthquake-damaged area is the most urgent matter."
+            },
+            {
+                "word": "도모하다",
+                "meaning": "to seek, to aim for, to promote",
+                "example_ko": "두 나라는 무역 확대를 통해 경제 발전을 [도모하고] 있다.",
+                "example_en": "The two countries are seeking economic development through trade expansion."
+            },
+            {
+                "word": "동반",
+                "meaning": "accompanying, simultaneous, joint",
+                "example_ko": "물가 상승과 경기 침체의 [동반] 현상으로 서민들이 고통받고 있다.",
+                "example_en": "Ordinary citizens are suffering from the simultaneous occurrence of rising prices and economic recession."
+            },
+            {
+                "word": "국정",
+                "meaning": "state affairs, national administration",
+                "example_ko": "새 대통령은 [국정을] 안정시키기 위해 최선을 다하고 있다.",
+                "example_en": "The new president is doing his best to stabilize state affairs."
+            },
+            {
+                "word": "인선",
+                "meaning": "personnel selection, appointments",
+                "example_ko": "새로운 내각의 [인선이] 마무리 단계에 들어섰다.",
+                "example_en": "The personnel appointments for the new cabinet have entered the final stage."
+            },
+            {
+                "word": "시국선언",
+                "meaning": "declaration on the state of affairs",
+                "example_ko": "전국의 교수들이 민주주의 회복을 요구하며 [시국선언을] 발표했다.",
+                "example_en": "Professors across the country issued a declaration on the state of affairs calling for the restoration of democracy."
+            },
+            {
+                "word": "현안",
+                "meaning": "pending issue, unresolved matter",
+                "example_ko": "노사 양측은 가장 큰 [현안을] 해결하기 위해 대화를 시작했다.",
+                "example_en": "Both labor and management started talks to resolve the biggest pending issue."
+            },
+            {
+                "word": "관측되다",
+                "meaning": "to be observed, to be forecast, to be anticipated",
+                "example_ko": "올해 경제 성장률은 작년보다 다소 낮아질 것으로 [관측된다].",
+                "example_en": "It is anticipated that this year's economic growth rate will be slightly lower than last year's."
+            },
+            {
+                "word": "개각",
+                "meaning": "cabinet reshuffle",
+                "example_ko": "정부는 분위기 쇄신을 위해 다음 달 대규모 [개각을] 단행할 예정이다.",
+                "example_en": "The government plans to carry out a major cabinet reshuffle next month to refresh the atmosphere."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 09:33",
+        "title": "'3년간 보험료 반값' 5세대 실손 전환 증가…당국 기대엔 미달",
+        "body": "기존 1세대와 2세대 실손의료보험 가입자를 대상으로 5세대 전환 시 보험료를 할인해 주는 제도가 시행되면서 계약 전환이 늘어났다. 최근 국내 손해보험사들의 조사에 따르면 지난달 기존 실손보험에서 5세대로 자발적 전환을 신청한 건수가 전달보다 16.4% 증가했다. 특히 3개월 연속 감소세를 이어오던 1세대와 2세대 가입자들의 계약 전환 실적이 뚜렷한 반등세를 나타냈다. 이번 증가는 5세대 실손보험으로 갈아탈 경우 3년 동안 새로운 보험료를 50% 깎아주는 혜택이 도입된 데 따른 영향이다. 또한 기존 계약을 유지하면서 일부 비급여 보장을 제외해 보험료 부담을 낮추는 선택형 할인특약도 함께 운영되고 있다. 그러나 금융감독원에 따르면 하루 계약 전환 신청자가 수백 명 수준에 그쳐 당초 금융당국이 기대했던 목표에는 미치지 못하고 있다. 여기에 내년도 실손보험료가 전 세대 평균 8%에서 9% 안팎으로 인상될 것으로 전망되면서 가입자들의 셈법도 복잡해졌다. 이에 따라 금융당국은 내년부터 비급여 보험금 수령액이 적은 가입자들을 중심으로 맞춤형 홍보를 강화하여 전환을 유도할 방침이다.",
+        "translation": "기존 1세대와 2세대 실손의료보험 가입자를 대상으로 5세대 전환 시 보험료를 할인해 주는 제도가 시행되면서 계약 전환이 늘어났다.\nWith the implementation of a system offering premium discounts to existing 1st and 2nd generation indemnity health insurance policyholders when switching to the 5th generation, contract conversions have increased.\n\n최근 국내 손해보험사들의 조사에 따르면 지난달 기존 실손보험에서 5세대로 자발적 전환을 신청한 건수가 전달보다 16.4% 증가했다.\nAccording to a recent survey by domestic non-life insurers, the number of voluntary applications to switch from existing indemnity insurance to the 5th generation last month increased by 16.4% compared to the previous month.\n\n특히 3개월 연속 감소세를 이어오던 1세대와 2세대 가입자들의 계약 전환 실적이 뚜렷한 반등세를 나타냈다.\nIn particular, contract conversions among 1st and 2nd generation policyholders, which had been declining for three consecutive months, showed a distinct rebound.\n\n이번 증가는 5세대 실손보험으로 갈아탈 경우 3년 동안 새로운 보험료를 50% 깎아주는 혜택이 도입된 데 따른 영향이다.\nThis increase is attributed to the introduction of a benefit that cuts new premiums by 50% for three years when switching to the 5th-generation indemnity insurance.\n\n또한 기존 계약을 유지하면서 일부 비급여 보장을 제외해 보험료 부담을 낮추는 선택형 할인특약도 함께 운영되고 있다.\nIn addition, an optional discount rider that lowers the premium burden by excluding coverage for certain non-reimbursable items while maintaining the existing contract is also in operation.\n\n그러나 금융감독원에 따르면 하루 계약 전환 신청자가 수백 명 수준에 그쳐 당초 금융당국이 기대했던 목표에는 미치지 못하고 있다.\nHowever, according to the Financial Supervisory Service, daily contract conversion applicants remain at just a few hundred, falling short of the financial authorities' initial expectations.\n\n여기에 내년도 실손보험료가 전 세대 평균 8%에서 9% 안팎으로 인상될 것으로 전망되면서 가입자들의 셈법도 복잡해졌다.\nOn top of this, with next year's indemnity insurance premiums expected to rise by an average of around 8% to 9% across all generations, policyholders' calculations have also become complicated.\n\n이에 따라 금융당국은 내년부터 비급여 보험금 수령액이 적은 가입자들을 중심으로 맞춤형 홍보를 강화하여 전환을 유도할 방침이다.\nAccordingly, starting next year, financial authorities plan to strengthen tailored promotional campaigns focusing on policyholders with low non-reimbursable insurance payouts to encourage conversions.",
+        "vocab": [
+            {
+                "word": "가입자",
+                "meaning": "subscriber, policyholder",
+                "example_ko": "통신사는 신규 [가입자에게] 다양한 할인 혜택을 제공한다.",
+                "example_en": "The telecommunications company offers various discount benefits to new subscribers."
+            },
+            {
+                "word": "자발적",
+                "meaning": "voluntary",
+                "example_ko": "많은 시민이 [자발적인] 참여로 환경 정화 활동을 펼쳤다.",
+                "example_en": "Many citizens carried out environmental clean-up activities through voluntary participation."
+            },
+            {
+                "word": "반등하다",
+                "meaning": "to rebound, to bounce back",
+                "example_ko": "연일 하락하던 주가가 오늘 큰 폭으로 [반등했다].",
+                "example_en": "Stock prices, which had been falling for days, rebounded significantly today."
+            },
+            {
+                "word": "비급여",
+                "meaning": "non-benefit, non-reimbursable item",
+                "example_ko": "병원 치료를 받을 때 [비급여] 항목은 환자가 전액 부담해야 한다.",
+                "example_en": "When receiving hospital treatment, the patient must bear the full cost of non-reimbursable items."
+            },
+            {
+                "word": "특약",
+                "meaning": "special rider, special agreement",
+                "example_ko": "그는 자동차 보험에 가입하면서 긴급 출동 [특약을] 추가했다.",
+                "example_en": "He added an emergency road service rider when signing up for car insurance."
+            },
+            {
+                "word": "당초",
+                "meaning": "originally, initially",
+                "example_ko": "공사는 [당초] 계획했던 일정보다 두 달 늦게 끝났다.",
+                "example_en": "The construction was completed two months later than the originally planned schedule."
+            },
+            {
+                "word": "미치다",
+                "meaning": "to reach, to match (often used as 'to fall short')",
+                "example_ko": "이번 시험 성적은 기대에 [미치지] 못해 아쉬움이 남는다.",
+                "example_en": "It is disappointing that this test score did not reach expectations."
+            },
+            {
+                "word": "인상되다",
+                "meaning": "to be raised, to be increased",
+                "example_ko": "다음 달부터 대중교통 요금이 소폭 [인상될] 예정이다.",
+                "example_en": "Public transportation fares are scheduled to be raised slightly starting next month."
+            },
+            {
+                "word": "셈법",
+                "meaning": "calculation, reckoning, calculation of interests",
+                "example_ko": "선거가 다가오자 각 정당의 [셈법이] 복잡해지고 있다.",
+                "example_en": "As the election approaches, the political parties' calculations are becoming complicated."
+            },
+            {
+                "word": "유도하다",
+                "meaning": "to induce, to encourage, to guide",
+                "example_ko": "정부는 친환경 자동차의 구매를 [유도하기] 위해 보조금을 지급한다.",
+                "example_en": "The government provides subsidies to encourage the purchase of eco-friendly cars."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 09:33",
+        "title": "막차 놓쳤다며 역무원 폭행한 60대 남성에 벌금 400만 원 선고",
+        "body": "지하철 막차를 타지 못했다는 이유로 역무원을 폭행한 60대 남성이 법원에서 벌금형을 선고받았다. 부산지방법원은 철도안전법 위반 혐의로 재판에 넘겨진 60대 남성 A씨에게 벌금 400만 원을 선고했다고 밝혔다. A씨는 지난 9월 부산 연제구의 한 지하철 역무실에서 역무원 B씨를 폭행한 혐의로 재판에 넘겨졌다. 조사 결과 A씨는 막차를 타지 못했다는 이유로 B씨에게 거세게 항의하는 과정에서 범행을 저질렀다. 당시 A씨는 화를 참지 못하고 역무원 B씨의 팔과 가슴 등을 여러 차례 밀친 것으로 드러났다. 재판부는 피고인이 자신의 범행을 모두 인정하고 반성하는 태도를 보인 점을 양형에 참작했다고 밝혔다. 아울러 피고인 A씨가 이전에 범죄를 저지른 전력이 전혀 없는 초범이라는 점도 확인됐다. 법원은 이러한 정상 참작 사유들을 종합적으로 고려하여 피고인에게 400만 원의 벌금형 판결을 확정했다.",
+        "translation": "지하철 막차를 타지 못했다는 이유로 역무원을 폭행한 60대 남성이 법원에서 벌금형을 선고받았다.\nA man in his 60s who assaulted a station employee because he missed the last subway train was sentenced to a fine by the court.\n\n부산지방법원은 철도안전법 위반 혐의로 재판에 넘겨진 60대 남성 A씨에게 벌금 400만 원을 선고했다고 밝혔다.\nThe Busan District Court announced that it sentenced Mr. A, a man in his 60s indicted on charges of violating the Railroad Safety Act, to a fine of 4 million won.\n\nA씨는 지난 9월 부산 연제구의 한 지하철 역무실에서 역무원 B씨를 폭행한 혐의로 재판에 넘겨졌다.\nMr. A was put on trial on charges of assaulting station employee Mr. B at a subway station office in Yeonje-gu, Busan, last September.\n\n조사 결과 A씨는 막차를 타지 못했다는 이유로 B씨에게 거세게 항의하는 과정에서 범행을 저질렀다.\nThe investigation revealed that Mr. A committed the offense while protesting vigorously to Mr. B over missing the last train.\n\n당시 A씨는 화를 참지 못하고 역무원 B씨의 팔과 가슴 등을 여러 차례 밀친 것으로 드러났다.\nAt the time, Mr. A was found to have been unable to control his anger and shoved station employee Mr. B's arms and chest multiple times.\n\n재판부는 피고인이 자신의 범행을 모두 인정하고 반성하는 태도를 보인 점을 양형에 참작했다고 밝혔다.\nThe court stated that it took into consideration during sentencing the fact that the defendant admitted all of his crimes and showed a reflective attitude.\n\n아울러 피고인 A씨가 이전에 범죄를 저지른 전력이 전혀 없는 초범이라는 점도 확인됐다.\nIn addition, it was confirmed that the defendant, Mr. A, is a first-time offender with no prior criminal record whatsoever.\n\n법원은 이러한 정상 참작 사유들을 종합적으로 고려하여 피고인에게 400만 원의 벌금형 판결을 확정했다.\nTaking all these extenuating circumstances into comprehensive consideration, the court finalized a judgment of a 4 million won fine for the defendant.",
+        "vocab": [
+            {
+                "word": "막차",
+                "meaning": "last train, last bus",
+                "example_ko": "회식이 늦게 끝나서 하마터면 [막차를] 놓칠 뻔했다.",
+                "example_en": "The company dinner ended late, so I almost missed the last train."
+            },
+            {
+                "word": "역무원",
+                "meaning": "station employee, station attendant",
+                "example_ko": "지갑을 잃어버려서 역에 있는 [역무원에게] 도움을 요청했다.",
+                "example_en": "I lost my wallet, so I asked a station employee at the station for help."
+            },
+            {
+                "word": "폭행하다",
+                "meaning": "to assault, to commit physical violence against",
+                "example_ko": "술에 취해 길 가던 행인을 [폭행한] 남성이 경찰에 체포되었다.",
+                "example_en": "A man who assaulted a passerby while drunk was arrested by the police."
+            },
+            {
+                "word": "혐의",
+                "meaning": "suspicion, charge",
+                "example_ko": "그는 회사의 공금을 횡령한 [혐의로] 조사를 받고 있다.",
+                "example_en": "He is under investigation on suspicion of embezzling company funds."
+            },
+            {
+                "word": "기소되다",
+                "meaning": "to be indicted, to be prosecuted",
+                "example_ko": "사기 혐의를 받던 피의자는 결국 구속된 채로 [기소되었다].",
+                "example_en": "The suspect facing fraud charges was eventually indicted while detained."
+            },
+            {
+                "word": "항의하다",
+                "meaning": "to protest, to lodge a complaint",
+                "example_ko": "배송이 지연되자 고객들이 고객센터에 강하게 [항의했다].",
+                "example_en": "As delivery was delayed, customers strongly protested to customer service."
+            },
+            {
+                "word": "양형",
+                "meaning": "sentencing, determination of punishment",
+                "example_ko": "판사는 피해자와의 합의 여부를 [양형에] 중요하게 반영했다.",
+                "example_en": "The judge considered whether a settlement was reached with the victim as an important factor in sentencing."
+            },
+            {
+                "word": "참작하다",
+                "meaning": "to take into consideration, to take into account",
+                "example_ko": "법원은 피고인의 딱한 사정을 [참작하여] 형량을 줄여 주었다.",
+                "example_en": "The court reduced the sentence taking into consideration the defendant's pitiful circumstances."
+            },
+            {
+                "word": "전력",
+                "meaning": "prior record, previous history",
+                "example_ko": "그는 과거에 법을 위반한 [전력이] 전혀 없는 평범한 시민이다.",
+                "example_en": "He is an ordinary citizen with no previous record of violating the law."
+            },
+            {
+                "word": "초범",
+                "meaning": "first-time offender",
+                "example_ko": "재판부는 피고인이 [초범인] 점을 들어 집행유예를 선고했다.",
+                "example_en": "The court sentenced the defendant to probation, citing that he is a first-time offender."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-27",
+        "published_at": "2026-12-27 09:33",
+        "title": "이재명 대통령, 국방·AI 분야 해외 의존 탈피와 독자 기술 확보 강조",
+        "body": "이재명 대통령은 국방과 인공지능 분야에서 해외 의존을 줄이고 독자 역량을 확보해야 한다고 강조했다. 이 대통령은 SNS 메시지를 통해 국가 안보와 미래 첨단 기술의 자립이 갖는 중요성을 거듭 역설했다. 특히 핵추진잠수함과 관련하여 우리 독자 기술로 충분히 건조할 수 있으며 이미 건조 절차를 시작했다고 설명했다. 그러면서 타국에 방위를 기대기보다 스스로 나라를 지키는 자력방위 역량을 키워야 한다고 힘주어 말했다. 아울러 인공지능 기술은 이제 현대 사회에서 일상의 필수적인 생존 도구로 자리 잡았다고 평가했다. 이 대통령은 우리의 목숨줄과 같은 핵심 기술을 타국의 민간업체에 전적으로 의존할 수는 없다고 지적했다. 이어 국민들을 향해 국가적인 인공지능 서비스인 이른바 '모두아이'를 적극적으로 활용해 달라고 독려했다. 이처럼 이 대통령은 외국의 기술과 지원에 의존하지 않고 자체적인 힘을 길러야 한다는 정책적 방향을 분명히 밝혔다.",
+        "translation": "이재명 대통령은 국방과 인공지능 분야에서 해외 의존을 줄이고 독자 역량을 확보해야 한다고 강조했다.\nPresident Lee Jae-myung emphasized the need to reduce foreign dependence and secure independent capabilities in the fields of national defense and artificial intelligence.\n\n이 대통령은 SNS 메시지를 통해 국가 안보와 미래 첨단 기술의 자립이 갖는 중요성을 거듭 역설했다.\nThrough a social media message, President Lee repeatedly stressed the importance of self-reliance in national security and future cutting-edge technology.\n\n특히 핵추진잠수함과 관련하여 우리 독자 기술로 충분히 건조할 수 있으며 이미 건조 절차를 시작했다고 설명했다.\nIn particular, regarding nuclear-powered submarines, he explained that they can be built with indigenous technology and that the construction process has already begun.\n\n그러면서 타국에 방위를 기대기보다 스스로 나라를 지키는 자력방위 역량을 키워야 한다고 힘주어 말했다.\nHe also emphasized that the nation must develop self-reliant defense capabilities to protect itself rather than relying on other countries for defense.\n\n아울러 인공지능 기술은 이제 현대 사회에서 일상의 필수적인 생존 도구로 자리 잡았다고 평가했다.\nIn addition, he assessed that artificial intelligence technology has now established itself as an essential survival tool in everyday life in modern society.\n\n이 대통령은 우리의 목숨줄과 같은 핵심 기술을 타국의 민간업체에 전적으로 의존할 수는 없다고 지적했다.\nPresident Lee pointed out that the nation cannot entirely depend on private companies of other countries for core technologies that serve as a lifeline.\n\n이어 국민들을 향해 국가적인 인공지능 서비스인 이른바 '모두아이'를 적극적으로 활용해 달라고 독려했다.\nHe then encouraged citizens to actively utilize the national artificial intelligence service known as 'Modu AI.'\n\n이처럼 이 대통령은 외국의 기술과 지원에 의존하지 않고 자체적인 힘을 길러야 한다는 정책적 방향을 분명히 밝혔다.\nIn this way, President Lee clearly articulated a policy direction centered on cultivating domestic strength without depending on foreign technology and support.",
+        "vocab": [
+            {
+                "word": "의존",
+                "meaning": "dependence, reliance",
+                "example_ko": "지나친 수입 [의존은] 국제 유가가 급등할 때 큰 위험이 된다.",
+                "example_en": "Excessive import dependence poses a major risk when international oil prices surge."
+            },
+            {
+                "word": "탈피하다",
+                "meaning": "to break away from, to shed, to free oneself from",
+                "example_ko": "이 기업은 전통적인 제조 방식에서 [탈피해] 디지털 혁신을 이루었다.",
+                "example_en": "This company broke away from traditional manufacturing methods and achieved digital innovation."
+            },
+            {
+                "word": "역설하다",
+                "meaning": "to emphasize, to stress, to advocate strongly",
+                "example_ko": "전문가는 미래 세대를 위해 기초 과학 투자의 필요성을 [역설했다].",
+                "example_en": "The expert stressed the necessity of investing in basic science for future generations."
+            },
+            {
+                "word": "독자적",
+                "meaning": "independent, autonomous, indigenous",
+                "example_ko": "우리 연구팀은 오랜 연구 끝에 [독자적인] 배터리 기술을 개발했다.",
+                "example_en": "Our research team developed independent battery technology after extensive research."
+            },
+            {
+                "word": "건조하다",
+                "meaning": "to construct, to build (ships, submarines)",
+                "example_ko": "국내 조선소가 세계 최대 크기의 친환경 선박을 [건조하고] 있다.",
+                "example_en": "A domestic shipyard is building the world's largest eco-friendly vessel."
+            },
+            {
+                "word": "자력",
+                "meaning": "one's own power, one's own efforts, self-reliance",
+                "example_ko": "그 나라는 외국의 원조 없이 [자력으로] 경제 위기를 극복했다.",
+                "example_en": "That country overcame the economic crisis through its own efforts without foreign aid."
+            },
+            {
+                "word": "필수적",
+                "meaning": "essential, indispensable",
+                "example_ko": "외국어를 유창하게 하려면 꾸준한 반복 연습이 [필수적이다].",
+                "example_en": "Steady, repetitive practice is essential to speaking a foreign language fluently."
+            },
+            {
+                "word": "목숨줄",
+                "meaning": "lifeline, vital line",
+                "example_ko": "가뭄이 극심한 농촌 지역에서 지하수는 주민들의 [목숨줄과] 같다.",
+                "example_en": "In rural areas experiencing severe drought, groundwater is like a lifeline for the residents."
+            },
+            {
+                "word": "독려하다",
+                "meaning": "to encourage, to spur on, to urge",
+                "example_ko": "선생님은 학생들에게 포기하지 말고 끝까지 도전하라고 [독려했다].",
+                "example_en": "The teacher encouraged the students not to give up and to keep trying until the end."
+            },
+            {
+                "word": "자체적",
+                "meaning": "internal, independent, one's own",
+                "example_ko": "우리 회사는 보안 강화를 위해 [자체적인] 점검 시스템을 도입했다.",
+                "example_en": "Our company introduced its own inspection system to strengthen security."
+            }
+        ]
+    },
+    {
+        "category": "정치",
+        "date": "2026-12-27",
         "published_at": "2026-12-27 00:40",
         "title": "이재명 대통령, 야당에 일몰 법안 필리버스터 철회 요청",
         "body": "이재명 대통령은 소셜미디어를 통해 국민의힘 측에 연말 일몰을 앞둔 민생 법안의 필리버스터를 철회해 줄 것을 간곡히 요청했다. 이 대통령은 아무리 심하게 다투더라도 살림을 부수지는 말아야 한다며 청년고용촉진특별법 등의 처리가 시급함을 강조했다. 해당 법안이 연내에 처리되지 않으면 공공기관의 청년 의무고용 조항은 오는 31일로 효력을 잃게 된다. 아울러 이 대통령은 한국은행 세종 이전 문제를 둘러싸고 야당에 공개 질의를 던졌다. 과거 야당 측 인사의 춘천 이전 공약을 거론하며 세종 이전만 반대하는 이유를 묻고, 납득할 만한 설명이 있다면 재검토할 수도 있다고 밝혔다. 또한 공공기관 합격자의 입사 포기 보도에 대해서는 소수의 사례를 과도하게 표현한 것이 아니냐고 반문했다. 국방과 인공지능 분야에 대해서는 다른 나라에 의존하지 않고 독자적인 기술과 역량을 갖추어야 한다고 주장했다. 특히 핵추진잠수함 건조 절차가 이미 시작되었다고 언급하며 국가의 자력 방위 필요성을 거듭 강조했다. 이 대통령은 인공지능이 일상의 필수 도구인 만큼 국내 기술 역량을 기르는 것이 중요하다고 덧붙였다.",

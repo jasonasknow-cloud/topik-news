@@ -1,6 +1,286 @@
 [
     {
         "category": "정치",
+        "date": "2026-12-31",
+        "published_at": "2026-12-31 01:57",
+        "title": "대법원장 탄핵 사태 둘러싼 대학가 대응 본격화와 찬반 대립",
+        "body": "조희대 대법원장 탄핵 소추 사태에 대응하기 위해 대학생 단체가 다시 모여 향후 계획을 논의한다. 지난 주 대규모 거리 집회를 주도했던 전국 대학 총학생회 모임인 공동포럼은 대표자 회의를 열었다. 이들은 추가 총궐기 대회를 열 것인지와 정치권과의 대화에 나설 것인지를 검토하고 있다. 공동포럼 측은 사흘 동안 학생들을 대상으로 설문조사를 실시해 의견을 모았다. 그동안 학생 단체는 탄핵 철회 없는 대화에는 참여하지 않겠다는 입장을 분명히 밝혀 왔다. 이와 별도로 전국 각 대학교의 학생총회에서도 탄핵 규탄 결의안 처리가 계속되고 있다. 방학과 추운 날씨에도 불구하고 이미 70곳이 넘는 대학에서 규탄안이 가결되었다. 반면 전·현직 교사 1,450여 명은 대법원장의 파면을 촉구하는 연서명에 참여했다. 이들은 사법부 수장이 계엄의 위헌성을 명확히 밝히지 않았다고 비판했다. 이처럼 대법원장 탄핵 소추를 둘러싼 사회적 찬반 갈등은 새해에도 이어질 전망이다.",
+        "translation": "조희대 대법원장 탄핵 소추 사태에 대응하기 위해 대학생 단체가 다시 모여 향후 계획을 논의한다.\nUniversity student groups gathered again to discuss future plans in response to the impeachment motion against Chief Justice Cho Hee-dae.\n\n지난 주 대규모 거리 집회를 주도했던 전국 대학 총학생회 모임인 공동포럼은 대표자 회의를 열었다.\nThe Joint Forum, a coalition of university student councils nationwide that led a massive street rally last week, held a meeting of representatives.\n\n이들은 추가 총궐기 대회를 열 것인지와 정치권과의 대화에 나설 것인지를 검토하고 있다.\nThey are reviewing whether to hold an additional general rally and whether to engage in dialogue with the political circle.\n\n공동포럼 측은 사흘 동안 학생들을 대상으로 설문조사를 실시해 의견을 모았다.\nThe Joint Forum gathered opinions by conducting a survey targeting students for three days.\n\n그동안 학생 단체는 탄핵 철회 없는 대화에는 참여하지 않겠다는 입장을 분명히 밝혀 왔다.\nMeanwhile, the student organization has clearly maintained its stance that it will not engage in dialogue without the withdrawal of the impeachment.\n\n이와 별도로 전국 각 대학교의 학생총회에서도 탄핵 규탄 결의안 처리가 계속되고 있다.\nApart from this, general student assemblies at universities across the country continue to pass resolutions condemning the impeachment.\n\n방학과 추운 날씨에도 불구하고 이미 70곳이 넘는 대학에서 규탄안이 가결되었다.\nDespite the vacation and cold weather, condemnation motions have already been approved at more than 70 universities.\n\n반면 전·현직 교사 1,450여 명은 대법원장의 파면을 촉구하는 연서명에 참여했다.\nOn the other hand, around 1,450 former and current teachers took part in a joint signature campaign urging the dismissal of the Chief Justice.\n\n이들은 사법부 수장이 계엄의 위헌성을 명확히 밝히지 않았다고 비판했다.\nThey criticized that the head of the judiciary did not clearly declare the unconstitutionality of martial law.\n\n이처럼 대법원장 탄핵 소추를 둘러싼 사회적 찬반 갈등은 새해에도 이어질 전망이다.\nAs such, the social controversy surrounding the impeachment motion against the Chief Justice is expected to continue into the new year.",
+        "vocab": [
+            {
+                "word": "탄핵",
+                "meaning": "impeachment",
+                "example_ko": "국회는 고위 공직자에 대한 [탄핵] 안건을 통과시켰다.",
+                "example_en": "The National Assembly passed the impeachment motion against the high-ranking official."
+            },
+            {
+                "word": "규탄하다",
+                "meaning": "to condemn, to denounce",
+                "example_ko": "시민들은 정부의 잘못된 결정을 강하게 [규탄했다].",
+                "example_en": "Citizens strongly condemned the government's wrong decision."
+            },
+            {
+                "word": "철회하다",
+                "meaning": "to withdraw, to retract",
+                "example_ko": "회사는 노동자들의 반발에 부딪혀 새로운 정책을 [철회했다].",
+                "example_en": "The company withdrew the new policy after facing pushback from workers."
+            },
+            {
+                "word": "가결되다",
+                "meaning": "to be passed, to be approved",
+                "example_ko": "새로운 법안이 국회 본회의에서 마침내 [가결되었다].",
+                "example_en": "The new bill was finally passed in the plenary session of the National Assembly."
+            },
+            {
+                "word": "파면",
+                "meaning": "dismissal, removal from office",
+                "example_ko": "중대한 비리를 저지른 공무원이 [파면] 처분을 받았다.",
+                "example_en": "The civil servant who committed serious misconduct received a disciplinary dismissal."
+            },
+            {
+                "word": "촉구하다",
+                "meaning": "to urge, to demand",
+                "example_ko": "환경 단체는 오염 물질 배출을 줄일 것을 강력히 [촉구했다].",
+                "example_en": "Environmental groups strongly urged a reduction in pollutant emissions."
+            },
+            {
+                "word": "수장",
+                "meaning": "head, leader, chief",
+                "example_ko": "새로 취임한 조직의 [수장은] 개혁을 약속했다.",
+                "example_en": "The newly inaugurated head of the organization promised reform."
+            },
+            {
+                "word": "위헌",
+                "meaning": "unconstitutionality",
+                "example_ko": "헌법재판소는 해당 법률에 대해 [위헌] 결정을 내렸다.",
+                "example_en": "The Constitutional Court ruled the law unconstitutional."
+            },
+            {
+                "word": "설문조사",
+                "meaning": "survey, questionnaire",
+                "example_ko": "학생들의 만족도를 알아보기 위해 [설문조사를] 진행했다.",
+                "example_en": "A survey was conducted to find out student satisfaction."
+            },
+            {
+                "word": "총회",
+                "meaning": "general assembly, general meeting",
+                "example_ko": "회원들은 연말 [총회에] 모여 내년 계획을 세웠다.",
+                "example_en": "Members gathered at the year-end general meeting to make plans for next year."
+            }
+        ]
+    },
+    {
+        "category": "경제",
+        "date": "2026-12-31",
+        "published_at": "2026-12-31 01:57",
+        "title": "사상 최고치 찍고 급락한 국내 증시와 내년 과제",
+        "body": "올해 한국 증시는 급격한 상승과 하락을 거듭하며 큰 폭의 변동성을 보였다. 코스피 지수는 상반기에 인공지능 투자 열풍에 힘입어 사상 처음으로 9,000선을 돌파했다. 반도체 산업에 대한 기대감이 커지면서 상반기 증시 상승률은 세계 주요 지수 중 1위를 기록했다. 그러나 하반기에 들어서면서 시장의 분위기는 급격히 냉각되었다. 인공지능 분야에 막대한 비용이 투입되는 반면 실제 수익으로 이어질지에 대한 의구심이 커졌기 때문이다. 여기에 중동 지역의 지정학적 불안까지 겹치면서 투자 심리가 크게 위축되었다. 외국인 투자자의 주식 매도와 빚을 내어 투자하는 방식 때문에 하반기 지수는 고점 대비 절반 수준으로 밀려났다. 전문가들은 특정 반도체 업종에만 집중된 쏠림 현상이 시장의 한계를 드러냈다고 평가했다. 이에 따라 기업의 지배구조를 개선하고 주주 가치를 높여야 한다는 목소리가 커지고 있다. 내년 한국 증시가 회복하기 위해서는 시장 전반에 긍정적인 평가가 확산되는 것이 과제로 꼽힌다.",
+        "translation": "올해 한국 증시는 급격한 상승과 하락을 거듭하며 큰 폭의 변동성을 보였다.\nThis year, the South Korean stock market showed significant volatility, repeating sharp rises and drops.\n\n코스피 지수는 상반기에 인공지능 투자 열풍에 힘입어 사상 처음으로 9,000선을 돌파했다.\nIn the first half of the year, driven by the artificial intelligence investment boom, the KOSPI index surpassed the 9,000 mark for the first time in history.\n\n반도체 산업에 대한 기대감이 커지면서 상반기 증시 상승률은 세계 주요 지수 중 1위를 기록했다.\nAs expectations for the semiconductor industry grew, the stock market's growth rate in the first half ranked first among major global indices.\n\n그러나 하반기에 들어서면서 시장의 분위기는 급격히 냉각되었다.\nHowever, entering the second half of the year, the market sentiment cooled down rapidly.\n\n인공지능 분야에 막대한 비용이 투입되는 반면 실제 수익으로 이어질지에 대한 의구심이 커졌기 때문이다.\nThis was because, while enormous costs were being poured into the artificial intelligence sector, doubts grew over whether this would lead to actual profits.\n\n여기에 중동 지역의 지정학적 불안까지 겹치면서 투자 심리가 크게 위축되었다.\nOn top of this, geopolitical instability in the Middle East overlapped, severely dampening investor sentiment.\n\n외국인 투자자의 주식 매도와 빚을 내어 투자하는 방식 때문에 하반기 지수는 고점 대비 절반 수준으로 밀려났다.\nDue to foreign investors selling stocks and leveraged investing, the index in the second half was pushed down to half of its peak level.\n\n전문가들은 특정 반도체 업종에만 집중된 쏠림 현상이 시장의 한계를 드러냈다고 평가했다.\nExperts evaluated that the lopsided concentration solely on the semiconductor sector exposed the market's limitations.\n\n이에 따라 기업의 지배구조를 개선하고 주주 가치를 높여야 한다는 목소리가 커지고 있다.\nAccordingly, voices are growing that corporate governance must be improved and shareholder value raised.\n\n내년 한국 증시가 회복하기 위해서는 시장 전반에 긍정적인 평가가 확산되는 것이 과제로 꼽힌다.\nIn order for the South Korean stock market to recover next year, spreading positive evaluation across the entire market is regarded as a key task.",
+        "vocab": [
+            {
+                "word": "변동성",
+                "meaning": "volatility",
+                "example_ko": "경제 위기 속에서 주식 시장의 [변동성이] 매우 커졌다.",
+                "example_en": "Amid the economic crisis, the volatility of the stock market has grown greatly."
+            },
+            {
+                "word": "돌파하다",
+                "meaning": "to break through, to surpass",
+                "example_ko": "우리 회사의 올해 수출액이 드디어 백억 원을 [돌파했다].",
+                "example_en": "Our company's export volume this year finally surpassed ten billion won."
+            },
+            {
+                "word": "냉각되다",
+                "meaning": "to cool down, to freeze",
+                "example_ko": "부동산 규제로 인해 주택 구매 심리가 빠르게 [냉각되었다].",
+                "example_en": "Due to real estate regulations, home-buying sentiment quickly cooled down."
+            },
+            {
+                "word": "투입되다",
+                "meaning": "to be投入, to be invested, to be injected",
+                "example_ko": "신도시 건설 사업에 많은 예산과 인력이 [투입되었다].",
+                "example_en": "A large budget and workforce were injected into the new town construction project."
+            },
+            {
+                "word": "의구심",
+                "meaning": "doubt, suspicion",
+                "example_ko": "소비자들은 신제품의 안전성에 대해 깊은 [의구심을] 품고 있다.",
+                "example_en": "Consumers harbor deep doubts about the safety of the new product."
+            },
+            {
+                "word": "위축되다",
+                "meaning": "to shrink, to contract, to be dampened",
+                "example_ko": "경기 침체로 인해 사람들의 소비 심리가 크게 [위축되었다].",
+                "example_en": "Due to the economic recession, people's consumer sentiment shrank significantly."
+            },
+            {
+                "word": "쏠림",
+                "meaning": "tilting, lopsided concentration, leaning",
+                "example_ko": "특정 인기 학과로 지원자가 몰리는 현상인 [쏠림이] 심해졌다.",
+                "example_en": "The lopsided concentration of applicants flocking to specific popular departments has worsened."
+            },
+            {
+                "word": "지배구조",
+                "meaning": "governance structure",
+                "example_ko": "투명한 경영을 위해 대기업의 [지배구조를] 개선해야 한다.",
+                "example_en": "Corporate governance in large conglomerates must be improved for transparent management."
+            },
+            {
+                "word": "주주",
+                "meaning": "shareholder, stockholder",
+                "example_ko": "회사는 실적 발표 후 [주주들에게] 이익 배당금을 지급했다.",
+                "example_en": "After announcing earnings, the company paid profit dividends to shareholders."
+            },
+            {
+                "word": "호황",
+                "meaning": "economic boom, prosperous market",
+                "example_ko": "관광 산업의 [호황으로] 호텔 예약이 모두 끝났다.",
+                "example_en": "Due to the boom in the tourism industry, hotel reservations are completely sold out."
+            }
+        ]
+    },
+    {
+        "category": "사회",
+        "date": "2026-12-31",
+        "published_at": "2026-12-31 01:57",
+        "title": "산업재해 사망자 감소에도 반복되는 대형 사고와 솜방망이 처벌",
+        "body": "올해 산업재해로 숨진 노동자 수가 줄어들었지만 대형 사고는 여전히 끊이지 않고 있다. 통계에 따르면 올해 9월까지 발생한 산재 사망자는 366명으로 작년보다 20% 가까이 감소했다. 하지만 조선소와 화학 공장 등 대규모 사업장에서 노동자가 목숨을 잃는 사고가 반복되었다. 일부 사업장에서는 화재 경보기를 꺼두거나 불법으로 건물을 증축해 인명 피해를 키웠던 것으로 드러났다. 전문가들은 대기업이 안전 관리 체계를 구축할 여력이 있음에도 사고를 막지 못한 점을 문제로 지적했다. 특히 위험한 작업이 몰려 있는 하청 노동자들에게 피해가 집중되는 구조적 문제도 여전하다. 한편 중대재해처벌법이 시행된 지 5년이 지났으나 처벌 수위는 여전히 미흡하다는 비판이 나온다. 법 시행 이후 1심 재판을 받은 피고인 중 90% 이상이 집행유예 판결을 받았다. 실제로 실형을 선고받고 수감된 경영 책임자는 9명에 불과한 실정이다. 이에 따라 중대재해에 대한 명확한 양형 기준을 세우고 안전 관리 체계를 강화해야 한다는 목소리가 높다.",
+        "translation": "올해 산업재해로 숨진 노동자 수가 줄어들었지만 대형 사고는 여전히 끊이지 않고 있다.\nAlthough the number of workers who died from industrial accidents decreased this year, major accidents still continue.\n\n통계에 따르면 올해 9월까지 발생한 산재 사망자는 366명으로 작년보다 20% 가까이 감소했다.\nAccording to statistics, the number of industrial accident deaths occurring through September this year was 366, a decrease of nearly 20% compared to last year.\n\n하지만 조선소와 화학 공장 등 대규모 사업장에서 노동자가 목숨을 잃는 사고가 반복되었다.\nHowever, accidents in which workers lost their lives repeated at large-scale worksites such as shipyards and chemical plants.\n\n일부 사업장에서는 화재 경보기를 꺼두거나 불법으로 건물을 증축해 인명 피해를 키웠던 것으로 드러났다.\nAt some worksites, it was revealed that they turned off fire alarms or illegally expanded buildings, increasing casualties.\n\n전문가들은 대기업이 안전 관리 체계를 구축할 여력이 있음에도 사고를 막지 못한 점을 문제로 지적했다.\nExperts pointed out as a problem that large corporations failed to prevent accidents even though they had the capacity to establish safety management systems.\n\n특히 위험한 작업이 몰려 있는 하청 노동자들에게 피해가 집중되는 구조적 문제도 여전하다.\nIn particular, the structural problem of casualties being concentrated on subcontracted workers, where dangerous work is concentrated, still remains.\n\n한편 중대재해처벌법이 시행된 지 5년이 지났으나 처벌 수위는 여전히 미흡하다는 비판이 나온다.\nMeanwhile, criticism continues that although five years have passed since the Serious Accidents Punishment Act was implemented, the level of punishment remains inadequate.\n\n법 시행 이후 1심 재판을 받은 피고인 중 90% 이상이 집행유예 판결을 받았다.\nOver 90% of the defendants who underwent first-instance trials after the enforcement of the law received suspended sentences.\n\n실제로 실형을 선고받고 수감된 경영 책임자는 9명에 불과한 실정이다.\nIn reality, only nine management officers were sentenced to actual prison terms and imprisoned.\n\n이에 따라 중대재해에 대한 명확한 양형 기준을 세우고 안전 관리 체계를 강화해야 한다는 목소리가 높다.\nAccordingly, there are strong calls to establish clear sentencing guidelines for serious accidents and strengthen safety management systems.",
+        "vocab": [
+            {
+                "word": "산업재해",
+                "meaning": "industrial accident, occupational hazard",
+                "example_ko": "작업장에서는 [산업재해를] 예방하기 위해 보호 장비를 착용해야 한다.",
+                "example_en": "In the workplace, protective equipment must be worn to prevent industrial accidents."
+            },
+            {
+                "word": "증축하다",
+                "meaning": "to extend a building, to expand",
+                "example_ko": "병원은 늘어나는 환자를 수용하기 위해 병동을 [증축했다].",
+                "example_en": "The hospital expanded its wards to accommodate increasing patients."
+            },
+            {
+                "word": "여력",
+                "meaning": "spare capacity, remaining strength/resources",
+                "example_ko": "작은 가게는 새로운 직원을 고용할 경제적 [여력이] 없다.",
+                "example_en": "The small shop does not have the financial capacity to hire new employees."
+            },
+            {
+                "word": "하청",
+                "meaning": "subcontract, subcontracting",
+                "example_ko": "원청 기업은 주요 부품 생산을 [하청] 업체에 맡겼다.",
+                "example_en": "The prime contractor entrusted the production of major parts to a subcontracting firm."
+            },
+            {
+                "word": "실효성",
+                "meaning": "effectiveness, efficacy",
+                "example_ko": "전문가들은 이번 대책의 실제 [실효성에] 대해 의문을 제기했다.",
+                "example_en": "Experts raised doubts about the actual effectiveness of this measure."
+            },
+            {
+                "word": "집행유예",
+                "meaning": "probation, suspended sentence",
+                "example_ko": "초범인 피고인은 징역형 대신 [집행유예를] 선고받았다.",
+                "example_en": "The defendant, a first-time offender, was sentenced to probation instead of prison time."
+            },
+            {
+                "word": "실형",
+                "meaning": "actual prison sentence",
+                "example_ko": "중대한 사기 범죄를 저지른 범인은 법원에서 [실형을] 선고받았다.",
+                "example_en": "The criminal who committed serious fraud was sentenced to an actual prison term in court."
+            },
+            {
+                "word": "양형",
+                "meaning": "sentencing, determination of punishment",
+                "example_ko": "판사는 피해자와의 합의 여부를 참작하여 [양형을] 결정했다.",
+                "example_en": "The judge decided on the sentencing taking into account whether an agreement was reached with the victim."
+            },
+            {
+                "word": "인명피해",
+                "meaning": "casualties, loss of life and injuries",
+                "example_ko": "소방관들의 빠른 대처 덕분에 큰 [인명피해를] 막을 수 있었다.",
+                "example_en": "Thanks to the firefighters' prompt response, heavy casualties could be prevented."
+            },
+            {
+                "word": "피고인",
+                "meaning": "defendant, the accused",
+                "example_ko": "[피고인은] 법정에서 자신의 무죄를 눈물로 주장했다.",
+                "example_en": "The defendant tearfully claimed his innocence in the courtroom."
+            }
+        ]
+    },
+    {
+        "category": "세계",
+        "date": "2026-12-31",
+        "published_at": "2026-12-31 01:57",
+        "title": "쿠바 대통령, 미국의 공습 비판하며 강경 대응 천명",
+        "body": "미겔 디아스카넬 쿠바 대통령이 미국의 군사 공격에 굴복하지 않겠다는 입장을 거듭 밝혔다. 디아스카넬 대통령은 국영 라디오 방송과의 인터뷰에서 미국이라는 제국 앞에 무릎을 꿇지 않겠다고 선언했다. 그는 쿠바 정부와 국민이 겁쟁이라는 오명을 쓸 생각이 전혀 없다고 강조했다. 앞서 미군은 수도 아바나 일대를 공습하며 군사용 드론을 파괴하기 위한 작전이었다고 주장했다. 그러나 쿠바 측은 피격된 시설 중 일부가 주방 가전제품을 조립하는 일반 공장이었다며 미국의 주장을 반박했다. 디아스카넬 대통령은 이번 공습이 안보 위협 때문이 아니라 미국의 패권적 욕망에서 비롯되었다고 지적했다. 그는 미국 행정부가 세계적인 지배력을 행사하기 위해 거짓말과 조작에 의존하고 있다고 강하게 비판했다. 또한 쿠바 땅에서는 그 누구도 적에게 항복하지 않을 것이라며 철저한 항전 의지를 보였다. 미국의 이번 공습으로 쿠바 영공이 폐쇄되고 현지에 체류하던 수많은 외국인의 발이 묶이는 등 여파가 커지고 있다. 양국 간의 군사적 긴장이 극단으로 치달으면서 국제사회의 우려도 깊어지고 있다.",
+        "translation": "미겔 디아스카넬 쿠바 대통령이 미국의 군사 공격에 굴복하지 않겠다는 입장을 거듭 밝혔다.\nCuban President Miguel Díaz-Canel repeatedly stated his position that he will not yield to the military attack by the United States.\n\n디아스카넬 대통령은 국영 라디오 방송과의 인터뷰에서 미국이라는 제국 앞에 무릎을 꿇지 않겠다고 선언했다.\nIn an interview with state radio, President Díaz-Canel declared that he would not kneel before the empire that is the United States.\n\n그는 쿠바 정부와 국민이 겁쟁이라는 오명을 쓸 생각이 전혀 없다고 강조했다.\nHe emphasized that the Cuban government and people have no intention of being branded as cowards.\n\n앞서 미군은 수도 아바나 일대를 공습하며 군사용 드론을 파괴하기 위한 작전이었다고 주장했다.\nEarlier, the US military launched airstrikes on the area around the capital, Havana, claiming that it was an operation to destroy military drones.\n\n그러나 쿠바 측은 피격된 시설 중 일부가 주방 가전제품을 조립하는 일반 공장이었다며 미국의 주장을 반박했다.\nHowever, the Cuban side refuted the US claim, stating that some of the struck facilities were ordinary factories assembling kitchen home appliances.\n\n디아스카넬 대통령은 이번 공습이 안보 위협 때문이 아니라 미국의 패권적 욕망에서 비롯되었다고 지적했다.\nPresident Díaz-Canel pointed out that this airstrike originated not from security threats, but from the hegemonic desires of the United States.\n\n그는 미국 행정부가 세계적인 지배력을 행사하기 위해 거짓말과 조작에 의존하고 있다고 강하게 비판했다.\nHe strongly criticized that the US administration relies on lies and manipulation to exercise global dominance.\n\n또한 쿠바 땅에서는 그 누구도 적에게 항복하지 않을 것이라며 철저한 항전 의지를 보였다.\nHe also displayed a thorough determination to fight, declaring that no one on Cuban soil would surrender to the enemy.\n\n미국의 이번 공습으로 쿠바 영공이 폐쇄되고 현지에 체류하던 수많은 외국인의 발이 묶이는 등 여파가 커지고 있다.\nWith Cuban airspace closed and numerous foreigners staying locally stranded due to this US airstrike, the repercussions are growing.\n\n양국 간의 군사적 긴장이 극단으로 치달으면서 국제사회의 우려도 깊어지고 있다.\nAs military tensions between the two countries escalate to the extreme, the concern of the international community is also deepening.",
+        "vocab": [
+            {
+                "word": "굴복하다",
+                "meaning": "to yield, to surrender, to succumb",
+                "example_ko": "선수는 강한 압박 속에서도 끝까지 상대에게 [굴복하지] 않았다.",
+                "example_en": "Despite strong pressure, the athlete did not yield to the opponent until the end."
+            },
+            {
+                "word": "공습",
+                "meaning": "airstrike, air raid",
+                "example_ko": "갑작스러운 비행기의 [공습으로] 도시 전체에 경보가 울렸다.",
+                "example_en": "Due to the sudden plane airstrike, alarms sounded across the entire city."
+            },
+            {
+                "word": "천명하다",
+                "meaning": "to state clearly, to declare, to proclaim",
+                "example_ko": "정부는 부패를 척결하겠다는 강력한 의지를 대내외에 [천명했다].",
+                "example_en": "The government clearly declared its strong will to eradicate corruption at home and abroad."
+            },
+            {
+                "word": "반박하다",
+                "meaning": "to refute, to rebut",
+                "example_ko": "그는 상대방의 주장이 사실과 다르다는 점을 논리적으로 [반박했다].",
+                "example_en": "He logically refuted that the other party's claim was different from the facts."
+            },
+            {
+                "word": "패권",
+                "meaning": "hegemony, supremacy",
+                "example_ko": "강대국들은 바다의 [패권을] 차지하기 위해 치열하게 경쟁했다.",
+                "example_en": "Major powers competed fiercely to seize hegemony over the seas."
+            },
+            {
+                "word": "조작",
+                "meaning": "fabrication, manipulation",
+                "example_ko": "연구팀이 실험 데이터를 [조작했다는] 사실이 밝혀져 충격을 주었다.",
+                "example_en": "It came as a shock when it was revealed that the research team had manipulated experimental data."
+            },
+            {
+                "word": "항복하다",
+                "meaning": "to surrender, to capitulate",
+                "example_ko": "적군은 식량이 모두 떨어지자 결국 성문을 열고 [항복했다].",
+                "example_en": "When their food ran out completely, the enemy troops eventually opened the gates and surrendered."
+            },
+            {
+                "word": "영공",
+                "meaning": "airspace",
+                "example_ko": "전투기가 허가 없이 다른 나라의 [영공을] 침범해 문제가 되었다.",
+                "example_en": "It became an issue when a fighter jet violated another country's airspace without permission."
+            },
+            {
+                "word": "체류하다",
+                "meaning": "to stay, to reside temporarily",
+                "example_ko": "그는 여행 비자를 받고 석 달 동안 해외에 [체류했다].",
+                "example_en": "He received a tourist visa and stayed abroad for three months."
+            },
+            {
+                "word": "발이 묶이다",
+                "meaning": "to be stranded, to be tied down",
+                "example_ko": "폭설로 모든 비행기 운항이 중단되어 공항에 [발이 묶였다].",
+                "example_en": "Due to heavy snowfall, all flights were suspended, leaving people stranded at the airport."
+            }
+        ]
+    },
+    {
+        "category": "정치",
         "date": "2026-12-30",
         "published_at": "2026-12-30 10:51",
         "title": "김민석 민주당 대표, 대법원장 탄핵 심판 본격화 속 여당 필리버스터 중단 촉구",
